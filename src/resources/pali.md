@@ -71,7 +71,7 @@ John Kelly’s answer key provides worked solutions to the exercises in Warder�
 
 ### Ajahn Brahmali: A Key to the Exercises (2003)
 
-[Download PDF](https://wiswo.org/wp-content/uploads/2016/08/Key-to-the-Exercises-in-AK-Warders-Intro-to-Pali-A-Ven.-Brahmali.pdf) [](https://discourse.suttacentral.net/uploads/short-url/llM1mQDyL7Bvka61m7z2GHudIYZ.pdf)
+[Download PDF](https://wiswo.org/wp-content/uploads/2016/08/Key-to-the-Exercises-in-AK-Warders-Intro-to-Pali-A-Ven.-Brahmali.pdf) [Download PDF (SuttaCentral forum)](https://discourse.suttacentral.net/uploads/short-url/llM1mQDyL7Bvka61m7z2GHudIYZ.pdf)
 
 This PDF gives worked solutions to Warder’s exercises, along with literal translations and grammatical notes. Reference links allow tracing each example to its original scriptural or grammatical context, deepening comprehension and familiarity with canonical Pāli style.
 

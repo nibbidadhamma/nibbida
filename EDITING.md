@@ -94,7 +94,7 @@ The Links page now combines Jayadhamma's older list with *Online Dhamma Resource
 
 - Audio: the typo `("n tune")` became `("in tune")`. The old "Stream here or download here" links became a player, a Download button and an "On archive.org" button. The Solitude MP3 address was changed from a numbered archive.org server to the stable form.
 - Links: "Meditation Map of the Dharma" became "...of the Dhamma", "Pali Resoure Guide" became "Pali Resource Guide", and the heading lines were rewritten for the new design ("Good places to read and listen", "Dhamma sites, publishers and podcasts."). The Swedish group of links was left out. "BuddhaDharma:" lost its colon.
-- Donate: the headline is the proverb. The intro no longer names the mother and the kappiya, and the bank, Swish and Revolut details are not on the page (see above).
+- Donate: the headline is the proverb. The intro no longer names the mother and the kappiya, and the bank, Swish and Revolut details were left off the page at first (they were added on 20 November 2026; see "Donate page, 20 November 2026" below).
 
 ## Pictures
 
@@ -216,3 +216,10 @@ The page text was copied unchanged, except for these points:
 
 - Of the 8 places without coordinates, only one could be confidently resolved: **Penang Bodhi Heart Sanctuary**, 5.436908, 100.297098 (from a place listing that names it specifically, cross-checked against its street address). Added to `src/map/places/penang-bodhi-heart-sanctuary.md`.
 - The other 7 could not be resolved with confidence (no geocodable address, an address OSM/Nominatim couldn't resolve to a building, or — in one case — a published address that turned out to be in a different city than the place's name). Left without coordinates; see the chat record of 20 November 2026 for what was found on each, to hand to Jayadhamma for confirmation.
+
+## Site review, 5 December 2026
+
+- Pali Resource Guide: the second link under "Ajahn Brahmali: A Key to the Exercises" had no button text, so it showed as an empty button. It is now "Download PDF (SuttaCentral forum)". The address is unchanged.
+- Straight apostrophes in the site's own text became curly, following the audit rule: the Myanmar visa guide (`src/resources/visa.md`), the note "This book is on the publisher’s website" on book pages (`src/_includes/book.njk`), three Meditation Map places, and the Ānandajoti collection notes. Quotation marks (single and double) were left as they were.
+- Checked: every internal link and anchor in the built pages, and every page on phone (390 px and 320 px), tablet and desktop widths, in light and dark. No horizontal overflow and no script errors. Links into `/resources/map/#place` depend on JavaScript (`src/assets/map.js`), as intended.
+- Outbound links were not rechecked this time: the checking environment could not reach outside sites. The last full check is the one of 20 November 2026.
