@@ -20,7 +20,7 @@ methods:
     lines:
       - {label: Name, value: "Agneta Haraldsson"}
       - {label: Phone number, value: "0761981414"}
-    note: 'Skriv t.ex. "Jaya" i inforutan, så min mor vet anledningen till donationen.'
+    note: 'Skriv t.ex. ”Jaya” i inforutan, så min mor vet anledningen till donationen.'
 # Example of one method (copy it under "methods:" and remove the leading "# "):
 # methods:
 #   - title: Bank transfer

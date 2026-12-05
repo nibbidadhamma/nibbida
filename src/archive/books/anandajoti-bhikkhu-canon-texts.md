@@ -27,7 +27,7 @@ items:
   cover_image: /assets/covers/anandajoti-bhikkhu-canon-texts-02.webp
   csv_row: 31
 - title: "Dhammapada, Dhamma Verses"
-  about: "The Dhamma Verses (Khuddaka Nikāya 2). The author’s website lists it in Pāli and English (EPUB dated 2017-08-02)."
+  about: "The Dhamma Verses (Khuddaka Nikāya 2). The author’s website lists it in Pali and English (EPUB dated 2017-08-02)."
   files:
   - name: EPUB
     file: anandajoti-dhammapada.epub
@@ -44,7 +44,7 @@ items:
   cover_image: /assets/covers/anandajoti-bhikkhu-canon-texts-04.webp
   csv_row: 27
 - title: "Udāna, Exalted Utterances"
-  about: "Khuddaka Nikāya 3. The author’s website lists it in Pāli and English (EPUB dated 2018-12-02)."
+  about: "Khuddaka Nikāya 3. The author’s website lists it in Pali and English (EPUB dated 2018-12-02)."
   formats:
   - name: EPUB
     label: EPUB at ancient-buddhist-texts.net
@@ -52,7 +52,7 @@ items:
   cover_image: /assets/covers/anandajoti-bhikkhu-canon-texts-05.webp
   csv_row: 78
 - title: "Khuddakapāṭha, The Short Readings"
-  about: "Khuddaka Nikāya 1. The author’s website lists it in Pāli and English (EPUB dated 2020-01-29)."
+  about: "Khuddaka Nikāya 1. The author’s website lists it in Pali and English (EPUB dated 2020-01-29)."
   formats:
   - name: EPUB
     label: EPUB at ancient-buddhist-texts.net
