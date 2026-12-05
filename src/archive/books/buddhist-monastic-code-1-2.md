@@ -3,6 +3,8 @@ title: "The Buddhist Monastic Code I & II"
 author: "Ṭhānissaro Bhikkhu"
 folder: dictionaries
 language: English
+cover_image: /assets/covers/buddhist-monastic-code-1-2.webp
+cover_credit: "The book’s own cover. Shown as a small thumbnail."
 formats:
 - name: "Online"
   label: "Open at dhammatalks.org"

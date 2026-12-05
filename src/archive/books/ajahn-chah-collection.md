@@ -13,6 +13,7 @@ items:
     file: "ajahn-chah-the-collected-teachings-of-ajahn-cha.epub"
   terms_check: true
   check_title: true
+  cover_image: /assets/covers/ajahn-chah-01.webp
   csv_row: 363
 - title: "On Meditation"
   files:
@@ -20,6 +21,7 @@ items:
     file: "ajahn-chah-on-meditation.epub"
   terms_check: true
   check_title: true
+  cover_image: /assets/covers/ajahn-chah-02.webp
   csv_row: 361
 - title: "A Taste of Freedom"
   about: "Wat Pah Nanachat; DharmaNet edition 1995."
@@ -30,6 +32,7 @@ items:
   - name: "PDF"
     file: "ajahn-chah-a-taste-of-freedom.pdf"
   terms_check: true
+  cover_image: /assets/covers/ajahn-chah-03.webp
   csv_row: 358
 - title: "A Tree in a Forest: A Collection of Ajahn Chah’s Similes"
   about: "Dhamma Garden, 1994."
@@ -38,6 +41,7 @@ items:
   - name: "PDF"
     file: "ajahn-chah-a-tree-in-a-forest.pdf"
   terms_check: true
+  cover_image: /assets/covers/ajahn-chah-04.webp
   csv_row: 359
 - title: "In Simple Terms: 108 Dhamma Similes"
   about: "Translated by Ṭhānissaro Bhikkhu."
@@ -45,5 +49,6 @@ items:
   - name: "Online"
     label: "Open at dhammatalks.org"
     url: "https://www.dhammatalks.org/books/InSimpleTerms/"
+  cover_image: /assets/covers/ajahn-chah-05.webp
   csv_row: 360
 ---

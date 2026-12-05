@@ -3,6 +3,8 @@ title: "Good Question Good Answer"
 author: "S. Dhammika"
 folder: various
 language: English
+cover_image: /assets/covers/good-question-good-answer.webp
+cover_credit: "The book’s own cover. Shown as a small thumbnail."
 files:
 - name: "PDF"
   file: "good-question-good-answer.pdf"

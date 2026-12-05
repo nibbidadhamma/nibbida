@@ -3,6 +3,8 @@ title: "The Three Basic Facts of Existence: III — Egolessness (Anattā)"
 author: "Nyanaponika Thera (editor)"
 folder: various
 language: English
+cover_image: /assets/covers/anatta-collected-essays.webp
+cover_credit: "The book’s own cover. Shown as a small thumbnail."
 files:
 - name: "PDF"
   file: "anatta-collected-essays.pdf"

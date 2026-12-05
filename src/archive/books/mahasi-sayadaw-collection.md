@@ -14,6 +14,7 @@ items:
   files:
   - name: "PDF"
     file: "mahasi-sayadaw-the-progress-of-insight.pdf"
+  cover_image: /assets/covers/mahasi-sayadaw-01.webp
   csv_row: 450
 - title: "Satipaṭṭhāna Vipassanā: Insight through Mindfulness"
   about: "Translated by U Pe Thin. The Wheel Publication No. 370/371 (BPS, 1990)."
@@ -21,6 +22,7 @@ items:
   files:
   - name: "PDF"
     file: "mahasi-sayadaw-satipatthana-vipassana.pdf"
+  cover_image: /assets/covers/mahasi-sayadaw-02.webp
   csv_row: 451
 - title: "To Nibbāna via the Noble Eightfold Path"
   about: "Translated by U Htin Fatt (1980). Edited by Bhikkhu Pesala, 2013."
@@ -29,6 +31,7 @@ items:
   - name: "PDF"
     file: "mahasi-sayadaw-to-nibbana-via-the-noble-eightfold-p.pdf"
   terms_check: true
+  cover_image: /assets/covers/mahasi-sayadaw-03.webp
   csv_row: 453
 - title: "On the Nature of Nibbāna"
   about: "Translated by U Htin Fatt (1981). Online edition edited by Bhikkhu Pesala, 2013."
@@ -37,6 +40,7 @@ items:
   - name: "PDF"
     file: "mahasi-sayadaw-on-the-nature-of-nibbana.pdf"
   terms_check: true
+  cover_image: /assets/covers/mahasi-sayadaw-04.webp
   csv_row: 448
 - title: "Fundamentals of Insight Meditation"
   about: "Translated by Maung Tha Noe (1981). Edited by Bhikkhu Pesala, 2013."
@@ -44,6 +48,7 @@ items:
   - name: "PDF"
     file: "mahasi-sayadaw-fundamentals-of-insight-meditation.pdf"
   terms_check: true
+  cover_image: /assets/covers/mahasi-sayadaw-05.webp
   csv_row: 446
 - title: "Buddhist Meditation and its Forty Subjects"
   about: "Translated by U Pe Thin. Edited by Bhikkhu Pesala, 2013 (Buddha Sāsana Council Press)."
@@ -51,6 +56,7 @@ items:
   - name: "PDF"
     file: "mahasi-sayadaw-buddhist-meditation-and-its-forty-su.pdf"
   terms_check: true
+  cover_image: /assets/covers/mahasi-sayadaw-06.webp
   csv_row: 445
 - title: "Thoughts on the Dhamma: Selected from His Discourses"
   about: "The Wheel Publication No. 298–300 (BPS, 1983). Reformatted by Bhikkhu Pesala, 2013."
@@ -58,6 +64,7 @@ items:
   files:
   - name: "PDF"
     file: "mahasi-sayadaw-thoughts-on-the-dhamma.pdf"
+  cover_image: /assets/covers/mahasi-sayadaw-07.webp
   csv_row: 452
 - title: "Maha-Si Insight Meditation"
   about: "Translated from Burmese by Uda Eriyagama Dhammajīva Mahā Thero. Vipassanā Fellowship digital edition."
@@ -66,6 +73,7 @@ items:
   - name: "PDF"
     file: "mahasi-sayadaw-maha-si-insight-meditation.pdf"
   terms_check: true
+  cover_image: /assets/covers/mahasi-sayadaw-08.webp
   csv_row: 447
 - title: "Brahmavihāra Dhamma"
   about: "BuddhaNet eBook edition."
@@ -73,6 +81,7 @@ items:
   - name: "PDF"
     file: "mahasi-sayadaw-brahmavihara-dhamma.pdf"
   terms_check: true
+  cover_image: /assets/covers/mahasi-sayadaw-09.webp
   csv_row: 444
 - title: "Practical Vipassanā Meditation Exercises"
   about: "A talk given to meditators on their induction at the Mahāsi Meditation Centre, Rangoon. Translated by U Nyi Nyi."
@@ -80,5 +89,6 @@ items:
   - name: "PDF"
     file: "mahasi-sayadaw-practical-vipassana-meditation-exerc.pdf"
   terms_check: true
+  cover_image: /assets/covers/mahasi-sayadaw-10.webp
   csv_row: 449
 ---

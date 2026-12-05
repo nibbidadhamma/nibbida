@@ -3,6 +3,8 @@ title: "Deepening Insight: Teachings on Vedanā in the Early Buddhist Discourses
 author: "Bhikkhu Anālayo"
 folder: various
 language: English
+cover_image: /assets/covers/deepening-insight.webp
+cover_credit: "The book’s own cover. Shown as a small thumbnail."
 files:
 - name: "PDF"
   file: "deepening-insight.pdf"

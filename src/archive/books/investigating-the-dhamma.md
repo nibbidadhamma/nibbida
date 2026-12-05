@@ -3,6 +3,8 @@ title: "Investigating the Dhamma: A Collection of Papers"
 author: "Bhikkhu Bodhi"
 folder: various
 language: English
+cover_image: /assets/covers/investigating-the-dhamma.webp
+cover_credit: "The book’s own cover. Shown as a small thumbnail."
 files:
 - name: "PDF"
   file: "investigating-the-dhamma.pdf"

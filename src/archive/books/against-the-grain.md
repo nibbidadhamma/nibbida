@@ -3,6 +3,8 @@ title: "Against the Grain: Disclosing Unscientific Postscript to Satipaṭṭhā
 author: "Mettiko Bhikkhu"
 folder: various
 language: English
+cover_image: /assets/covers/against-the-grain.webp
+cover_credit: "The book’s own cover. Shown as a small thumbnail."
 files:
 - name: "PDF"
   file: "against-the-grain.pdf"

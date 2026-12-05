@@ -3,6 +3,8 @@ title: "Pure Inspiration"
 author: "Nyanavimala Thera"
 folder: various
 language: English
+cover_image: /assets/covers/pure-inspiration.webp
+cover_credit: "The book’s own cover. Shown as a small thumbnail."
 files:
 - name: "EPUB"
   file: "pure-inspiration.epub"

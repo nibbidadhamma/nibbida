@@ -3,6 +3,8 @@ title: "The Clock of Vipassana Has Struck"
 author: "Sayagyi U Ba Khin, Pierluigi Confalonieri"
 folder: various
 language: English
+cover_image: /assets/covers/clock-of-vipassana-has-struck.webp
+cover_credit: "The book’s own cover. Shown as a small thumbnail."
 files:
 - name: "EPUB"
   file: "clock-of-vipassana-has-struck.epub"

@@ -3,6 +3,8 @@ title: "The Path of Purification (Visuddhimagga)"
 author: "Bhadantācariya Buddhaghosa, translated by Bhikkhu Ñāṇamoli"
 folder: various
 language: English
+cover_image: /assets/covers/path-of-purification.webp
+cover_credit: "The book’s own cover. Shown as a small thumbnail."
 files:
 - name: "PDF"
   file: "path-of-purification.pdf"

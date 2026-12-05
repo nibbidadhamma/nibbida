@@ -3,6 +3,8 @@ title: "Buddhist Women at the Time of the Buddha"
 author: "Hellmuth Hecker, translated by Sister Khema"
 folder: various
 language: English
+cover_image: /assets/covers/buddhist-women-time-of-the-buddha.webp
+cover_credit: "The book’s own cover. Shown as a small thumbnail."
 files:
 - name: "PDF"
   file: "buddhist-women-time-of-the-buddha.pdf"

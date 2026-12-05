@@ -3,6 +3,8 @@ title: "The Song of a Dusty Old Rag And Other Poems: A Miscellany of Mountain Dh
 author: "Ajaan Nico Jotidhammo"
 folder: various
 language: English
+cover_image: /assets/covers/song-of-a-dusty-old-rag.webp
+cover_credit: "The book’s own cover. Shown as a small thumbnail."
 files:
 - name: "PDF"
   file: "song-of-a-dusty-old-rag.pdf"

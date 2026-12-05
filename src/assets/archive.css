@@ -84,3 +84,8 @@
   .book-card dl{grid-template-columns:84px 1fr}
   .book-card h3{font-size:26px}
 }
+/* The books inside a collection, with their own small cover when there is one */
+.items li.has-cv{display:flex;gap:18px;align-items:flex-start}
+.items .it-cv{width:72px;height:auto;flex:none;box-shadow:0 2px 6px rgba(0,0,0,.35);margin-top:4px}
+.items .it-body{flex:1;min-width:0}
+@media(max-width:700px){.items .it-cv{width:56px}}

@@ -15,36 +15,42 @@ items:
   - name: "Online"
     label: "Open at dhammatalks.org"
     url: "https://www.dhammatalks.org/books/HandfulOfLeaves/"
+  cover_image: /assets/covers/thanissaro-bhikkhu-canon-texts-01.webp
   csv_row: 64
 - title: "Handful of Leaves, Volume 1: Dīgha Nikāya"
   formats:
   - name: "Online"
     label: "Open at dhammatalks.org"
     url: "https://www.dhammatalks.org/books/HandfulOfLeaves/"
+  cover_image: /assets/covers/thanissaro-bhikkhu-canon-texts-02.webp
   csv_row: 29
 - title: "Handful of Leaves, Volume 2: Majjhima Nikāya"
   formats:
   - name: "Online"
     label: "Open at dhammatalks.org"
     url: "https://www.dhammatalks.org/books/HandfulOfLeaves/"
+  cover_image: /assets/covers/thanissaro-bhikkhu-canon-texts-03.webp
   csv_row: 45
 - title: "Handful of Leaves, Volume 3: Saṃyutta Nikāya"
   formats:
   - name: "Online"
     label: "Open at dhammatalks.org"
     url: "https://www.dhammatalks.org/books/HandfulOfLeaves/"
+  cover_image: /assets/covers/thanissaro-bhikkhu-canon-texts-04.webp
   csv_row: 56
 - title: "Handful of Leaves, Volume 4: Aṅguttara Nikāya"
   formats:
   - name: "Online"
     label: "Open at dhammatalks.org"
     url: "https://www.dhammatalks.org/books/HandfulOfLeaves/"
+  cover_image: /assets/covers/thanissaro-bhikkhu-canon-texts-05.webp
   csv_row: 5
 - title: "Sutta Nipāta"
   formats:
   - name: "Online"
     label: "Open at dhammatalks.org"
     url: "https://www.dhammatalks.org/suttas/KN/StNp/"
+  cover_image: /assets/covers/thanissaro-bhikkhu-canon-texts-06.webp
   csv_row: 61
 - title: "Theragāthā and Therīgāthā"
   about: "At dhammatalks.org as Poems of the Elder Monks and Poems of the Elder Nuns."
@@ -55,29 +61,34 @@ items:
   - name: "Online"
     label: "Therīgāthā at dhammatalks.org"
     url: "https://www.dhammatalks.org/suttas/KN/Thig/"
+  cover_image: /assets/covers/thanissaro-bhikkhu-canon-texts-07.webp
   csv_row: 71
 - title: "Dhammapada"
   formats:
   - name: "Online"
     label: "Open at dhammatalks.org"
     url: "https://www.dhammatalks.org/suttas/KN/Dhp/"
+  cover_image: /assets/covers/thanissaro-bhikkhu-canon-texts-08.webp
   csv_row: 20
 - title: "Udāna"
   formats:
   - name: "Online"
     label: "Open at dhammatalks.org"
     url: "https://www.dhammatalks.org/suttas/KN/Ud/"
+  cover_image: /assets/covers/thanissaro-bhikkhu-canon-texts-09.webp
   csv_row: 77
 - title: "Itivuttaka"
   formats:
   - name: "Online"
     label: "Open at dhammatalks.org"
     url: "https://www.dhammatalks.org/suttas/KN/Iti/"
+  cover_image: /assets/covers/thanissaro-bhikkhu-canon-texts-10.webp
   csv_row: 35
 - title: "Khuddakapāṭha"
   formats:
   - name: "Online"
     label: "Open at dhammatalks.org"
     url: "https://www.dhammatalks.org/suttas/KN/Khp/"
+  cover_image: /assets/covers/thanissaro-bhikkhu-canon-texts-11.webp
   csv_row: 41
 ---

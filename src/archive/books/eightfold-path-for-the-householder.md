@@ -3,6 +3,8 @@ title: "The Eightfold Path for the Householder"
 author: "Jack Kornfield"
 folder: various
 language: English
+cover_image: /assets/covers/eightfold-path-for-the-householder.webp
+cover_credit: "The book’s own cover. Shown as a small thumbnail."
 files:
 - name: "PDF"
   file: "eightfold-path-for-the-householder.pdf"

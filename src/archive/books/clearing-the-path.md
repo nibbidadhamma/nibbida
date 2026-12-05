@@ -3,6 +3,8 @@ title: "Clearing the Path: Writings of Ñāṇavīra Thera (1960–1965)"
 author: "Ñāṇavīra Thera"
 folder: various
 language: English
+cover_image: /assets/covers/clearing-the-path.webp
+cover_credit: "The book’s own cover. Shown as a small thumbnail."
 files:
 - name: "PDF"
   file: "clearing-the-path.pdf"

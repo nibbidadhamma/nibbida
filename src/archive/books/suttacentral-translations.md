@@ -16,6 +16,7 @@ items:
   - name: "Online"
     label: "Read online at SuttaCentral"
     url: "https://suttacentral.net/dn"
+  cover_image: /assets/covers/suttacentral-translations-01.webp
   csv_row: 95
 - title: "Middle Discourses"
   author: "Bhikkhu Sujato"
@@ -24,6 +25,7 @@ items:
   - name: "Online"
     label: "Read online at SuttaCentral"
     url: "https://suttacentral.net/mn"
+  cover_image: /assets/covers/suttacentral-translations-02.webp
   csv_row: 96
 - title: "Linked Discourses"
   author: "Bhikkhu Sujato"
@@ -32,6 +34,7 @@ items:
   - name: "Online"
     label: "Read online at SuttaCentral"
     url: "https://suttacentral.net/sn"
+  cover_image: /assets/covers/suttacentral-translations-03.webp
   csv_row: 94
 - title: "Numbered Discourses"
   author: "Bhikkhu Sujato"
@@ -40,6 +43,7 @@ items:
   - name: "Online"
     label: "Read online at SuttaCentral"
     url: "https://suttacentral.net/an"
+  cover_image: /assets/covers/suttacentral-translations-04.webp
   csv_row: 97
 - title: "Theravāda Collection on Monastic Law"
   author: "Bhikkhu Brahmali"
@@ -48,6 +52,7 @@ items:
   - name: "Online"
     label: "Read online at SuttaCentral"
     url: "https://suttacentral.net/pli-tv-vi"
+  cover_image: /assets/covers/suttacentral-translations-05.webp
   csv_row: 98
 - title: "The Sutta Nipāta: A poetic translation"
   author: "Laurence Khantipalo Mills"
@@ -57,6 +62,7 @@ items:
   - name: "Online"
     label: "Read online at SuttaCentral"
     url: "https://suttacentral.net/snp"
+  cover_image: /assets/covers/suttacentral-translations-06.webp
   csv_row: 62
 - title: "Heartfelt Sayings: An uplifting translation of the Udāna"
   author: "Bhikkhu Sujato"
@@ -66,6 +72,7 @@ items:
   - name: "Online"
     label: "Read online at SuttaCentral"
     url: "https://suttacentral.net/ud"
+  cover_image: /assets/covers/suttacentral-translations-07.webp
   csv_row: 427
 - title: "Verses of the Senior Monks"
   author: "Bhikkhu Sujato"
@@ -74,6 +81,7 @@ items:
   - name: "Online"
     label: "Read online at SuttaCentral"
     url: "https://suttacentral.net/thag"
+  cover_image: /assets/covers/suttacentral-translations-08.webp
   csv_row: 72
 - title: "Verses of the Senior Nuns"
   author: "Bhikkhu Sujato and Jessica Walton"
@@ -82,5 +90,6 @@ items:
   - name: "Online"
     label: "Read online at SuttaCentral"
     url: "https://suttacentral.net/thig"
+  cover_image: /assets/covers/suttacentral-translations-09.webp
   csv_row: 75
 ---

@@ -3,6 +3,8 @@ title: "Bhikkhu Manual: All Chants with English Translations and Vinaya Notes"
 author: "Amaravati Publications"
 folder: dictionaries
 language: English
+cover_image: /assets/covers/bhikkhu-manual.webp
+cover_credit: "The book’s own cover. Shown as a small thumbnail."
 files:
 - name: "EPUB"
   file: "bhikkhu-manual.epub"

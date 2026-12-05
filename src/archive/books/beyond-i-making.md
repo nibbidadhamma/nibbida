@@ -3,6 +3,8 @@ title: "Beyond I-Making: A Contemplative Investigation of the Concept of Anattā
 author: "Ajahn Thiradhammo"
 folder: various
 language: English
+cover_image: /assets/covers/beyond-i-making.webp
+cover_credit: "The book’s own cover. Shown as a small thumbnail."
 files:
 - name: "PDF"
   file: "beyond-i-making.pdf"

@@ -3,6 +3,8 @@ title: "A Taste of Dhamma: A Collection of Mountain Dhamma Discourses"
 author: "Ajaan Nico Jotidhammo Thera"
 folder: various
 language: English
+cover_image: /assets/covers/a-taste-of-dhamma.webp
+cover_credit: "The book’s own cover. Shown as a small thumbnail."
 files:
 - name: "PDF"
   file: "a-taste-of-dhamma.pdf"

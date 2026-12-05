@@ -3,6 +3,8 @@ title: "Mae Chee Kaew: Her Journey to Spiritual Awakening & Enlightenment"
 author: "Bhikkhu Sīlaratano"
 folder: various
 language: English
+cover_image: /assets/covers/mae-chee-kaew.webp
+cover_credit: "The book’s own cover. Shown as a small thumbnail."
 files:
 - name: "EPUB"
   file: "mae-chee-kaew.epub"

@@ -3,6 +3,8 @@ title: "The Way to Ultimate Calm: Selected Discourses of Webu Sayādaw"
 author: "Webu Sayādaw"
 folder: various
 language: English
+cover_image: /assets/covers/way-to-ultimate-calm.webp
+cover_credit: "The book’s own cover. Shown as a small thumbnail."
 files:
 - name: "PDF"
   file: "way-to-ultimate-calm.pdf"

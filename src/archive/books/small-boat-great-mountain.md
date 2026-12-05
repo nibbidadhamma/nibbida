@@ -3,6 +3,8 @@ title: "Small Boat, Great Mountain"
 author: "Ajahn Amaro"
 folder: various
 language: English
+cover_image: /assets/covers/small-boat-great-mountain.webp
+cover_credit: "The book’s own cover. Shown as a small thumbnail."
 formats:
 - name: "Online"
   label: "Open at abhayagiri.org"

@@ -16,6 +16,7 @@ items:
     file: "amaravati-chanting-book-chanting-book-volume-one.epub"
   - name: "PDF"
     file: "amaravati-chanting-book-chanting-book-volume-one.pdf"
+  cover_image: /assets/covers/amaravati-chanting-book-01.webp
   csv_row: 123
 - title: "Chanting Book · Volume Two: Suttas, Parittas and Funeral Chanting"
   about: "ISBN 978-1-78432-032-4."
@@ -24,5 +25,6 @@ items:
     file: "amaravati-chanting-book-chanting-book-volume-two.epub"
   - name: "PDF"
     file: "amaravati-chanting-book-chanting-book-volume-two.pdf"
+  cover_image: /assets/covers/amaravati-chanting-book-02.webp
   csv_row: 124
 ---

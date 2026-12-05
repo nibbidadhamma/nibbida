@@ -14,6 +14,7 @@ items:
   - name: "PDF"
     file: "ayya-khema-being-nobody-going-nowhere.pdf"
   terms_check: true
+  cover_image: /assets/covers/ayya-khema-01.webp
   csv_row: 400
 - title: "The Meditative Mind"
   files:
@@ -21,6 +22,7 @@ items:
     file: "ayya-khema-the-meditative-mind.epub"
   terms_check: true
   check_title: true
+  cover_image: /assets/covers/ayya-khema-02.webp
   csv_row: 402
 - title: "Within Our Own Hearts"
   about: "Twelve talks given at the Parappaduwa Nuns Island in Sri Lanka. BPS (BP 518 S)."
@@ -28,6 +30,7 @@ items:
   - name: "PDF"
     file: "ayya-khema-within-our-own-hearts.pdf"
   terms_check: true
+  cover_image: /assets/covers/ayya-khema-03.webp
   csv_row: 403
 - title: "All of Us: Beset by Birth, Decay and Death"
   about: "Twelve talks. BPS (BP 521 S)."
@@ -35,6 +38,7 @@ items:
   - name: "PDF"
     file: "ayya-khema-all-of-us.pdf"
   terms_check: true
+  cover_image: /assets/covers/ayya-khema-04.webp
   csv_row: 399
 - title: "Meditating on No-Self: A Dhamma Talk"
   about: "Bodhi Leaves No. 95 (BPS, 1983)."
@@ -42,5 +46,6 @@ items:
   files:
   - name: "PDF"
     file: "ayya-khema-meditating-on-no-self.pdf"
+  cover_image: /assets/covers/ayya-khema-05.webp
   csv_row: 401
 ---

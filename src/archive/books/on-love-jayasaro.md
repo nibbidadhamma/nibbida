@@ -3,6 +3,8 @@ title: "On Love"
 author: "Ajahn Jayasaro"
 folder: various
 language: English
+cover_image: /assets/covers/on-love-jayasaro.webp
+cover_credit: "The book’s own cover. Shown as a small thumbnail."
 files:
 - name: "EPUB"
   file: "on-love-jayasaro.epub"
