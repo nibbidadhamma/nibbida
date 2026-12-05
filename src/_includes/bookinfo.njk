@@ -25,7 +25,6 @@
 {% if d.collection %}<dt>Books</dt><dd>{{ d.items | length }}</dd>{% else %}<dt>Formats</dt><dd>{% if d.available %}{{ d.available }}{% else %}{{ d | formatNames | replace(" · ", ", ") }}{% endif %}</dd>{% endif %}
 {% if d.source %}<dt>Source</dt><dd>{% if d.source_url %}<a href="{{ d.source_url }}">{{ d.source }}</a>{% else %}{{ d.source }}{% endif %}</dd>{% endif %}
 {% if d.terms %}<dt>Terms</dt><dd>{{ d.terms }}</dd>{% endif %}
-{% if d.cover_credit and (d.cover_image | coverFile) %}<dt>Cover</dt><dd>{{ d.cover_credit }}</dd>{% endif %}
 </dl>
 {% if d.collection %}
 <p class="note-line">The books of this collection are listed below.</p>

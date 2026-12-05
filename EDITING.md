@@ -260,3 +260,11 @@ files:
 - Topics (December 2026, approved by Jayadhamma): Meditation, Teacher biographies, Suttas and translations, Dhamma talks and essays, Vinaya, Chanting, Pali study (`topics` in `src/_data/archive.yaml`). A book lists its topics in its own file, e.g. `topics: [meditation, biographies]`; a collection carries the topics of its books. Topics were given only where the book's title, subtitle or description says so; six books have none yet (Geography of Early Buddhism, The Gracious Flow of Dharma, For the Benefit of Many, Towards the End of Forgiveness, The Song of a Dusty Old Rag, The Broken Gong). A topic chip shows only when some book has that topic, so "Pali study" is hidden for now.
 - Descriptions (December 2026): 51 books that had no `about` now have one, quoted word for word from the book itself: the e-book's own description, its subtitle, its back cover, or the first sentence of its preface, foreword or introduction (each says which). The source texts are in `import/descriptions-from-files.csv`. Books whose own pages gave nothing usable keep no description.
 - Format buttons (December 2026): every link and hosted file shows as a button with a small drawn icon (a page with the format on it for EPUB, PDF and others; an open book for reading online; an arrow for a page with all formats), the format in capitals and, under it, where it comes from ("Download from pariyatti.org", "at suttacentral.net"). The icons are inline SVG in `src/_includes/bookinfo.njk`; the button data comes from the `bookButtons` filter. On phones each button takes the full width.
+
+## Cover line removed (5 December 2026)
+
+The "Cover" line was taken off the cards and book pages (Jayadhamma: not useful for the reader). `cover_credit` stays in the book files as a record of where each cover came from.
+
+## Collection name plates (5 December 2026)
+
+The small uppercase name on each collection's board was too small to read (Jayadhamma). Each collection picture now has a plate at the top in the folder's color, with "COLLECTION" and the name in large serif type over up to three lines; a `shelf_label` with " · " puts the second part on its own italic line (e.g. Ānandajoti / Chanting). The spines are shorter to make room.
