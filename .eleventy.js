@@ -122,9 +122,40 @@ module.exports = function (eleventyConfig) {
   // The buttons of a book or of a book inside a collection: its links ("formats"), and its files
   // hosted on this site ("files"), but only the files that are already in src/archive/files.
   const hostedFile = (f) => f && f.file && fs.existsSync("src/archive/files/" + f.file);
+  // The format buttons of a book: its own hosted files first, then links. Each button knows its
+  // format (for the icon), whether it is a file or a page, and the site it goes to.
+  const host = (u) => {
+    try {
+      return new URL(u).hostname.replace(/^(www|download)\./, "");
+    } catch (e) {
+      return "";
+    }
+  };
+  const isFile = (u) => /\.(epub|pdf|mobi|azw3|zip)(\?|#|$)/i.test(u || "");
   eleventyConfig.addFilter("bookButtons", (d) => {
-    const links = (d.formats || []).map((f) => ({ name: f.name, label: f.label || "Open " + f.name, url: f.url, local: false }));
-    const files = (d.files || []).filter(hostedFile).map((f) => ({ name: f.name, label: f.label || "Download " + f.name, url: "/archive/files/" + f.file, local: true }));
+    const links = (d.formats || []).map((f) => {
+      const file = isFile(f.url);
+      const name = String(f.name);
+      const online = /^online$/i.test(name);
+      return {
+        name,
+        kind: file ? name.toLowerCase() : online ? "online" : "page",
+        title: online ? "Read online" : file ? name : "All formats",
+        sub: (file ? "Download from " : online ? "at " : "on ") + host(f.url),
+        label: f.label || (file ? "Download " + name : "Open " + name),
+        url: f.url,
+        local: false,
+      };
+    });
+    const files = (d.files || []).filter(hostedFile).map((f) => ({
+      name: f.name,
+      kind: String(f.name).toLowerCase(),
+      title: f.name,
+      sub: "Download",
+      label: f.label || "Download " + f.name,
+      url: "/archive/files/" + f.file,
+      local: true,
+    }));
     return files.concat(links);
   });
   // Format names for the shelf line under a cover ("EPUB · PDF"); files that are not here yet still count.

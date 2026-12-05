@@ -128,3 +128,18 @@
 .book-card .pc-copy + .pc-close{margin-left:0}
 .chips.topics{align-items:center}
 .chips .lab{font:13px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-right:4px}
+/* Format buttons: an icon (document with its format, open book, or arrow), the format, and where it comes from */
+.buttons.fbtns{display:flex;flex-wrap:wrap;gap:10px}
+.page a.fbtn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:7px 14px 7px 10px;border:1px solid var(--accent);color:var(--accent);background:transparent;text-decoration:none;line-height:1.15;transition:background .15s,color .15s}
+.page a.fbtn:hover{background:var(--accent);color:var(--bg)}
+.page a.fbtn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.fbtn .fi{width:26px;height:30px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}
+.fbtn .fi text{fill:currentColor;stroke:none;font:700 6.4px Arial,sans-serif;letter-spacing:.02em}
+.fbtn .ft{display:flex;flex-direction:column}
+.fbtn .ft b{font:700 14px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.fbtn .ft small{font:13px Arial,sans-serif;opacity:.8;margin-top:2px}
+.book-card .items .fbtn{min-height:44px;padding:5px 12px 5px 8px}
+.book-card .items .fbtn .fi{width:22px;height:26px}
+.book-card .items .fbtn .ft b{font-size:13px}
+.book-card .items .fbtn .ft small{font-size:12px}
+@media(max-width:700px){.buttons.fbtns{gap:8px}.page a.fbtn{flex:1 1 100%;min-width:0}.fbtn .ft small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}.fbtn .ft{min-width:0}}
