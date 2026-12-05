@@ -44,6 +44,11 @@ items:
   cover_image: /assets/covers/ajahn-chah-04.webp
   csv_row: 359
 - title: "In Simple Terms: 108 Dhamma Similes"
+  summary: |
+    A collection of 108 short similes by Ajahn Chah, each making a point of Dhamma through one everyday image: a block of ice, a lost wallet, a saw, rivers, monkeys. Ṭhānissaro Bhikkhu translated them mainly from a 1995 Thai collection compiled by Ajahn Chah’s students, rearranged their order, and retranslated some of them from new transcripts of the talks.
+
+    In his introduction the translator explains that he polished the similes as little as possible, to keep the open, thought-provoking quality they have in Ajahn Chah’s own words. The book is a companion to *It’s Like This*.
+  summary_based_on: "blurb, contents, introduction"
   about: "Translated by Ṭhānissaro Bhikkhu."
   formats:
   - name: "EPUB"
