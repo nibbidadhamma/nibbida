@@ -11,4 +11,5 @@ files:
 terms_check: true
 csv_row: 10
 topics: [suttas, vinaya]
+about: "The e-book’s own description: “Selections of the stories found in the Mahavagga and Cullavagga”"
 ---

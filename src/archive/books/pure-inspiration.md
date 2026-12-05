@@ -11,4 +11,5 @@ files:
 terms_check: true
 csv_row: 470
 topics: [biographies]
+about: "From the preface: “The German-born Ven. Ñāṇavimala was one of the great forest monks living in Sri Lanka in modern times.”"
 ---

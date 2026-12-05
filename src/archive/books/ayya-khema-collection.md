@@ -18,6 +18,7 @@ items:
   cover_image: /assets/covers/ayya-khema-01.webp
   csv_row: 400
 - title: "The Meditative Mind"
+  about: "Subtitle: “Ten Dhamma Talks from a Meditation Retreat Held in 1987 in Sri Lanka”"
   files:
   - name: "EPUB"
     file: "ayya-khema-the-meditative-mind.epub"

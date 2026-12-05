@@ -11,4 +11,5 @@ files:
 terms_check: true
 csv_row: 24
 topics: [suttas]
+about: "The e-book’s own description: “This much-beloved collection of 423 short verses from the Pali Canon has been studied and learned by heart over the centuries by millions of Buddhists around the world.”"
 ---

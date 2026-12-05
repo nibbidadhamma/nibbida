@@ -11,4 +11,5 @@ files:
 terms_check: true
 csv_row: 425
 topics: [meditation]
+about: "Subtitle: “How tranquillity worsted insight in the Satipaṭṭhāna Sutta”"
 ---

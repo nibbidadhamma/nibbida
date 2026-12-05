@@ -11,4 +11,5 @@ files:
 terms_check: true
 csv_row: 394
 topics: [meditation]
+about: "From the introduction: “The aim of this book is to provide instruction and reflection on Buddhist meditation as taught by Ajahn Sumedho, using material extracted from talks he gave in the early 1980s.”"
 ---

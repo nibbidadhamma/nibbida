@@ -13,4 +13,5 @@ files:
 terms_check: true
 csv_row: 80
 topics: [suttas, vinaya]
+about: "The e-book’s own description: “A complete English translation of the Pali Vinayapiṭaka”"
 ---

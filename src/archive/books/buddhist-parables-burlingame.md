@@ -11,4 +11,5 @@ files:
 terms_check: true
 csv_row: 15
 topics: [suttas]
+about: "From the preface: “This volume contains upwards of two hundred similes, allegories, parables, fables, and other illustrative stories and anecdotes, found in the Pāli Buddhist texts, and said to have been employed, either by the Buddha himself or by his followers, for the purpose of conveying religious and ethical lessons and the lessons of common sense.”"
 ---

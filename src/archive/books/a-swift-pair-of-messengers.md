@@ -11,4 +11,5 @@ files:
 terms_check: true
 csv_row: 426
 topics: [meditation]
+about: "Subtitle: “Calm with insight in the Buddha’s words”"
 ---

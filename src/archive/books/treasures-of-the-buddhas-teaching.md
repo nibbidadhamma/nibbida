@@ -11,4 +11,5 @@ files:
 terms_check: true
 csv_row: 397
 topics: [talks]
+about: "From the introduction: “This book is a collection of passages from the Buddhist scriptures, with commentaries. It presents a basic outline of the life of the Buddha, his teachings (Dhamma) and the monastic community (Sangha) which he founded, the traditional ‘Triple Gem’ of Buddhism.”"
 ---

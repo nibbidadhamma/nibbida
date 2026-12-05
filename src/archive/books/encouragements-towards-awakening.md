@@ -11,4 +11,5 @@ files:
 terms_check: true
 csv_row: 404
 topics: [meditation]
+about: "From the preface: “These ‘Encouragements’ will hopefully be of use to people on retreat, especially a long retreat.”"
 ---

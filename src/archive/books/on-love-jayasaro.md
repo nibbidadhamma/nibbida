@@ -11,4 +11,5 @@ files:
 terms_check: true
 csv_row: 369
 topics: [talks]
+about: "From the foreword: “This small book began life as a Dhamma talk given in the Thai language.”"
 ---

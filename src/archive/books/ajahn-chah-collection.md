@@ -16,6 +16,7 @@ items:
   cover_image: /assets/covers/ajahn-chah-01.webp
   csv_row: 363
 - title: "On Meditation"
+  about: "From the foreword: “This small booklet is a selection of some of his teachings dealing specifically with meditation practice.”"
   files:
   - name: "EPUB"
     file: "ajahn-chah-on-meditation.epub"

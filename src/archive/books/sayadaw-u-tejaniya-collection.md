@@ -49,6 +49,7 @@ items:
   cover_image: /assets/covers/sayadaw-u-tejaniya-04.webp
   csv_row: 483
 - title: "What Is the Right Attitude for Meditation?"
+  about: "From the back cover: “When you start understanding things as they are (paññā), faith will grow stronger. Only when stability of mind (samādhi) is established, you will start understanding things as they are.”"
   files:
   - name: "PDF"
     file: "sayadaw-u-tejaniya-what-is-the-right-attitude-for-medit.pdf"

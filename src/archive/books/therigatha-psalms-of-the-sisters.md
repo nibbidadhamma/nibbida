@@ -11,4 +11,5 @@ files:
 terms_check: true
 csv_row: 74
 topics: [suttas]
+about: "The e-book’s own description: “Psalms of the Sisters, with the chronicle from the commentary by Dhammapāla entitled ‘The Elucidation of the Highest Meaning’”"
 ---

@@ -11,4 +11,5 @@ files:
 terms_check: true
 csv_row: 393
 topics: [talks]
+about: "From the preface: “Buddha-Nature, Human Nature is a book about our environment and the effects that Buddhism has had and can have upon it.”"
 ---

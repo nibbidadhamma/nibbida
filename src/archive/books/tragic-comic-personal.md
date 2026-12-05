@@ -11,4 +11,5 @@ files:
 terms_check: true
 csv_row: 460
 topics: [talks]
+about: "Subtitle: “Selected Letters of Ñanavira Thera”"
 ---

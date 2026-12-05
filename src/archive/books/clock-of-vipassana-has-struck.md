@@ -11,4 +11,5 @@ files:
 terms_check: true
 csv_row: 488
 topics: [biographies]
+about: "The e-book’s own description: “The writings and teachings of Sayagyi U Ba Khin, the teacher of S.N. Goenka, collected together under one cover, with biographical information and a commentary by S.N. Goenka.”"
 ---

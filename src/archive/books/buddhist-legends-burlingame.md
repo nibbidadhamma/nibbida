@@ -11,4 +11,5 @@ files:
 terms_check: true
 csv_row: 9
 topics: [suttas]
+about: "The e-book’s own description: “An English translation of the origin stories of the Dhammapada verses found in the commentary”"
 ---
