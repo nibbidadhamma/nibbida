@@ -6,14 +6,14 @@ language: English
 recommended: true
 cover_image: /assets/covers/numbered-discourses.webp
 cover_credit: "SuttaCentral. Shown as a small thumbnail."
-available: Online · downloads
 formats:
-- name: Online
-  label: Read online at SuttaCentral
-  url: https://suttacentral.net/an
-- name: Downloads
-  label: Downloads at SuttaCentral
-  url: https://suttacentral.net/editions/an/en/sujato
+- name: "Online"
+  label: "Read online at SuttaCentral"
+  url: "https://suttacentral.net/an"
+- name: "All formats"
+  label: "All formats at SuttaCentral"
+  url: "https://suttacentral.net/edition/an/en/sujato?lang=en"
+  offers: ["EPUB", "HTML", "Print ZIP"]
 about: The Book of the Numbered Discourses in English, from SuttaCentral.
 source: SuttaCentral
 source_url: https://suttacentral.net/an

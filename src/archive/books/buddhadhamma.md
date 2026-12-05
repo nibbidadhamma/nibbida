@@ -6,11 +6,17 @@ language: English
 recommended: true
 cover_image: /assets/covers/buddhadhamma.webp
 cover_credit: "Buddhadhamma Foundation. Shown as a small thumbnail."
-available: PDF · EPUB · MOBI
 formats:
-- name: Download
-  label: Download at buddhadhamma.github.io
-  url: https://buddhadhamma.github.io
+- name: "EPUB"
+  label: "Download EPUB (buddhadhamma.github.io)"
+  url: "https://buddhadhamma.github.io/includes/docs/Buddhadhamma.epub"
+- name: "PDF"
+  label: "Download PDF (buddhadhamma.github.io)"
+  url: "https://buddhadhamma.github.io/includes/docs/Buddhadhamma.pdf"
+- name: "All formats"
+  label: "All formats at buddhadhamma.github.io"
+  url: "https://buddhadhamma.github.io"
+  offers: ["Online", "EPUB", "PDF", "MOBI"]
 about: The English translation of Phra Payutto’s Buddhadhamma (Fourth Edition, 2021).
 source: Buddhadhamma Foundation
 source_url: https://buddhadhamma.github.io

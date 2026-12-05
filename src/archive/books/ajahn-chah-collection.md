@@ -46,9 +46,16 @@ items:
 - title: "In Simple Terms: 108 Dhamma Similes"
   about: "Translated by Ṭhānissaro Bhikkhu."
   formats:
-  - name: "Online"
-    label: "Open at dhammatalks.org"
+  - name: "EPUB"
+    label: "Download EPUB (dhammatalks.org)"
+    url: "https://www.dhammatalks.org/Archive/Writings/Ebooks/InSimpleTerms_251013.epub"
+  - name: "PDF"
+    label: "Download PDF (dhammatalks.org)"
+    url: "https://www.dhammatalks.org/Archive/Writings/Ebooks/InSimpleTerms_251113.pdf"
+  - name: "All formats"
+    label: "All formats at dhammatalks.org"
     url: "https://www.dhammatalks.org/books/InSimpleTerms/"
+    offers: ["Online", "EPUB", "PDF", "AZW3", "KEPUB"]
   cover_image: /assets/covers/ajahn-chah-05.webp
   csv_row: 360
 topics: [meditation]
