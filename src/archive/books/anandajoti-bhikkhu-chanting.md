@@ -25,20 +25,18 @@ items:
     url: "https://ancient-buddhist-texts.net/Texts-and-Translations/Daily-Chanting/Daily-Chanting.epub"
   cover_image: /assets/covers/anandajoti-bhikkhu-chanting-02.webp
   csv_row: 128
-- title: "Chanting For Meditators"
+- title: "Chanting for Meditators"
   files:
   - name: "EPUB"
     file: "anandajoti-bhikkhu-chanting-chanting-for-meditators.epub"
   terms_check: true
-  check_title: true
   cover_image: /assets/covers/anandajoti-bhikkhu-chanting-03.webp
   csv_row: 127
-- title: "Blessing Chants"
+- title: "Blessing Chants (Sotthiparittaṁ)"
   files:
   - name: "EPUB"
     file: "anandajoti-bhikkhu-chanting-blessing-chants.epub"
   terms_check: true
-  check_title: true
   cover_image: /assets/covers/anandajoti-bhikkhu-chanting-04.webp
   csv_row: 125
 - title: "Thai Chanting"
@@ -46,7 +44,6 @@ items:
   - name: "EPUB"
     file: "anandajoti-bhikkhu-chanting-thai-chanting.epub"
   terms_check: true
-  check_title: true
   cover_image: /assets/covers/anandajoti-bhikkhu-chanting-05.webp
   csv_row: 134
 ---

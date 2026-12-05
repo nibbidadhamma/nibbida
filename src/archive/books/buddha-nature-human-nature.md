@@ -9,6 +9,5 @@ files:
 - name: "EPUB"
   file: "buddha-nature-human-nature.epub"
 terms_check: true
-check_title: true
 csv_row: 393
 ---

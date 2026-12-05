@@ -1,5 +1,5 @@
 ---
-title: "Selections From The Connected Discourses"
+title: "Selections from The Connected Discourses of the Buddha"
 author: "Bhikkhu Bodhi"
 folder: various
 language: English
@@ -9,6 +9,5 @@ files:
 - name: "EPUB"
   file: "selections-connected-discourses.epub"
 terms_check: true
-check_title: true
 csv_row: 416
 ---

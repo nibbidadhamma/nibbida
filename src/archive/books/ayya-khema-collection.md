@@ -22,7 +22,6 @@ items:
   - name: "EPUB"
     file: "ayya-khema-the-meditative-mind.epub"
   terms_check: true
-  check_title: true
   cover_image: /assets/covers/ayya-khema-02.webp
   csv_row: 402
 - title: "Within Our Own Hearts"

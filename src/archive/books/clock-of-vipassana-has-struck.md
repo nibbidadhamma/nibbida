@@ -9,6 +9,5 @@ files:
 - name: "EPUB"
   file: "clock-of-vipassana-has-struck.epub"
 terms_check: true
-check_title: true
 csv_row: 488
 ---

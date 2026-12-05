@@ -13,7 +13,6 @@ items:
   - name: "EPUB"
     file: "ajahn-chah-the-collected-teachings-of-ajahn-cha.epub"
   terms_check: true
-  check_title: true
   cover_image: /assets/covers/ajahn-chah-01.webp
   csv_row: 363
 - title: "On Meditation"
@@ -21,7 +20,6 @@ items:
   - name: "EPUB"
     file: "ajahn-chah-on-meditation.epub"
   terms_check: true
-  check_title: true
   cover_image: /assets/covers/ajahn-chah-02.webp
   csv_row: 361
 - title: "A Taste of Freedom"

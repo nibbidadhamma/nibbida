@@ -10,58 +10,52 @@ source: "Vipassana Research Institute (Jatak Tales)"
 source_url: "https://www.tipitaka.org"
 terms: "Not checked for the Cowell volumes. The Jatak Tales say they were taken from www.tipitaka.org, where they are freely available."
 items:
-- title: "Jataka Vol. 1"
+- title: "The Jātaka, Vol. I"
   author: "E.B. Cowell (editor)"
   files:
   - name: "EPUB"
     file: "jataka-jataka-vol-1.epub"
   terms_check: true
-  check_title: true
   cover_image: /assets/covers/jataka-01.webp
   csv_row: 82
-- title: "Jataka Vol. 2"
+- title: "The Jātaka, Vol. II"
   author: "E.B. Cowell (editor)"
   files:
   - name: "EPUB"
     file: "jataka-jataka-vol-2.epub"
   terms_check: true
-  check_title: true
   cover_image: /assets/covers/jataka-02.webp
   csv_row: 83
-- title: "Jataka Vol. 3"
+- title: "The Jātaka, Vol. III"
   author: "E.B. Cowell (editor)"
   files:
   - name: "EPUB"
     file: "jataka-jataka-vol-3.epub"
   terms_check: true
-  check_title: true
   cover_image: /assets/covers/jataka-03.webp
   csv_row: 84
-- title: "Jataka Vol. 4"
+- title: "The Jātaka, Vol. IV"
   author: "E.B. Cowell (editor)"
   files:
   - name: "EPUB"
     file: "jataka-jataka-vol-4.epub"
   terms_check: true
-  check_title: true
   cover_image: /assets/covers/jataka-04.webp
   csv_row: 85
-- title: "Jataka Vol. 5"
+- title: "The Jātaka, Vol. V"
   author: "E.B. Cowell (editor)"
   files:
   - name: "EPUB"
     file: "jataka-jataka-vol-5.epub"
   terms_check: true
-  check_title: true
   cover_image: /assets/covers/jataka-05.webp
   csv_row: 86
-- title: "Jataka Vol. 6"
+- title: "The Jātaka, Vol. VI"
   author: "E.B. Cowell (editor)"
   files:
   - name: "EPUB"
     file: "jataka-jataka-vol-6.epub"
   terms_check: true
-  check_title: true
   cover_image: /assets/covers/jataka-06.webp
   csv_row: 87
 - title: "Jatak Tales, Book 1"

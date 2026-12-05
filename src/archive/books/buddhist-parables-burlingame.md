@@ -9,6 +9,5 @@ files:
 - name: "EPUB"
   file: "buddhist-parables-burlingame.epub"
 terms_check: true
-check_title: true
 csv_row: 15
 ---

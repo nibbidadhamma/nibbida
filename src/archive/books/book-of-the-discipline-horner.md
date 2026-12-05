@@ -1,5 +1,5 @@
 ---
-title: "Vinaya Pitaka: The Book Of The Discipline"
+title: "The Book of the Discipline (Vinayapiṭaka)"
 author: "I.B. Horner"
 folder: canon
 language: English
@@ -11,6 +11,5 @@ files:
 - name: "MOBI"
   file: "book-of-the-discipline-horner.mobi"
 terms_check: true
-check_title: true
 csv_row: 80
 ---

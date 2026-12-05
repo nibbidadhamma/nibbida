@@ -52,6 +52,7 @@ These are marked X but are sale books or say not to share them. They need the pu
 ## Titles and authors
 
 - Titles of the PDFs were taken from the books' own title pages; titles of books linked to dhammatalks.org, SuttaCentral and ancient-buddhist-texts.net from those sites. These keep their diacritics.
+- Update, December 2026: all 50 titles have since been read from the books themselves and corrected (see `import/titles-from-files.csv` and EDITING.md). The note below is kept as it was.
 - The EPUB titles could not be read here. They are the Drive file names, unchanged, and marked `check_title: true` in their files. After hosting, `import/hosted-metadata.csv` gives the titles inside the books to compare. Entries with unchecked titles:
 
 - `a-history-of-mindfulness`

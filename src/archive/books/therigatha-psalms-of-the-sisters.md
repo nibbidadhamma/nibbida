@@ -1,6 +1,6 @@
 ---
-title: "Therigatha: Psalms Of The Sisters"
-author: "Rhys Davids"
+title: "Psalms of the Sisters"
+author: "Mrs. C.A.F. Rhys Davids"
 folder: canon
 language: English
 cover_image: /assets/covers/therigatha-psalms-of-the-sisters.webp
@@ -9,6 +9,5 @@ files:
 - name: "EPUB"
   file: "therigatha-psalms-of-the-sisters.epub"
 terms_check: true
-check_title: true
 csv_row: 74
 ---

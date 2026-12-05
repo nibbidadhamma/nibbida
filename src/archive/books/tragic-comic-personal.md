@@ -9,6 +9,5 @@ files:
 - name: "EPUB"
   file: "tragic-comic-personal.epub"
 terms_check: true
-check_title: true
 csv_row: 460
 ---
