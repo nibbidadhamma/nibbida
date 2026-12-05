@@ -4,6 +4,7 @@ author: "Ānandajoti Bhikkhu"
 folder: chanting
 language: English
 collection: true
+shelf_label: "Ānandajoti · Chanting"
 about: "Ānandajoti Bhikkhu’s chanting books on one page."
 source: "ancient-buddhist-texts.net"
 source_url: "https://www.ancient-buddhist-texts.net/"

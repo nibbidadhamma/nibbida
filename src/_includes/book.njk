@@ -13,7 +13,7 @@ plain: true
 <p class="subtitle">{{ author }}</p>
 {{ "D3-B" | ornament("orn-d3b orn-title") | safe }}
 <div class="detail">
-<div class="detail-cover">{{ cover(title, author, fo.tone, "lg", "", cover_image | coverFile, collection) }}</div>
+<div class="detail-cover">{{ cover(title, author, fo.tone, "lg", "", cover_image | coverFile, collection, shelf_label) }}</div>
 <div class="detail-info">
 {{ info(me, fo, 2) }}
 </div>

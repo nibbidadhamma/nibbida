@@ -4,6 +4,7 @@ author: "Ṭhānissaro Bhikkhu"
 folder: various
 language: English
 collection: true
+shelf_label: "Ṭhānissaro Bhikkhu"
 about: "Essays, study guides and treatises by Ṭhānissaro Bhikkhu, the larger works first. All are offered free at dhammatalks.org."
 source: "dhammatalks.org"
 source_url: "https://www.dhammatalks.org/ebook_index.html"

@@ -4,6 +4,7 @@ author: "Ajahn Chah"
 folder: various
 language: English
 collection: true
+shelf_label: "Ajahn Chah"
 about: "Books of Ajahn Chah’s teachings, the larger works first."
 source: "Various publishers"
 items:

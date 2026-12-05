@@ -4,6 +4,7 @@ author: "E. B. Cowell (editor); Vipassana Research Institute"
 folder: canon
 language: English
 collection: true
+shelf_label: "Jātaka"
 about: "All the Jātaka books of the archive on one page: the six volumes of the translation edited by E. B. Cowell, then the six books of Jatak Tales from the Vipassana Research Institute. The revised edition by Ānandajoti Bhikkhu has its own page."
 source: "Vipassana Research Institute (Jatak Tales)"
 source_url: "https://www.tipitaka.org"

@@ -4,6 +4,7 @@ author: "Ajahn Mahā Boowa Ñāṇasampanno"
 folder: various
 language: English
 collection: true
+shelf_label: "Ajahn Mahā Boowa"
 about: "Books by and about Ajahn Mahā Boowa, the larger works first. Most were published by Forest Dhamma Books."
 source: "Forest Dhamma Books"
 source_url: "https://forestdhamma.org/"

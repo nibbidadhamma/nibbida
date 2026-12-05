@@ -4,6 +4,7 @@ author: "Bhikkhu Sujato and others"
 folder: canon
 language: English
 collection: true
+shelf_label: "SuttaCentral"
 about: "Translations published by SuttaCentral, the larger works first. Each book can be read online at SuttaCentral, which also offers EPUB and PDF downloads on its edition pages."
 source: "SuttaCentral"
 source_url: "https://suttacentral.net/"

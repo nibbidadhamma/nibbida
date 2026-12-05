@@ -13,10 +13,11 @@
 {%- endfor %}
 </svg>
 {%- endmacro -%}
-{%- macro cover(title, author, tone, size, imprint, image, collection) -%}
+{%- macro cover(title, author, tone, size, imprint, image, collection, label) -%}
 {%- if collection %}
 <div class="cv coll{% if size %} {{ size }}{% endif %}" style="--cv:{{ tone }}" aria-hidden="true">
 {{- spines() -}}
+<span class="board">{{ label or author }}</span>
 </div>
 {%- elif image %}
 <div class="cv has-img{% if size %} {{ size }}{% endif %}" aria-hidden="true"><img class="cvi" src="{{ image | url }}" alt="" loading="lazy"></div>

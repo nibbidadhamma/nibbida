@@ -4,6 +4,7 @@ author: "Sayadaw U Tejaniya (Ashin Tejaniya)"
 folder: various
 language: English
 collection: true
+shelf_label: "Sayadaw U Tejaniya"
 about: "Books by Sayadaw U Tejaniya. They are gifts of Dhamma and must not be sold."
 source: "ashintejaniya.org"
 source_url: "https://www.ashintejaniya.org"

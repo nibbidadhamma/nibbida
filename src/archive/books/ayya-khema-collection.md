@@ -4,6 +4,7 @@ author: "Ayya Khema"
 folder: various
 language: English
 collection: true
+shelf_label: "Ayya Khema"
 about: "Dhamma talks and meditation instructions by Ayya Khema. Most were published by the Buddhist Publication Society."
 source: "Buddhist Publication Society"
 source_url: "https://www.bps.lk/"

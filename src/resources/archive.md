@@ -11,12 +11,12 @@ description: More than 300 free Buddhist books.
 
 Below are the books chosen for this site, starting with the recommended ones. Choose a book to open its card with all its information and links. Cover pictures are small thumbnails and belong to their publishers. If you are a rights holder and would like one removed, please [write to me](mailto:nibbidadhamma@gmail.com).
 
+<!--shelf-->
+
 The books are either from modern meditation teachers and scholars, or translations of the Buddhist canon and its commentaries. The main language in the archive is English, but there’s also a Swedish and German folder. Later on, more languages might also be added with the help of others.
 
 > *"Dhammadāna is the noblest among practices of gifts, as it lies in offering the knowledge of the dhamma to sentient beings. Gift (dāna) of the teaching on reality (dhamma)."*  
 > – Pali English Glossary
-
-<!--shelf-->
 
 {{ "C3-B" | ornament("orn-c3b orn-between") | safe }}
 

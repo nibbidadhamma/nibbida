@@ -4,6 +4,7 @@ author: "Mahāsi Sayādaw"
 folder: various
 language: English
 collection: true
+shelf_label: "Mahāsi Sayādaw"
 about: "Books and talks by Mahāsi Sayādaw, most in the editions of Bhikkhu Pesala (2013) for the Association for Insight Meditation."
 source: "Association for Insight Meditation"
 source_url: "https://aimwell.org/mahasi.html"

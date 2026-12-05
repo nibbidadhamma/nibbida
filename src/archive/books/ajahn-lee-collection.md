@@ -4,6 +4,7 @@ author: "Ajaan Lee Dhammadharo"
 folder: various
 language: English
 collection: true
+shelf_label: "Ajaan Lee"
 about: "Talks and writings of Ajaan Lee, translated by Ṭhānissaro Bhikkhu and offered free at dhammatalks.org."
 source: "dhammatalks.org"
 source_url: "https://www.dhammatalks.org/ebook_index.html"

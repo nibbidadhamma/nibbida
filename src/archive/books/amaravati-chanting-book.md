@@ -4,6 +4,7 @@ author: "Amaravati Publications"
 folder: chanting
 language: English
 collection: true
+shelf_label: "Amaravati Chanting"
 about: "Pāli and English. Edited by Ajahn Amaro and Ajahn Gavesako, 2021."
 source: "Forest Sangha"
 source_url: "https://www.forestsangha.org"

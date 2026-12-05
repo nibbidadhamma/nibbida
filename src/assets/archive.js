@@ -22,7 +22,11 @@
       // A search looks through all books, also when "Recommended" is selected.
       var inFolder =
         folder === "all" ||
-        (folder === "recommended" ? words.length > 0 || b.getAttribute("data-rec") === "1" : b.getAttribute("data-folder") === folder);
+        (folder === "recommended"
+          ? words.length > 0 || b.getAttribute("data-rec") === "1"
+          : folder === "collections"
+          ? b.getAttribute("data-coll") === "1"
+          : b.getAttribute("data-folder") === folder);
       var ok =
         inFolder &&
         words.every(function (w) {
@@ -50,9 +54,11 @@
   });
   apply();
 
-  // The book card (as on the Meditation Map page): a click on a book opens its card above the shelf,
-  // with Previous and Next through the books that are shown. Without this script the links open the book pages.
+  // The book card (as on the Meditation Map page): a click on a book opens its card as a drawer
+  // under the row of that book, with Previous and Next through the books that are shown.
+  // Without this script the links open the book pages.
   var card = document.getElementById("book-card");
+  var home = card.parentNode;
   var current = null;
   var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   function tpl(slug) {
@@ -63,12 +69,21 @@
       return !b.hidden;
     });
   }
+  function bookOf(slug) {
+    return shelf.querySelector('.bk[data-slug="' + slug + '"]');
+  }
   function closeCard() {
     if (!current) return;
+    var bk = bookOf(current);
     card.hidden = true;
     card.innerHTML = "";
+    home.insertBefore(card, shelf);
+    books.forEach(function (b) {
+      b.classList.remove("on");
+    });
     current = null;
     if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+    if (bk && !bk.hidden) bk.focus({ preventScroll: true });
   }
   function button(text, fn, cls) {
     var b = document.createElement("button");
@@ -78,16 +93,31 @@
     b.addEventListener("click", fn);
     return b;
   }
+  // Puts the card after the last shown book of the row of the given book, as a full-width row.
+  function place(bk) {
+    home.insertBefore(card, shelf);
+    var top = bk.offsetTop;
+    var row = shown().filter(function (b) {
+      return b.offsetTop === top;
+    });
+    var last = row[row.length - 1] || bk;
+    shelf.insertBefore(card, last.nextSibling);
+  }
+  function reveal(bk) {
+    var r = card.getBoundingClientRect();
+    if (r.top < 0 || r.top > window.innerHeight * 0.75) {
+      bk.scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "start" });
+    }
+  }
   function openCard(slug, scroll) {
     var t = tpl(slug);
-    if (!t) return false;
+    var bk = bookOf(slug);
+    if (!t || !bk) return false;
     current = slug;
     card.innerHTML = "";
     card.appendChild(t.content.cloneNode(true));
     var list = shown();
-    var i = list.findIndex(function (b) {
-      return b.getAttribute("data-slug") === slug;
-    });
+    var i = list.indexOf(bk);
     var nav = document.createElement("div");
     nav.className = "card-nav";
     if (list.length > 1 && i > -1) {
@@ -106,22 +136,30 @@
     card.appendChild(nav);
     card.hidden = false;
     books.forEach(function (b) {
-      b.classList.toggle("on", b.getAttribute("data-slug") === slug);
+      b.classList.toggle("on", b === bk);
     });
+    place(bk);
     history.replaceState(null, "", "#" + slug);
     if (scroll) {
-      card.scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "start" });
+      reveal(bk);
       card.focus({ preventScroll: true });
     }
     return true;
   }
+  var resizing;
+  window.addEventListener("resize", function () {
+    clearTimeout(resizing);
+    resizing = setTimeout(function () {
+      if (current) place(bookOf(current));
+    }, 150);
+  });
   function go(step) {
     var list = shown();
     var i = list.findIndex(function (b) {
       return b.getAttribute("data-slug") === current;
     });
     var next = list[(i + step + list.length) % list.length];
-    if (next) openCard(next.getAttribute("data-slug"), card.getBoundingClientRect().top < 0);
+    if (next) openCard(next.getAttribute("data-slug"), true);
   }
   shelf.addEventListener("click", function (e) {
     var a = e.target.closest ? e.target.closest(".bk") : null;
@@ -134,7 +172,7 @@
   // A link such as /resources/archive/#ajahn-lee-collection opens that card.
   var start = decodeURIComponent(location.hash.slice(1));
   if (start && tpl(start)) {
-    var bk = shelf.querySelector('.bk[data-slug="' + start + '"]');
+    var bk = bookOf(start);
     if (bk && bk.hidden) {
       var all = ctl.querySelector('.chip[data-folder="all"]');
       if (all) all.click();

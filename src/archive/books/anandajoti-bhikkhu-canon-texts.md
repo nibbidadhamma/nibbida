@@ -4,6 +4,7 @@ author: Ānandajoti Bhikkhu
 folder: canon
 language: English
 collection: true
+shelf_label: "Ānandajoti · Canon"
 about: Eight translations and editions of canonical texts by Ānandajoti Bhikkhu, the larger works first. The author’s website is ancient-buddhist-texts.net.
 source: ancient-buddhist-texts.net
 source_url: https://www.ancient-buddhist-texts.net/

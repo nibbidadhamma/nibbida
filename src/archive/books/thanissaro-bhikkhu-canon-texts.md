@@ -4,6 +4,7 @@ author: "Ṭhānissaro Bhikkhu"
 folder: canon
 language: English
 collection: true
+shelf_label: "Ṭhānissaro · Canon"
 about: "Ṭhānissaro Bhikkhu’s translations from the Sutta Piṭaka: the Handful of Leaves anthologies first, then the books of the Khuddaka Nikāya. All are offered free at dhammatalks.org."
 source: "dhammatalks.org"
 source_url: "https://www.dhammatalks.org/suttas/"
