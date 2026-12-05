@@ -1,7 +1,7 @@
 ---
 name: Bukit Bendera Sitavana Vihara
 continent: Asia
-line: Northern Malaysia
+line: Penang, Malaysia
 traditions:
 - Other Theravāda
 google: https://www.google.com/maps/search/?api=1&query=Bukit+Bendera+Sitavana+Vihara
