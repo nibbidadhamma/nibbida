@@ -9,4 +9,4 @@ lng: 14.9838636
 google: https://www.google.com/maps/search/?api=1&query=Samanadipa+Forest+Buddhist+Monastery
 website: https://samanadipa.org/
 ---
-A small forest monastery established in 2016, following the Buddha's teaching as preserved in the Pali Nikāyas and the Vinaya. Its main purpose is seclusion for monks, and male and female visitors and overnight guests are welcome. Dāna-based.
+A small forest monastery established in 2016, following the Buddha’s teaching as preserved in the Pali Nikāyas and the Vinaya. Its main purpose is seclusion for monks, and male and female visitors and overnight guests are welcome. Dāna-based.
