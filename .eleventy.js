@@ -137,11 +137,13 @@ module.exports = function (eleventyConfig) {
       const file = isFile(f.url);
       const name = String(f.name);
       const online = /^online$/i.test(name);
+      const offers = (f.offers || []).filter((o) => !/^online$/i.test(o));
+      const reads = (f.offers || []).some((o) => /^online$/i.test(o));
       return {
         name,
         kind: file ? name.toLowerCase() : online ? "online" : "page",
         title: online ? "Read online" : file ? name : "All formats",
-        sub: (file ? "Download from " : online ? "at " : "on ") + host(f.url),
+        sub: offers.length ? (reads ? "Read online, " : "") + offers.join(", ") + " on " + host(f.url) : (file ? "Download from " : online ? "at " : "on ") + host(f.url),
         label: f.label || (file ? "Download " + name : "Open " + name),
         url: f.url,
         local: false,
@@ -159,7 +161,13 @@ module.exports = function (eleventyConfig) {
     return files.concat(links);
   });
   // Format names for the shelf line under a cover ("EPUB · PDF"); files that are not here yet still count.
-  eleventyConfig.addFilter("formatNames", (d) => [...new Set((d.files || []).map((f) => f.name).concat((d.formats || []).map((f) => f.name)))].join(" · "));
+  // A link to a publisher's page lists, under offers, the formats that page has; those are named instead of the link.
+  const FORMAT_ORDER = ["Online", "EPUB", "PDF", "AZW3", "KEPUB", "MOBI", "HTML", "Print ZIP", "Audiobook"];
+  eleventyConfig.addFilter("formatNames", (d) => {
+    const names = (d.files || []).map((f) => f.name).concat((d.formats || []).flatMap((f) => f.offers || [f.name]));
+    const rank = (n) => (FORMAT_ORDER.indexOf(n) + 1 || 99);
+    return [...new Set(names)].sort((a, b) => rank(a) - rank(b)).join(" · ");
+  });
   // True when a book (or a book in a collection) has a file listed that is not in src/archive/files yet.
   eleventyConfig.addFilter("fileSoon", (d) => (d.files || []).some((f) => !hostedFile(f)) && !(d.files || []).some(hostedFile));
 

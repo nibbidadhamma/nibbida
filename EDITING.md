@@ -268,3 +268,13 @@ The "Cover" line was taken off the cards and book pages (Jayadhamma: not useful 
 ## Collection name plates (5 December 2026)
 
 The small uppercase name on each collection's board was too small to read (Jayadhamma). Each collection picture now has a plate at the top in the folder's color, with "COLLECTION" and the name in large serif type over up to three lines; a `shelf_label` with " · " puts the second part on its own italic line (e.g. Ānandajoti / Chanting). The spines are shorter to make room.
+
+## Real formats and direct links (5 December 2026)
+
+Cards no longer say only "Online" or "Downloads" where the publisher's page offers more (Jayadhamma). A link to a publisher's page is now named "All formats" and carries `offers:`, the formats that page has, checked on 5 December 2026; the shelf line, the Formats line and the button list them.
+
+- dhammatalks.org (31 entries): direct EPUB and PDF buttons from import/direct-links.csv, plus "All formats" (read online, EPUB, PDF, AZW3, KEPUB; Wings and Beyond Desire & Passion also an audiobook). The file names carry a build date; old dated files stay online, so a link keeps working but may serve an older edition after a revision.
+- Abhayagiri (Small Boat, Great Mountain; Stillness Flowing), Forest Dhamma (Uncommon Wisdom), buddhadhamma.github.io (Buddhadhamma), ancient-buddhist-texts.net (The Jātaka): direct EPUB and PDF plus "All formats".
+- SuttaCentral: the download pages moved from /editions/… to /edition/…?lang=en. Cards link the edition page (EPUB, HTML, print ZIP; no PDF), not the files, because the files are renamed on every rebuild and the old links break.
+- Sutta Nipāta (Mills): SuttaCentral has no Mills edition to download; the old link opened Sujato's Anthology of Discourses. The card now links Mills's translation online, starting at Snp 1.1.
+- Not checked: Breathing Like a Buddha (Amaravati's page needs a browser); it still says "Download".
