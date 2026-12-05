@@ -53,12 +53,38 @@ module.exports = function (eleventyConfig) {
   });
 
   // Lower case without accents, for the search box ("dhammadana" finds "Dhammadāna").
-  eleventyConfig.addFilter("plain", (s) =>
-    String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+  // Also folds common spellings of Pali names, so "nyanavira" finds "Ñāṇavīra" and "ajaan" finds "Ajahn".
+  // The same folding is in src/assets/archive.js (norm); keep the two alike.
+  const plain = (s) =>
+    String(s || "")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase()
+      .replace(/ny/g, "n")
+      .replace(/\b(ajaan|ajarn|achaan|acharn)\b/g, "ajahn")
+      .replace(/\bacharya\b/g, "acariya");
+  eleventyConfig.addFilter("plain", plain);
+
+  // Everyone named as author of a book or of a book inside a collection, for the author filter.
+  eleventyConfig.addFilter("authorList", (books) => {
+    const seen = new Map();
+    const add = (a) => {
+      if (!a) return;
+      const k = plain(a);
+      if (!seen.has(k)) seen.set(k, { name: a, key: k });
+    };
+    (books || []).forEach((b) => {
+      add(b.data.author);
+      (b.data.items || []).forEach((i) => add(i.author));
+    });
+    return [...seen.values()].sort((x, y) => x.key.localeCompare(y.key));
+  });
+  eleventyConfig.addFilter("authorKeys", (d) =>
+    "|" + [d.author].concat((d.items || []).map((i) => i.author)).filter(Boolean).map(plain).join("|") + "|"
   );
 
   // The titles and authors of the books inside a collection, so the search box finds them.
-  eleventyConfig.addFilter("itemText", (items) => (items || []).map((i) => [i.title, i.author].filter(Boolean).join(" ")).join(" "));
+  eleventyConfig.addFilter("itemText", (items) => (items || []).map((i) => [i.title, i.author, i.about].filter(Boolean).join(" ")).join(" "));
 
   // All book cards, sorted by title. Prints a warning for cards with missing or unknown fields.
   eleventyConfig.addCollection("books", (api) => {

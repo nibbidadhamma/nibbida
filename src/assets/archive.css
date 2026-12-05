@@ -119,3 +119,10 @@
   .book-card .line{font-size:16px}
   .shelf .book-card{margin:4px 0 20px}
 }
+/* Author filter and the copy-link button */
+.auth{display:block;margin-top:16px}
+.auth span{display:block;font:13px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.auth select{width:100%;max-width:520px;font:19px EB,Georgia,serif;color:var(--ink);background:var(--bg);border:1px solid var(--accent);padding:10px 12px;min-height:48px}
+.auth select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.book-card .pc-copy{margin-left:auto}
+.book-card .pc-copy + .pc-close{margin-left:0}

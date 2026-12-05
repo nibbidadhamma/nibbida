@@ -12,23 +12,33 @@
   var none = document.querySelector(".none");
   var pressed = ctl.querySelector('.chip[aria-pressed="true"]');
   var folder = pressed ? pressed.getAttribute("data-folder") : "all";
+  var authorSel = ctl.querySelector(".auth select");
+  // Same folding as the "plain" filter in .eleventy.js.
   function norm(s) {
-    return s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+    return s
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase()
+      .replace(/ny/g, "n")
+      .replace(/\b(ajaan|ajarn|achaan|acharn)\b/g, "ajahn")
+      .replace(/\bacharya\b/g, "acariya");
   }
   function apply() {
     var words = norm(input.value).split(/\s+/).filter(Boolean);
+    var who = authorSel ? authorSel.value : "";
     var shown = 0;
     books.forEach(function (b) {
-      // A search looks through all books, also when "Recommended" is selected.
+      // A search or an author looks through all books, also when "Recommended" is selected.
       var inFolder =
         folder === "all" ||
         (folder === "recommended"
-          ? words.length > 0 || b.getAttribute("data-rec") === "1"
+          ? words.length > 0 || who !== "" || b.getAttribute("data-rec") === "1"
           : folder === "collections"
           ? b.getAttribute("data-coll") === "1"
           : b.getAttribute("data-folder") === folder);
       var ok =
         inFolder &&
+        (who === "" || b.getAttribute("data-authors").indexOf("|" + who + "|") > -1) &&
         words.every(function (w) {
           return b.getAttribute("data-search").indexOf(w) > -1;
         });
@@ -42,6 +52,11 @@
     apply();
     closeCard();
   });
+  if (authorSel)
+    authorSel.addEventListener("change", function () {
+      apply();
+      closeCard();
+    });
   chips.forEach(function (c) {
     c.addEventListener("click", function () {
       folder = c.getAttribute("data-folder");
@@ -132,6 +147,25 @@
         go(1);
       }));
     }
+    var copy = button("Copy link", function () {
+      var url = location.origin + location.pathname + "#" + slug;
+      var done = function () {
+        copy.textContent = "Link copied";
+        setTimeout(function () {
+          copy.textContent = "Copy link";
+        }, 2000);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done, function () {
+          fallback(url);
+          done();
+        });
+      } else {
+        fallback(url);
+        done();
+      }
+    }, "pc-btn pc-copy");
+    nav.appendChild(copy);
     nav.appendChild(button("Close", closeCard, "pc-btn pc-close"));
     card.appendChild(nav);
     card.hidden = false;
@@ -153,6 +187,19 @@
       if (current) place(bookOf(current));
     }, 150);
   });
+  function fallback(text) {
+    var t = document.createElement("textarea");
+    t.value = text;
+    t.setAttribute("readonly", "");
+    t.style.position = "fixed";
+    t.style.opacity = "0";
+    document.body.appendChild(t);
+    t.select();
+    try {
+      document.execCommand("copy");
+    } catch (e) {}
+    document.body.removeChild(t);
+  }
   function go(step) {
     var list = shown();
     var i = list.findIndex(function (b) {
