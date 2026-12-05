@@ -94,7 +94,7 @@ The Links page now combines Jayadhamma's older list with *Online Dhamma Resource
 
 - Audio: the typo `("n tune")` became `("in tune")`. The old "Stream here or download here" links became a player, a Download button and an "On archive.org" button. The Solitude MP3 address was changed from a numbered archive.org server to the stable form.
 - Links: "Meditation Map of the Dharma" became "...of the Dhamma", "Pali Resoure Guide" became "Pali Resource Guide", and the heading lines were rewritten for the new design ("Good places to read and listen", "Dhamma sites, publishers and podcasts."). The Swedish group of links was left out. "BuddhaDharma:" lost its colon.
-- Donate: the headline is the proverb. The intro no longer names the mother and the kappiya, and the bank, Swish and Revolut details were left off the page at first (they were added on 20 November 2026; see "Donate page, 20 November 2026" below).
+- Donate: the headline is the proverb. The bank, Swish and Revolut details were left off the page at first (they were added on 20 November 2026; see "Donate page, 20 November 2026" below).
 
 ## Pictures
 
@@ -223,3 +223,9 @@ The page text was copied unchanged, except for these points:
 - Straight apostrophes in the site's own text became curly, following the audit rule: the Myanmar visa guide (`src/resources/visa.md`), the note "This book is on the publisher’s website" on book pages (`src/_includes/book.njk`), three Meditation Map places, and the Ānandajoti collection notes. Quotation marks (single and double) were left as they were.
 - Checked: every internal link and anchor in the built pages, and every page on phone (390 px and 320 px), tablet and desktop widths, in light and dark. No horizontal overflow and no script errors. Links into `/resources/map/#place` depend on JavaScript (`src/assets/map.js`), as intended.
 - Outbound links were not rechecked this time: the checking environment could not reach outside sites. The last full check is the one of 20 November 2026.
+- Follow-ups, decided by Jayadhamma on 5 December 2026 ("do what you can"):
+  - "Pāli" became "Pali" in the site's own text: "canonical Pali style" (Pali guide, Ajahn Brahmali's Key) and "lists it in Pali and English" (three items of the Ānandajoti collection). "Tipiṭaka Pāli Reader" is the app's name and keeps the diacritic.
+  - Warder, "Introduction to Pali": the dead audiobuddha.org PDF was replaced with the wiswo.org copy (`https://wiswo.org/books/_resources/book-reference-pdfs/Warder-2001-Introduction-to-Pali.pdf`), checked as the right file on 20 November.
+  - Buddha-Vacana: both entries were removed from `src/_data/links.yaml` after a month offline. The old addresses were `https://www.buddha-vacana.org/` (Pali learning platform with word-by-word glossaries for selected suttas) and `http://www.buddha-vacana.org/fr/index.html` (La Parole du Bouddha, the French version). Add them back if the site returns.
+  - Donate: the intro names the mother and the kappiya, so the old note that said it did not was removed. Under the ways to give, one line again invites visitors to write to meet in person or offer food.
+  - Double quotation marks in the site's own text are now curly too (Audio descriptions, Pali guide book titles, visa guide, and the Swish note, which uses the Swedish form ”Jaya”). Quotations from other sources, such as the Dhammapada verse on the archive page, keep their original characters.

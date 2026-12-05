@@ -80,7 +80,6 @@ groups:
     id: education
     items:
       - {name: "Digital Dictionary of Buddhism", url: "http://buddhism-dict.net/", text: "Large, scholarly online dictionary of Buddhist terms, texts, and people (requires login/guest access)."}
-      - {name: "La Parole du Bouddha", url: "http://www.buddha-vacana.org/fr/index.html", text: "French version of Buddha-Vacana offering Pāli suttas side-by-side with French translations."}
       - {name: "Abhidhamma.com", url: "https://abhidhamma.com/", text: "Dedicated to the Theravāda Abhidhamma with systematic explanations and digital translations."}
       - {name: "Agama (Buddhason)", url: "https://agama.buddhason.org/", text: "Chinese-language digital library providing Āgama sūtras alongside parallel Pāli texts."}
       - {name: "Virtual Autopsy (Australian Museum)", url: "https://autopsy2021.australian.museum/", text: "Interactive exhibit of a forensic autopsy; useful for contemplating the body and impermanence."}
@@ -104,7 +103,6 @@ groups:
       - {name: "Schatztruhe Pali-Kanon", url: "https://schatztruhe-palikanon.net/", text: "German website providing structured explanations and study resources for the Pāli Canon."}
       - {name: "Sobhana.net", url: "https://sobhana.net/", text: "Audio-visual library of Dhamma talks, sutta chants, and texts in Pāli and English."}
       - {name: "TipitakaPali.org", url: "https://tipitakapali.org/", text: "Platform for the Chaṭṭha Saṅgāyana Tipiṭaka with integrated dictionaries and search tools."}
-      - {name: "Buddha-Vacana", url: "https://www.buddha-vacana.org/", text: "Pāli learning platform with word-by-word glossaries for selected suttas."}
       - {name: "BuddhaNet", url: "https://www.buddhanet.net/", text: "Long-standing directory of Buddhist centers, eBooks, and global resources."}
       - {name: "Dhamma.ru", url: "https://www.dhamma.ru/", text: "Russian-language website offering Theravāda translations, books, and meditation guidance."}
       - {name: "Dhamma Wheel", url: "https://www.dhammawheel.com/", text: "Large English-language discussion forum focused on Theravāda Buddhism."}
