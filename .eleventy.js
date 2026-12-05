@@ -163,6 +163,10 @@ module.exports = function (eleventyConfig) {
   // Format names for the shelf line under a cover ("EPUB · PDF"); files that are not here yet still count.
   // A link to a publisher's page lists, under offers, the formats that page has; those are named instead of the link.
   const FORMAT_ORDER = ["Online", "EPUB", "PDF", "AZW3", "KEPUB", "MOBI", "HTML", "Print ZIP", "Audiobook"];
+  // Paragraphs of a longer text, split on blank lines.
+  // One paragraph of a summary: escaped, with *title* set in italics.
+  eleventyConfig.addFilter("para", (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/\*([^*]+)\*/g, "<em>$1</em>"));
+  eleventyConfig.addFilter("split", (s, sep) => String(s || "").split(sep).map((x) => x.trim()).filter(Boolean));
   eleventyConfig.addFilter("formatNames", (d) => {
     const names = (d.files || []).map((f) => f.name).concat((d.formats || []).flatMap((f) => f.offers || [f.name]));
     const rank = (n) => (FORMAT_ORDER.indexOf(n) + 1 || 99);

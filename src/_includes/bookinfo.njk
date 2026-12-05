@@ -18,6 +18,7 @@
 </p>
 {%- endmacro -%}
 {%- macro info(d, fo, h) -%}
+{%- if d.summary %}{% for para in d.summary | trim | split("\n\n") %}<p class="summary">{{ para | para | safe }}</p>{% endfor %}{% endif %}
 {% if d.about %}<p class="about">{{ d.about }}</p>{% endif %}
 <dl>
 <dt>Folder</dt><dd>{{ fo.title }}</dd>
@@ -50,7 +51,8 @@
 <div class="it-body">
 <h{{ h }} class="it-title">{{ it.title }}</h{{ h }}>
 {% if it.author %}<p class="by">{{ it.author }}</p>{% endif %}
-{% if it.about %}<p>{{ it.about }}</p>{% endif %}
+{%- if it.summary %}{% for para in it.summary | trim | split("\n\n") %}<p class="summary">{{ para | para | safe }}</p>{% endfor %}{% endif %}
+{% if it.about %}<p class="it-about">{{ it.about }}</p>{% endif %}
 {% if it.terms %}<p class="note-line">{{ it.terms }}</p>{% endif %}
 {% if bl.length %}{{ buttons(bl) }}{% endif %}
 {% if it | fileSoon %}<p class="note-line">{{ it | formatNames }} · the file will be added here soon.</p>{% endif %}
