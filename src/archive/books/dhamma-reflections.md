@@ -13,4 +13,5 @@ about: Fifty-three essays by Bhikkhu Bodhi, first published by the BPS in newsle
 source: Buddhist Publication Society
 source_url: https://bps.lk/book/dhamma-reflections
 terms: © Buddhist Publication Society.
+topics: [talks]
 ---

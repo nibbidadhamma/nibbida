@@ -13,4 +13,5 @@ about: A life of the Buddha told in the words of the Pali Canon, translated, sel
 source: Buddhist Publication Society
 source_url: https://bps.lk/book/the-life-of-the-buddha
 terms: © Buddhist Publication Society. Not to be reproduced without the publisher’s permission.
+topics: [biographies, suttas]
 ---

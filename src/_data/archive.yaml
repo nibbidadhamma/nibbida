@@ -18,3 +18,20 @@ folders:
   - slug: german
     title: German Dhamma Writings
     tone: "#aa9aa0"
+# Topics for the topic filter on the archive page. A book lists its topics in its own file
+# (topics: [meditation, suttas]); a topic chip shows only when some book has it.
+topics:
+  - slug: meditation
+    title: Meditation
+  - slug: biographies
+    title: Teacher biographies
+  - slug: suttas
+    title: Suttas and translations
+  - slug: talks
+    title: Dhamma talks and essays
+  - slug: vinaya
+    title: Vinaya
+  - slug: chanting
+    title: Chanting
+  - slug: pali
+    title: Pali study

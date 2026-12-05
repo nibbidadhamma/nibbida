@@ -15,4 +15,5 @@ about: The English translation of Phra Payutto’s Buddhadhamma (Fourth Edition,
 source: Buddhadhamma Foundation
 source_url: https://buddhadhamma.github.io
 terms: © Buddhadhamma Foundation 2021. Distribution rights are reserved by the Foundation.
+topics: [talks]
 ---

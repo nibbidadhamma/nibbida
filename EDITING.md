@@ -184,7 +184,7 @@ The page text was copied unchanged, except for these points:
 - A collection is a book file with `collection: true` and a list `items:` instead of `formats:`. On the shelf it shows a picture of book spines (colors follow the folder) and "Collection · N books". Its page lists every book in it, each with buttons. The search box also finds the books inside a collection.
 - Each item has `title`, optional `author` and `about`, and `formats` (`name`, `url`, optional `label`). Items are shown in the order written: larger works first.
 - Example: `src/archive/books/anandajoti-bhikkhu-canon-texts.md`. The build warns if a collection has no items or an item has no title or format.
-- Items link to files in the Dhamma-Dāna Drive archive. Nothing is hosted on this site.
+- Items link to the publisher (`formats`) or to a file hosted on this site (`files`, see below). The archive no longer links to Google Drive; the build warns about any Drive link.
 
 ## Link check, 5 November 2026
 
@@ -229,3 +229,34 @@ The page text was copied unchanged, except for these points:
   - Buddha-Vacana: both entries were removed from `src/_data/links.yaml` after a month offline. The old addresses were `https://www.buddha-vacana.org/` (Pali learning platform with word-by-word glossaries for selected suttas) and `http://www.buddha-vacana.org/fr/index.html` (La Parole du Bouddha, the French version). Add them back if the site returns.
   - Donate: the intro names the mother and the kappiya, so the old note that said it did not was removed. Under the ways to give, one line again invites visitors to write to meet in person or offer food.
   - Double quotation marks in the site's own text are now curly too (Audio descriptions, Pali guide book titles, visa guide, and the Swish note, which uses the Swedish form ”Jaya”). Quotations from other sources, such as the Dhammapada verse on the archive page, keep their original characters.
+
+
+## Archive: book cards and hosted files (December 2026)
+
+- On the archive page, a click on a book opens its card above the shelf, in the style of the place card on the Meditation Map page: cover, title, author, description, folder, language, formats, source, terms and buttons; a collection also lists its books. Previous and Next go through the books that are shown (they follow the search and the folder buttons). A link such as `/resources/archive/#ajahn-lee-collection` opens that card. Without JavaScript each book opens its own page, as before.
+- The card and the book page are built from the same template (`src/_includes/bookinfo.njk`).
+- A book hosted on this site lists its files instead of links:
+
+```
+files:
+  - name: PDF
+    file: beyond-i-making.pdf
+```
+
+  The file goes in `src/archive/files/`. The button appears only when the file is there; until then the card says "The file will be added here soon." The same works for a book inside a collection.
+- `import/to-host.csv` lists the files to host with their Drive source and status (`host` = the book's own terms allow it; `check` = terms not yet cleared). `tools/fetch-drive-files.py` copies the files from Drive and reads the titles inside them. See `import/dda-site-report.md` for the full list, the books left out and the open questions.
+- `check_title: true` marks a title taken from the Drive file name and not yet checked against the book. `terms_check: true` marks a file whose terms are not cleared. `csv_row` is the row in `dda-books.csv`.
+- Archive page text: the sentence with the Google Drive link was removed, and "Choose a book to open its card with all its information and links." was added.
+- Covers (December 2026): Jayadhamma wants each book's original cover, as for the recommended books. Every single book and every book inside a collection has `cover_image: /assets/covers/<name>.webp`; the picture is used only when the file exists, otherwise the generated cover stays. `tools/make-covers.py` takes the cover from the book file itself (the EPUB's cover image or the PDF's first page), resized to 420 px high, unchanged otherwise. `import/covers.csv` lists the covers; books without a cover are written to `import/covers-missing.csv`. Collections keep the spine picture on the shelf; their books show their small covers in the list.
+- Design pass (December 2026):
+  - The card now opens inside the shelf, as a full-width row right under the row of the chosen book, instead of above the shelf. The shelf line is drawn by each book (`.shelf .bk::after`), so the rows need no fixed height and the card is as tall as its content. Close or Escape puts the card away and returns to the book.
+  - The shelf no longer says "file soon"; the card says it.
+  - A collection's spine picture shows its name on the board (`shelf_label` in the book file, else the author). The chip "Collections" shows only the collections.
+  - On phones the card's cover and title stand side by side; the books inside a collection are listed in a tighter form with small covers.
+  - Archive page text: the shelf now comes right after the opening paragraph and "Below are the books…". The paragraph "The books are either from modern meditation teachers…" and the Pali English Glossary quote now follow the shelf. No wording changed.
+- Titles (December 2026): the 50 titles taken from Drive file names were checked against the books themselves (`import/titles-from-files.csv`: the EPUB's own title and author, and the start of its title page). Each now follows the book's title page, with its diacritics; no `check_title` remains. Choices worth knowing: the Jātaka volumes all read "The Jātaka, Vol. I–VI" (volumes V and VI print "JATAKA" without the macron); "Towards the End of Forgiveness" follows the title page, while the e-book's catalog says "Ends"; the Therīgāthā translation is "Psalms of the Sisters" by Mrs. C.A.F. Rhys Davids, as on its title page.
+- Deepening Insight and Excursions into the Thought-World of the Pāli Discourses (Bhikkhu Anālayo): their terms say "Link to Pariyatti only", so they are no longer listed for hosting. Their cards link to the free PDF on Pariyatti's own page (`https://pariyatti.org/products/6397` and `/4364`, checked 5 December 2026). In `import/to-host.csv` their status is `link`.
+- Search, author filter and copy link (December 2026): the search box also looks through the books inside collections and their descriptions, and ignores diacritics and a few spellings of Pali names ("nyanavira" finds Ñāṇavīra, "ajaan" finds Ajahn). The folding is written twice, in `.eleventy.js` (`plain`) and `src/assets/archive.js` (`norm`); keep them alike. The Author list is built from the `author` of every book and every book inside a collection. Each open card has a "Copy link" button that copies the card's link (`/resources/archive/#slug`). There is no topic filter yet: the books have no topics to filter by.
+- Topics (December 2026, approved by Jayadhamma): Meditation, Teacher biographies, Suttas and translations, Dhamma talks and essays, Vinaya, Chanting, Pali study (`topics` in `src/_data/archive.yaml`). A book lists its topics in its own file, e.g. `topics: [meditation, biographies]`; a collection carries the topics of its books. Topics were given only where the book's title, subtitle or description says so; six books have none yet (Geography of Early Buddhism, The Gracious Flow of Dharma, For the Benefit of Many, Towards the End of Forgiveness, The Song of a Dusty Old Rag, The Broken Gong). A topic chip shows only when some book has that topic, so "Pali study" is hidden for now.
+- Descriptions (December 2026): 51 books that had no `about` now have one, quoted word for word from the book itself: the e-book's own description, its subtitle, its back cover, or the first sentence of its preface, foreword or introduction (each says which). The source texts are in `import/descriptions-from-files.csv`. Books whose own pages gave nothing usable keep no description.
+- Format buttons (December 2026): every link and hosted file shows as a button with a small drawn icon (a page with the format on it for EPUB, PDF and others; an open book for reading online; an arrow for a page with all formats), the format in capitals and, under it, where it comes from ("Download from pariyatti.org", "at suttacentral.net"). The icons are inline SVG in `src/_includes/bookinfo.njk`; the button data comes from the `bookButtons` filter. On phones each button takes the full width.

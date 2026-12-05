@@ -12,4 +12,5 @@ formats: []
 about: A meditation guide (third edition, 2025). A shorter Concise Meditation Guide also exists.
 source: Gosingārāma Mountain Hermitage
 terms: For free distribution only. Reprinting for free distribution is permitted if the text is not altered.
+topics: [meditation]
 ---

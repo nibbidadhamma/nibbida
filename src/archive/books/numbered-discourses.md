@@ -18,4 +18,5 @@ about: The Book of the Numbered Discourses in English, from SuttaCentral.
 source: SuttaCentral
 source_url: https://suttacentral.net/an
 terms: See the license on the SuttaCentral edition page.
+topics: [suttas]
 ---
