@@ -49,7 +49,7 @@ Flashcards are a simple and effective way to learn and memorize vocabulary, gram
 
 ## Pali Course 1: A.K. Warder
 
-Based on A.K. Warder’s foundational textbook "Introduction to Pali," this collection of learning resources provides multiple pathways for studying the language of the early Buddhist scriptures. Each resource complements Warder’s systematic approach, helping you memorize and understand the material.
+Based on A.K. Warder’s foundational textbook “Introduction to Pali,” this collection of learning resources provides multiple pathways for studying the language of the early Buddhist scriptures. Each resource complements Warder’s systematic approach, helping you memorize and understand the material.
 
 ### A.K. Warder – Introduction to Pali (2001)
 
@@ -95,7 +95,7 @@ Created for a university Pali course, Meiland’s supplement addresses the techn
 
 ## Pali Course 2: Lily de Silva
 
-This course centers on Lily de Silva’s "Pali Primer", a well-known beginner textbook praised for its clarity and simplicity. It provides an easy entry into Pali with gentle, step-by-step lessons, without the heavy grammar load found in Warder or the quicker reading-based style of Gair & Karunatillake.
+This course centers on Lily de Silva’s “Pali Primer”, a well-known beginner textbook praised for its clarity and simplicity. It provides an easy entry into Pali with gentle, step-by-step lessons, without the heavy grammar load found in Warder or the quicker reading-based style of Gair & Karunatillake.
 
 ### Lily de Silva – Pali Primer (2008)
 
@@ -195,6 +195,6 @@ Sutadhana provides a curated collection of study tools, guides, and reference ma
 
 ## Further reading: Commercial books
 
-For additional commercial copies, a few stand out. Bhikkhu Bodhi’s "Reading the Buddha’s Discourses in Pali" will lead motivated beginners into real suttas with practical grammar and vocabulary support. Steven Collins’ "Pali Grammar for Students" instead gives contemporary learners a concise, clearly organized grammar that functions well as a handy reference. Thomas Oberlies’ "Pali – A Grammar of the Language of the Theravāda Tipiṭaka" is a comprehensive scholarly grammar suited to advanced study and philology. James Gray’s old "Elements of Pali Grammar" offers a structured, traditional grammar now valued mostly for its classical approach and historical importance. Taken together, these four form a useful spectrum from practical immersion, through modern reference, to advanced scholarship.
+For additional commercial copies, a few stand out. Bhikkhu Bodhi’s “Reading the Buddha’s Discourses in Pali” will lead motivated beginners into real suttas with practical grammar and vocabulary support. Steven Collins’ “Pali Grammar for Students” instead gives contemporary learners a concise, clearly organized grammar that functions well as a handy reference. Thomas Oberlies’ “Pali – A Grammar of the Language of the Theravāda Tipiṭaka” is a comprehensive scholarly grammar suited to advanced study and philology. James Gray’s old “Elements of Pali Grammar” offers a structured, traditional grammar now valued mostly for its classical approach and historical importance. Taken together, these four form a useful spectrum from practical immersion, through modern reference, to advanced scholarship.
 
 *\[Last updated 8th June, 2026\]*

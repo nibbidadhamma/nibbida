@@ -7,7 +7,7 @@ description: A short guide to applying for the Myanmar meditation visa, which al
 permalink: /resources/visa/
 ---
 {% from "frame.njk" import frame %}
-If you are getting serious about your meditation practice, one of the best countries you can travel to is Myanmar (Burma). With the meditation visa (also called "religious visa") you are allowed to stay practically as long as you like in Myanmar, if you decide to extend it! It’s an incredible gift and opportunity to go deeper in the Dhamma, and to get a first hand experience of a Buddhist culture. After reading basically everything there is on the web on this particular subject, I here would like to give others an easy and up-to-date guide on how to apply for the visa. May you succeed in seeking refuge in the "Golden Land" with the help of this guide!
+If you are getting serious about your meditation practice, one of the best countries you can travel to is Myanmar (Burma). With the meditation visa (also called “religious visa”) you are allowed to stay practically as long as you like in Myanmar, if you decide to extend it! It’s an incredible gift and opportunity to go deeper in the Dhamma, and to get a first hand experience of a Buddhist culture. After reading basically everything there is on the web on this particular subject, I here would like to give others an easy and up-to-date guide on how to apply for the visa. May you succeed in seeking refuge in the “Golden Land” with the help of this guide!
 
 *Last updated October 2023, after a successful visa in Bangkok. Big thanks to Nam Nguyen for this latest information! (If you’ve managed to make a meditation visa in Bangkok after this date, please [contact me](mailto:nibbidadhamma@gmail.com) and I can update the information here, if needed.)*
 
@@ -38,7 +38,7 @@ There are six items you need to get the visa:
 3. Your original passport.
 4. Two passport-photos with a white background.
 5. A copy of the passports ID-page.
-6. A registration letter. This is an additional document when compared to previous years. The registration letter could be the print-out of 'registration email to the meditation center or related monastery' and the reply of acceptance by the meditation center or the monastery.
+6. A registration letter. This is an additional document when compared to previous years. The registration letter could be the print-out of ‘registration email to the meditation center or related monastery’ and the reply of acceptance by the meditation center or the monastery.
 
 <figure class="wide-fig fig-left">{{ frame('/assets/images/visa-photo-shop.webp', "Here’s where I made my passport photos and passport copy for my Myanmar Meditation Visa", 800, 470) }}</figure>
 
