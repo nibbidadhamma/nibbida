@@ -229,3 +229,10 @@ The page text was copied unchanged, except for these points:
   - Buddha-Vacana: both entries were removed from `src/_data/links.yaml` after a month offline. The old addresses were `https://www.buddha-vacana.org/` (Pali learning platform with word-by-word glossaries for selected suttas) and `http://www.buddha-vacana.org/fr/index.html` (La Parole du Bouddha, the French version). Add them back if the site returns.
   - Donate: the intro names the mother and the kappiya, so the old note that said it did not was removed. Under the ways to give, one line again invites visitors to write to meet in person or offer food.
   - Double quotation marks in the site's own text are now curly too (Audio descriptions, Pali guide book titles, visa guide, and the Swish note, which uses the Swedish form ”Jaya”). Quotations from other sources, such as the Dhammapada verse on the archive page, keep their original characters.
+
+## Meditation Map pins, 5 December 2026
+
+- State of the 70 places: 63 have pins. Every place has a continent, a location line, a tradition, a Google Maps link and an overview, and every place but one has a website.
+- Bukit Bendera Sitavana Vihara: the location line “Northern Malaysia” became “Penang, Malaysia”, taken from the address of its own Facebook page (…/Sitavana-Vihara-悉达林-Penang-Malaysia-…), which is already the place’s website link.
+- Nothing in the repository or in Jayadhamma’s map working notes gives coordinates for the other seven places, so they still have no pin: Bukit Bendera Sitavana Vihara, Dipabhāvan Meditation Center, International Meditation Centre (IMC) Yangon, Pa-Auk Tawya Vipassana Dhura Hermitage Bogor, Springhill Forest Monastery, Wat Boonyawad and Zen Center Regensburg. Their Google links are name searches, not the places themselves. What is needed from Jayadhamma for each is listed in the pull request of this date.
+- Earlier notes above that are now out of date: Na Uyana has a pin (see “Meditation Map page”), there are 63 pins rather than 25 (see “Meditation Map: one file per place”), and Panditarama Lumbini has a website link (see “Map: website buttons and English names”).
