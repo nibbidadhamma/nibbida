@@ -100,9 +100,13 @@
 .book-card .bc-head{flex:1;min-width:0}
 .book-card .bc-head .line{margin:0}
 .book-card>.detail-info{max-width:760px}
-/* The name of a collection on its shelf board */
+/* The name of a collection, on a plate above its spines */
 .cv.coll{position:relative}
-.cv.coll .board{position:absolute;left:4%;right:4%;top:91.5%;text-align:center;font:.78em/1.2 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--secondary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* A name plate above the spines, in the folder's color, set like a generated cover */
+.cv.coll .plate{position:absolute;left:.6em;right:.6em;top:0;min-height:8.6em;background:var(--cv);color:#1b1917;padding:1em 1.1em 1.1em;display:flex;flex-direction:column;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.cv.coll .plate .imp{font:.7em Arial,sans-serif;letter-spacing:.17em;opacity:.8}
+.cv.coll .cn{font:2em/1.05 EB,Georgia,serif;margin-top:.35em;overflow-wrap:anywhere}
+.cv.coll .cs{font:italic 1.5em/1.1 EB,Georgia,serif;margin-top:.15em}
 /* Books inside a collection on the card: one tight line each */
 .book-card .items li{padding:10px 0 4px}
 .book-card .items li.has-cv{gap:14px}
