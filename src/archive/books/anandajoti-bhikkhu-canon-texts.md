@@ -22,7 +22,7 @@ items:
   about: "From the Lalitavistara, the Mahākhandaka and the Mahāvastu. Simplified translation (EPUB dated 2020-01-27)."
   formats:
   - name: EPUB
-    label: EPUB at ancient-buddhist-texts.net
+    label: "Download EPUB (ancient-buddhist-texts.net)"
     url: https://ancient-buddhist-texts.net/English-Texts/Earliest-Discourses/Earliest-Discourses.epub
   cover_image: /assets/covers/anandajoti-bhikkhu-canon-texts-02.webp
   csv_row: 31
@@ -47,7 +47,7 @@ items:
   about: "Khuddaka Nikāya 3. The author’s website lists it in Pali and English (EPUB dated 2018-12-02)."
   formats:
   - name: EPUB
-    label: EPUB at ancient-buddhist-texts.net
+    label: "Download EPUB (ancient-buddhist-texts.net)"
     url: https://ancient-buddhist-texts.net/Texts-and-Translations/Udana/Exalted-Utterances.epub
   cover_image: /assets/covers/anandajoti-bhikkhu-canon-texts-05.webp
   csv_row: 78
@@ -55,7 +55,7 @@ items:
   about: "Khuddaka Nikāya 1. The author’s website lists it in Pali and English (EPUB dated 2020-01-29)."
   formats:
   - name: EPUB
-    label: EPUB at ancient-buddhist-texts.net
+    label: "Download EPUB (ancient-buddhist-texts.net)"
     url: https://ancient-buddhist-texts.net/Texts-and-Translations/Khuddakapatha/Khuddakapatha.epub
   cover_image: /assets/covers/anandajoti-bhikkhu-canon-texts-06.webp
   csv_row: 42

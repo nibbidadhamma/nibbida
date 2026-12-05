@@ -14,7 +14,7 @@ items:
   about: "A large collection of protection chants."
   formats:
   - name: "EPUB"
-    label: "EPUB at ancient-buddhist-texts.net"
+    label: "Download EPUB (ancient-buddhist-texts.net)"
     url: "https://ancient-buddhist-texts.net/Texts-and-Translations/Safeguard/Safeguard-Recitals.epub"
   cover_image: /assets/covers/anandajoti-bhikkhu-chanting-01.webp
   csv_row: 133
@@ -22,7 +22,7 @@ items:
   about: "From the preface: “This work gives a selection of verses that are recited when worshipping the Buddha, the Dhamma, and the Saṅgha; and a collection of discourses that are popularly used as Safeguards.”"
   formats:
   - name: "EPUB"
-    label: "EPUB at ancient-buddhist-texts.net"
+    label: "Download EPUB (ancient-buddhist-texts.net)"
     url: "https://ancient-buddhist-texts.net/Texts-and-Translations/Daily-Chanting/Daily-Chanting.epub"
   cover_image: /assets/covers/anandajoti-bhikkhu-chanting-02.webp
   csv_row: 128
