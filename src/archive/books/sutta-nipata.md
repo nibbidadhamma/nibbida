@@ -18,4 +18,5 @@ about: A poetic translation of the beloved text from the Pali canon.
 source: SuttaCentral, 2015
 source_url: https://suttacentral.net/editions/snp/en/mills
 terms: 'Creative Commons Zero (CC0): the translator has waived all copyright.'
+topics: [suttas]
 ---

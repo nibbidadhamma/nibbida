@@ -15,4 +15,5 @@ source: "bhikkhu-manual.github.io"
 source_url: "https://bhikkhu-manual.github.io/"
 terms: "© Amaravati Buddhist Monastery 2020. Creative Commons Attribution-NonCommercial-NoDerivatives 4.0. For free distribution."
 csv_row: 139
+topics: [chanting]
 ---

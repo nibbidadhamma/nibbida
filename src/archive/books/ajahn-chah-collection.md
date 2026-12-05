@@ -50,4 +50,5 @@ items:
     url: "https://www.dhammatalks.org/books/InSimpleTerms/"
   cover_image: /assets/covers/ajahn-chah-05.webp
   csv_row: 360
+topics: [meditation]
 ---

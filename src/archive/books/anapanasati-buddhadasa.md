@@ -13,4 +13,5 @@ about: "Translated from the Thai version by Bhikkhu Nāgasena. First edition 198
 source: "BuddhaNet eBook library"
 terms: "© 1976 Puran Singh. No further terms in the opening pages."
 csv_row: 2
+topics: [meditation]
 ---

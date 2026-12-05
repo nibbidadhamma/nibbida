@@ -79,6 +79,12 @@ module.exports = function (eleventyConfig) {
     });
     return [...seen.values()].sort((x, y) => x.key.localeCompare(y.key));
   });
+  // The topics that at least one book has, in the order of src/_data/archive.yaml.
+  eleventyConfig.addFilter("usedTopics", (books, topics) => {
+    const has = new Set();
+    (books || []).forEach((b) => (b.data.topics || []).forEach((t) => has.add(t)));
+    return (topics || []).filter((t) => has.has(t.slug));
+  });
   eleventyConfig.addFilter("authorKeys", (d) =>
     "|" + [d.author].concat((d.items || []).map((i) => i.author)).filter(Boolean).map(plain).join("|") + "|"
   );

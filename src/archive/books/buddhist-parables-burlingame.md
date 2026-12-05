@@ -10,4 +10,5 @@ files:
   file: "buddhist-parables-burlingame.epub"
 terms_check: true
 csv_row: 15
+topics: [suttas]
 ---

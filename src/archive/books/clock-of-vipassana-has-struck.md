@@ -10,4 +10,5 @@ files:
   file: "clock-of-vipassana-has-struck.epub"
 terms_check: true
 csv_row: 488
+topics: [biographies]
 ---

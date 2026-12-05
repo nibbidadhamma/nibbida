@@ -81,4 +81,5 @@ items:
     url: "https://www.dhammatalks.org/books/BuddhaSmiles/"
   cover_image: /assets/covers/thanissaro-bhikkhu-10.webp
   csv_row: 501
+topics: [biographies, suttas]
 ---

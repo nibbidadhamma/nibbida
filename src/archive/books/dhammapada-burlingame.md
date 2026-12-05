@@ -10,4 +10,5 @@ files:
   file: "dhammapada-burlingame.epub"
 terms_check: true
 csv_row: 25
+topics: [suttas]
 ---

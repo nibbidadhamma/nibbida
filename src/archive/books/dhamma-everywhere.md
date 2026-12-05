@@ -12,4 +12,5 @@ formats: []
 about: Teachings on awareness and wisdom in everyday life.
 source: Ashin Tejaniya
 terms: A gift of Dhamma; it must not be sold. © Ashin Tejaniya 2011.
+topics: [meditation]
 ---

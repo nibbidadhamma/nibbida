@@ -126,3 +126,5 @@
 .auth select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .book-card .pc-copy{margin-left:auto}
 .book-card .pc-copy + .pc-close{margin-left:0}
+.chips.topics{align-items:center}
+.chips .lab{font:13px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-right:4px}

@@ -10,4 +10,5 @@ files:
   file: "pure-inspiration.epub"
 terms_check: true
 csv_row: 470
+topics: [biographies]
 ---

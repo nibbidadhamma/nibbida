@@ -14,4 +14,5 @@ source: "dhammatalks.org"
 source_url: "https://www.dhammatalks.org/books/ChantingGuide/"
 terms: "Creative Commons Attribution-NonCommercial 4.0 (as stated in the book)."
 csv_row: 122
+topics: [chanting]
 ---

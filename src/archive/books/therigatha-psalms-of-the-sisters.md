@@ -10,4 +10,5 @@ files:
   file: "therigatha-psalms-of-the-sisters.epub"
 terms_check: true
 csv_row: 74
+topics: [suttas]
 ---

@@ -48,4 +48,5 @@ items:
     file: "ayya-khema-meditating-on-no-self.pdf"
   cover_image: /assets/covers/ayya-khema-05.webp
   csv_row: 401
+topics: [meditation]
 ---

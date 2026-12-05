@@ -14,4 +14,5 @@ source: "Pariyatti"
 source_url: "https://pariyatti.org"
 terms: "Link to Pariyatti only."
 csv_row: 407
+topics: [suttas]
 ---

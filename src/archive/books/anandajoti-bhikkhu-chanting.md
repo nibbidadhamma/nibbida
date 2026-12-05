@@ -46,4 +46,5 @@ items:
   terms_check: true
   cover_image: /assets/covers/anandajoti-bhikkhu-chanting-05.webp
   csv_row: 134
+topics: [chanting]
 ---

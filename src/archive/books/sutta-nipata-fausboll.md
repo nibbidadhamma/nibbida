@@ -10,4 +10,5 @@ files:
   file: "sutta-nipata-fausboll.epub"
 terms_check: true
 csv_row: 63
+topics: [suttas]
 ---

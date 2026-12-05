@@ -92,4 +92,5 @@ items:
   terms_check: true
   cover_image: /assets/covers/mahasi-sayadaw-10.webp
   csv_row: 449
+topics: [meditation]
 ---

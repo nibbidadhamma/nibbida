@@ -10,4 +10,5 @@ files:
   file: "encouragements-towards-awakening.epub"
 terms_check: true
 csv_row: 404
+topics: [meditation]
 ---

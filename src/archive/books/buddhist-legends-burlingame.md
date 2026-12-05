@@ -10,4 +10,5 @@ files:
   file: "buddhist-legends-burlingame.epub"
 terms_check: true
 csv_row: 9
+topics: [suttas]
 ---

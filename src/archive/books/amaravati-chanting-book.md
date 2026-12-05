@@ -28,4 +28,5 @@ items:
     file: "amaravati-chanting-book-chanting-book-volume-two.pdf"
   cover_image: /assets/covers/amaravati-chanting-book-02.webp
   csv_row: 124
+topics: [chanting]
 ---

@@ -73,4 +73,5 @@ items:
   terms_check: true
   cover_image: /assets/covers/ajahn-maha-boowa-08.webp
   csv_row: 372
+topics: [meditation, biographies]
 ---

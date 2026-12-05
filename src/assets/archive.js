@@ -7,7 +7,9 @@
   ctl.hidden = false;
   var books = [].slice.call(shelf.querySelectorAll(".bk"));
   var input = ctl.querySelector("input");
-  var chips = [].slice.call(ctl.querySelectorAll(".chip"));
+  var chips = [].slice.call(ctl.querySelectorAll(".chip:not(.tchip)"));
+  var tchips = [].slice.call(ctl.querySelectorAll(".tchip"));
+  var topic = "";
   var count = ctl.querySelector(".count");
   var none = document.querySelector(".none");
   var pressed = ctl.querySelector('.chip[aria-pressed="true"]');
@@ -32,12 +34,13 @@
       var inFolder =
         folder === "all" ||
         (folder === "recommended"
-          ? words.length > 0 || who !== "" || b.getAttribute("data-rec") === "1"
+          ? words.length > 0 || who !== "" || topic !== "" || b.getAttribute("data-rec") === "1"
           : folder === "collections"
           ? b.getAttribute("data-coll") === "1"
           : b.getAttribute("data-folder") === folder);
       var ok =
         inFolder &&
+        (topic === "" || b.getAttribute("data-topics").indexOf("|" + topic + "|") > -1) &&
         (who === "" || b.getAttribute("data-authors").indexOf("|" + who + "|") > -1) &&
         words.every(function (w) {
           return b.getAttribute("data-search").indexOf(w) > -1;
@@ -51,6 +54,16 @@
   input.addEventListener("input", function () {
     apply();
     closeCard();
+  });
+  tchips.forEach(function (c) {
+    c.addEventListener("click", function () {
+      topic = c.getAttribute("data-topic");
+      tchips.forEach(function (x) {
+        x.setAttribute("aria-pressed", x === c ? "true" : "false");
+      });
+      apply();
+      closeCard();
+    });
   });
   if (authorSel)
     authorSel.addEventListener("change", function () {

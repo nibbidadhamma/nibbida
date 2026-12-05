@@ -93,4 +93,5 @@ items:
     url: "https://suttacentral.net/thig"
   cover_image: /assets/covers/suttacentral-translations-09.webp
   csv_row: 75
+topics: [suttas]
 ---

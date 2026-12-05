@@ -10,4 +10,5 @@ files:
   file: "light-of-asia.epub"
 terms_check: true
 csv_row: 490
+topics: [biographies]
 ---

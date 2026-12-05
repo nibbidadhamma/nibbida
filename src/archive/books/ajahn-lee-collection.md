@@ -52,4 +52,5 @@ items:
     url: "https://www.dhammatalks.org/books/StartingOutSmall/"
   cover_image: /assets/covers/ajahn-lee-06.webp
   csv_row: 376
+topics: [meditation]
 ---

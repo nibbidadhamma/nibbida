@@ -55,4 +55,5 @@ items:
   terms_check: true
   cover_image: /assets/covers/sayadaw-u-tejaniya-05.webp
   csv_row: 486
+topics: [meditation]
 ---

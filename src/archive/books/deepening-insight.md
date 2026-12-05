@@ -14,4 +14,5 @@ source: "Pariyatti"
 source_url: "https://pariyatti.org"
 terms: "© 2021 Bhikkhu Anālayo. All rights reserved. Link to Pariyatti only."
 csv_row: 406
+topics: [suttas]
 ---

@@ -15,6 +15,16 @@ plain: true
 <button type="button" class="chip" data-folder="{{ f.slug }}" aria-pressed="false">{{ f.title }}</button>
 {%- endfor %}
 </div>
+{%- set used = collections.books | usedTopics(archive.topics) %}
+{%- if used.length %}
+<div class="chips topics" role="group" aria-label="Topics">
+<span class="lab">Topic</span>
+<button type="button" class="chip tchip" data-topic="" aria-pressed="true">All topics</button>
+{%- for t in used %}
+<button type="button" class="chip tchip" data-topic="{{ t.slug }}" aria-pressed="false">{{ t.title }}</button>
+{%- endfor %}
+</div>
+{%- endif %}
 <label class="auth"><span>Author</span><select>
 <option value="">All authors</option>
 {%- for a in collections.books | authorList %}
@@ -27,7 +37,7 @@ plain: true
 <div class="shelf" id="shelf">
 {%- for b in collections.books %}
 {%- set fo = b.data.folder | folderInfo(archive.folders) %}
-<a class="bk" href="{{ b.url | url }}" data-slug="{{ b.fileSlug }}" aria-label="{{ b.data.title }}, by {{ b.data.author }}" data-folder="{{ b.data.folder }}" data-rec="{% if b.data.recommended %}1{% else %}0{% endif %}" data-coll="{% if b.data.collection %}1{% else %}0{% endif %}" data-authors="{{ b.data | authorKeys }}" data-search="{{ (b.data.title ~ ' ' ~ b.data.author ~ ' ' ~ (b.data.about or '') ~ ' ' ~ (b.data.items | itemText)) | plain }}">
+<a class="bk" href="{{ b.url | url }}" data-slug="{{ b.fileSlug }}" aria-label="{{ b.data.title }}, by {{ b.data.author }}" data-folder="{{ b.data.folder }}" data-rec="{% if b.data.recommended %}1{% else %}0{% endif %}" data-coll="{% if b.data.collection %}1{% else %}0{% endif %}" data-authors="{{ b.data | authorKeys }}" data-topics="|{{ (b.data.topics or []) | join("|") }}|" data-search="{{ (b.data.title ~ ' ' ~ b.data.author ~ ' ' ~ (b.data.about or '') ~ ' ' ~ (b.data.items | itemText)) | plain }}">
 {{ cover(b.data.title, b.data.author, fo.tone, "", "", b.data.cover_image | coverFile, b.data.collection, b.data.shelf_label) }}
 <span class="fm">{% if b.data.collection %}Collection · {{ b.data.items | length }} books{% elif b.data.available %}{{ b.data.available }}{% else %}{{ b.data | formatNames }}{% endif %}</span>
 </a>

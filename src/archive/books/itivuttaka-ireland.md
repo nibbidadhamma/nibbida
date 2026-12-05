@@ -10,4 +10,5 @@ files:
   file: "itivuttaka-ireland.epub"
 terms_check: true
 csv_row: 36
+topics: [suttas]
 ---

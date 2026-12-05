@@ -10,4 +10,5 @@ files:
   file: "dhammapada-narada.epub"
 terms_check: true
 csv_row: 26
+topics: [suttas]
 ---

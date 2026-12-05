@@ -11,4 +11,5 @@ files:
 about: "Compiled and translated by U Dhamminda, 1998."
 terms: "© U Dhamminda 1998. The book says it belongs to the public domain."
 csv_row: 474
+topics: [meditation]
 ---

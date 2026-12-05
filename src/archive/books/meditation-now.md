@@ -13,4 +13,5 @@ about: "Vipassana Research Institute."
 source: "Vipassana Research Institute"
 source_url: "https://www.vridhamma.org"
 csv_row: 478
+topics: [meditation]
 ---

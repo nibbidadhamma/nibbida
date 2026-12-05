@@ -107,4 +107,5 @@ items:
   terms_check: true
   cover_image: /assets/covers/jataka-12.webp
   csv_row: 93
+topics: [suttas]
 ---

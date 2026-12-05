@@ -75,4 +75,5 @@ items:
   terms_check: true
   cover_image: /assets/covers/anandajoti-bhikkhu-canon-texts-08.webp
   csv_row: 7
+topics: [suttas]
 ---

@@ -92,4 +92,5 @@ items:
     url: "https://www.dhammatalks.org/suttas/KN/Khp/"
   cover_image: /assets/covers/thanissaro-bhikkhu-canon-texts-11.webp
   csv_row: 41
+topics: [suttas]
 ---

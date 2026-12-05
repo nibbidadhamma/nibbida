@@ -13,4 +13,5 @@ about: "Buddhist Publication Society (BP 207 H)."
 source: "Buddhist Publication Society"
 source_url: "https://www.bps.lk/"
 csv_row: 422
+topics: [suttas]
 ---

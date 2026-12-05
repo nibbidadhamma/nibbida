@@ -10,4 +10,5 @@ files:
   file: "dhammapada-buddharakkhita.epub"
 terms_check: true
 csv_row: 24
+topics: [suttas]
 ---
