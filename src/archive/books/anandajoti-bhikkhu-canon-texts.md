@@ -20,7 +20,7 @@ items:
   - name: EPUB
     url: https://drive.google.com/file/d/1PFhwDsMXZrVZdB7nRM9XQhgNNZ_um8Eo/view
 - title: "Dhammapada, Dhamma Verses"
-  about: "The Dhamma Verses (Khuddaka Nikāya 2). The author’s website lists it in Pāli and English (EPUB dated 2017-08-02)."
+  about: "The Dhamma Verses (Khuddaka Nikāya 2). The author’s website lists it in Pali and English (EPUB dated 2017-08-02)."
   formats:
   - name: EPUB
     url: https://drive.google.com/file/d/1DdCgsJSZEjZEpzoFFju0yJpd8NPFggiZ/view
@@ -31,12 +31,12 @@ items:
   - name: EPUB
     url: https://drive.google.com/file/d/12eVyFvLHNtO_kK6JPNVuhUYBAwtF7VvN/view
 - title: "Udāna, Exalted Utterances"
-  about: "Khuddaka Nikāya 3. The author’s website lists it in Pāli and English (EPUB dated 2018-12-02)."
+  about: "Khuddaka Nikāya 3. The author’s website lists it in Pali and English (EPUB dated 2018-12-02)."
   formats:
   - name: EPUB
     url: https://drive.google.com/file/d/1MvWbFi-A6z_rLXhcVKOuJKQMdEqR8Ii4/view
 - title: "Khuddakapāṭha, The Short Readings"
-  about: "Khuddaka Nikāya 1. The author’s website lists it in Pāli and English (EPUB dated 2020-01-29)."
+  about: "Khuddaka Nikāya 1. The author’s website lists it in Pali and English (EPUB dated 2020-01-29)."
   formats:
   - name: EPUB
     url: https://drive.google.com/file/d/1QPmzFVuUfT_No_C6-G1pBF1E9P81c8Ck/view

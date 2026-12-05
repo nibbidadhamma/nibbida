@@ -53,7 +53,7 @@ Based on A.K. Warder’s foundational textbook "Introduction to Pali," this coll
 
 ### A.K. Warder – Introduction to Pali (2001)
 
-[Download PDF](https://audiobuddha.org/wp-content/uploads/2022/03/Introduction-to-Pali_Warder.pdf)
+[Download PDF](https://wiswo.org/books/_resources/book-reference-pdfs/Warder-2001-Introduction-to-Pali.pdf)
 
 Warder’s textbook from 1963 is still the go-to starting point for anyone wanting a solid entry into the language of the early Buddhist texts. It leads the reader through 27 carefully structured lessons, beginning with the basics and gradually building toward more complex patterns of Pali grammar. One of the book’s strengths is its use of authentic passages from the Canon right from the beginning, giving learners a feel for how the language works in real scriptural contexts. Warder’s book remains the nucleus of much modern Pali study and is the central point around which other resources in this guide revolve.
 
@@ -73,7 +73,7 @@ John Kelly’s answer key provides worked solutions to the exercises in Warder�
 
 [Download PDF](https://wiswo.org/wp-content/uploads/2016/08/Key-to-the-Exercises-in-AK-Warders-Intro-to-Pali-A-Ven.-Brahmali.pdf) [Download PDF (SuttaCentral forum)](https://discourse.suttacentral.net/uploads/short-url/llM1mQDyL7Bvka61m7z2GHudIYZ.pdf)
 
-This PDF gives worked solutions to Warder’s exercises, along with literal translations and grammatical notes. Reference links allow tracing each example to its original scriptural or grammatical context, deepening comprehension and familiarity with canonical Pāli style.
+This PDF gives worked solutions to Warder’s exercises, along with literal translations and grammatical notes. Reference links allow tracing each example to its original scriptural or grammatical context, deepening comprehension and familiarity with canonical Pali style.
 
 ### Learn Pali Channel: Introduction to Pali Series
 
