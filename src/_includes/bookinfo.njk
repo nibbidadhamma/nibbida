@@ -1,0 +1,48 @@
+{#- The information about one book, shared by the book's own page and its card on the archive page.
+    d = the book's data, h = the heading level for the books inside a collection. -#}
+{%- macro buttons(list) -%}
+<p class="buttons">
+{%- for f in list %}
+<a class="btn{% if f.local %} local{% endif %}" href="{% if f.local %}{{ f.url | url }}{% else %}{{ f.url }}{% endif %}">{{ f.label }}</a>
+{%- endfor %}
+</p>
+{%- endmacro -%}
+{%- macro info(d, fo, h) -%}
+{% if d.about %}<p class="about">{{ d.about }}</p>{% endif %}
+<dl>
+<dt>Folder</dt><dd>{{ fo.title }}</dd>
+<dt>Language</dt><dd>{{ d.language or "English" }}</dd>
+{% if d.collection %}<dt>Books</dt><dd>{{ d.items | length }}</dd>{% else %}<dt>Formats</dt><dd>{% if d.available %}{{ d.available }}{% else %}{{ d | formatNames | replace(" · ", ", ") }}{% endif %}</dd>{% endif %}
+{% if d.source %}<dt>Source</dt><dd>{% if d.source_url %}<a href="{{ d.source_url }}">{{ d.source }}</a>{% else %}{{ d.source }}{% endif %}</dd>{% endif %}
+{% if d.terms %}<dt>Terms</dt><dd>{{ d.terms }}</dd>{% endif %}
+{% if d.cover_credit and (d.cover_image | coverFile) %}<dt>Cover</dt><dd>{{ d.cover_credit }}</dd>{% endif %}
+</dl>
+{% if d.collection %}
+<p class="note-line">The books of this collection are listed below.</p>
+{% else %}
+{%- set bl = d | bookButtons %}
+{% if bl.length %}{{ buttons(bl) }}{% endif %}
+{% if d.pending or (d | fileSoon) %}
+<p class="note-line">The file will be added here soon.{% if d.source_url %} Meanwhile, see <a href="{{ d.source_url }}">{{ d.source }}</a>.{% endif %}</p>
+{% elif d.hosted or (bl.length and bl[0].local) %}
+<p class="note-line">Hosted on this site{% if d.permission %} with permission. {{ d.permission }}{% else %}, as the book’s own terms allow.{% endif %}</p>
+{% else %}
+<p class="note-line">This book is on the publisher’s website. The button opens it there.</p>
+{% endif %}
+{% endif %}
+{%- endmacro -%}
+{%- macro items(d, h) -%}
+<ol class="items">
+{%- for it in d.items %}
+{%- set bl = it | bookButtons %}
+<li>
+<h{{ h }} class="it-title">{{ it.title }}</h{{ h }}>
+{% if it.author %}<p class="by">{{ it.author }}</p>{% endif %}
+{% if it.about %}<p>{{ it.about }}</p>{% endif %}
+{% if it.terms %}<p class="note-line">{{ it.terms }}</p>{% endif %}
+{% if bl.length %}{{ buttons(bl) }}{% endif %}
+{% if it | fileSoon %}<p class="note-line">{{ it | formatNames }} · the file will be added here soon.</p>{% endif %}
+</li>
+{%- endfor %}
+</ol>
+{%- endmacro -%}

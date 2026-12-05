@@ -67,14 +67,18 @@ module.exports = function (eleventyConfig) {
     let samples = 0;
     books.forEach((b) => {
       const d = b.data;
-      const missing = (d.collection ? ["title", "author", "folder", "items"] : ["title", "author", "folder", "formats"]).filter((k) => !d[k] || (k === "formats" && !d.formats.length && !d.pending) || (k === "items" && !d.items.length));
+      const hasFormats = (x) => (x.formats || []).length || (x.files || []).length;
+      const missing = (d.collection ? ["title", "author", "folder", "items"] : ["title", "author", "folder"]).filter((k) => !d[k] || (k === "items" && !d.items.length));
+      if (!d.collection && !hasFormats(d) && !d.pending) missing.push("formats or files");
       if (missing.length) console.warn(`[archive] WARNING ${b.inputPath}: missing ${missing.join(", ")}`);
       if (d.folder && !known.includes(d.folder)) console.warn(`[archive] WARNING ${b.inputPath}: unknown folder "${d.folder}" (use one of: ${known.join(", ")})`);
       (d.formats || []).forEach((f) => {
         if (!f.name || !f.url) console.warn(`[archive] WARNING ${b.inputPath}: a format needs both name and url`);
+        if (/drive\.google\.com/.test(f.url || "")) console.warn(`[archive] WARNING ${b.inputPath}: a Google Drive link (the archive no longer uses Drive)`);
       });
       (d.items || []).forEach((it) => {
-        if (!it.title || !(it.formats || []).length || it.formats.some((f) => !f.name || !f.url)) console.warn(`[archive] WARNING ${b.inputPath}: every book in a collection needs a title and formats with name and url`);
+        if (!it.title || !hasFormats(it) || (it.formats || []).some((f) => !f.name || !f.url)) console.warn(`[archive] WARNING ${b.inputPath}: every book in a collection needs a title and formats (name and url) or files (name and file)`);
+        if ((it.formats || []).some((f) => /drive\.google\.com/.test(f.url || ""))) console.warn(`[archive] WARNING ${b.inputPath}: a Google Drive link (the archive no longer uses Drive)`);
       });
       if (d.hosted && !d.permission) console.warn(`[archive] WARNING ${b.inputPath}: hosted book without a permission note`);
       if (d.sample) samples++;
@@ -82,6 +86,22 @@ module.exports = function (eleventyConfig) {
     if (samples) console.warn(`[archive] NOTE: ${samples} sample entries are still present. Delete the files marked "sample: true" before publishing.`);
     return books.sort((a, b) => String(a.data.title).localeCompare(String(b.data.title), "en", { sensitivity: "base" }));
   });
+
+  // The buttons of a book or of a book inside a collection: its links ("formats"), and its files
+  // hosted on this site ("files"), but only the files that are already in src/archive/files.
+  const hostedFile = (f) => f && f.file && fs.existsSync("src/archive/files/" + f.file);
+  eleventyConfig.addFilter("bookButtons", (d) => {
+    const links = (d.formats || []).map((f) => ({ name: f.name, label: f.label || "Open " + f.name, url: f.url, local: false }));
+    const files = (d.files || []).filter(hostedFile).map((f) => ({ name: f.name, label: f.label || "Download " + f.name, url: "/archive/files/" + f.file, local: true }));
+    return files.concat(links);
+  });
+  // Format names for the shelf line under a cover ("EPUB · PDF"); files that are not here yet still count.
+  eleventyConfig.addFilter("formatNames", (d) => [...new Set((d.files || []).map((f) => f.name).concat((d.formats || []).map((f) => f.name)))].join(" · "));
+  // True when a book (or a book in a collection) has a file listed that is not in src/archive/files yet.
+  eleventyConfig.addFilter("fileSoon", (d) => (d.files || []).some((f) => !hostedFile(f)) && !(d.files || []).some(hostedFile));
+
+  // The book (from collections.books) whose page this is.
+  eleventyConfig.addFilter("byUrl", (list, url) => (list || []).find((b) => b.url === url));
 
   // A cover picture is used only if its file exists; otherwise the generated cover is shown.
   eleventyConfig.addFilter("coverFile", (p) => (p && fs.existsSync("src" + p) ? p : ""));

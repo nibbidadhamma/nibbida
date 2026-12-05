@@ -3,6 +3,7 @@ layout: base.njk
 plain: true
 ---
 {% from "cover.njk" import cover %}
+{% from "bookinfo.njk" import info, items %}
 {% set shelf %}
 <div class="ctl" hidden>
 <label class="srch"><span>Search the archive</span><input type="search" placeholder="Title or author"></label>
@@ -15,16 +16,35 @@ plain: true
 </div>
 <p class="count" aria-live="polite"></p>
 </div>
+<article class="book-card" id="book-card" aria-live="polite" tabindex="-1" hidden></article>
 <div class="shelf" id="shelf">
 {%- for b in collections.books %}
 {%- set fo = b.data.folder | folderInfo(archive.folders) %}
-<a class="bk" href="{{ b.url | url }}" aria-label="{{ b.data.title }}, by {{ b.data.author }}" data-folder="{{ b.data.folder }}" data-rec="{% if b.data.recommended %}1{% else %}0{% endif %}" data-search="{{ (b.data.title ~ ' ' ~ b.data.author ~ ' ' ~ (b.data.items | itemText)) | plain }}">
+<a class="bk" href="{{ b.url | url }}" data-slug="{{ b.fileSlug }}" aria-label="{{ b.data.title }}, by {{ b.data.author }}" data-folder="{{ b.data.folder }}" data-rec="{% if b.data.recommended %}1{% else %}0{% endif %}" data-search="{{ (b.data.title ~ ' ' ~ b.data.author ~ ' ' ~ (b.data.items | itemText)) | plain }}">
 {{ cover(b.data.title, b.data.author, fo.tone, "", "", b.data.cover_image | coverFile, b.data.collection) }}
-<span class="fm">{% if b.data.collection %}Collection · {{ b.data.items | length }} books{% elif b.data.available %}{{ b.data.available }}{% else %}{% for f in b.data.formats %}{{ f.name }}{% if not loop.last %} · {% endif %}{% endfor %}{% endif %}{% if b.data.pending %} · file soon{% endif %}</span>
+<span class="fm">{% if b.data.collection %}Collection · {{ b.data.items | length }} books{% elif b.data.available %}{{ b.data.available }}{% else %}{{ b.data | formatNames }}{% endif %}{% if b.data.pending or (b.data | fileSoon) %} · file soon{% endif %}</span>
 </a>
 {%- endfor %}
 </div>
 <p class="none" hidden>No books match.</p>
+<div class="book-cards" hidden>
+{%- for b in collections.books %}
+{%- set fo = b.data.folder | folderInfo(archive.folders) %}
+<template data-slug="{{ b.fileSlug }}">
+<p class="tag">{{ fo.title }}{% if b.data.collection %} · Collection of {{ b.data.items | length }} books{% endif %}</p>
+<div class="bc-top">
+<div class="bc-cover">{{ cover(b.data.title, b.data.author, fo.tone, "", "", b.data.cover_image | coverFile, b.data.collection) }}</div>
+<div class="bc-main">
+<h3>{{ b.data.title }}</h3>
+<p class="line">{{ b.data.author }}</p>
+<div class="detail-info">{{ info(b.data, fo, 4) }}</div>
+</div>
+</div>
+{% if b.data.collection %}{{ items(b.data, 4) }}{% endif %}
+<p class="bc-page"><a href="{{ b.url | url }}">The book’s own page</a></p>
+</template>
+{%- endfor %}
+</div>
 {% endset %}
 <div class="page archive-page">
 {% if eyebrow %}<p class="eyebrow">{{ eyebrow }}</p>{% endif %}

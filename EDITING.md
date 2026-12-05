@@ -184,7 +184,7 @@ The page text was copied unchanged, except for these points:
 - A collection is a book file with `collection: true` and a list `items:` instead of `formats:`. On the shelf it shows a picture of book spines (colors follow the folder) and "Collection · N books". Its page lists every book in it, each with buttons. The search box also finds the books inside a collection.
 - Each item has `title`, optional `author` and `about`, and `formats` (`name`, `url`, optional `label`). Items are shown in the order written: larger works first.
 - Example: `src/archive/books/anandajoti-bhikkhu-canon-texts.md`. The build warns if a collection has no items or an item has no title or format.
-- Items link to files in the Dhamma-Dāna Drive archive. Nothing is hosted on this site.
+- Items link to the publisher (`formats`) or to a file hosted on this site (`files`, see below). The archive no longer links to Google Drive; the build warns about any Drive link.
 
 ## Link check, 5 November 2026
 
@@ -223,3 +223,20 @@ The page text was copied unchanged, except for these points:
 - Straight apostrophes in the site's own text became curly, following the audit rule: the Myanmar visa guide (`src/resources/visa.md`), the note "This book is on the publisher’s website" on book pages (`src/_includes/book.njk`), three Meditation Map places, and the Ānandajoti collection notes. Quotation marks (single and double) were left as they were.
 - Checked: every internal link and anchor in the built pages, and every page on phone (390 px and 320 px), tablet and desktop widths, in light and dark. No horizontal overflow and no script errors. Links into `/resources/map/#place` depend on JavaScript (`src/assets/map.js`), as intended.
 - Outbound links were not rechecked this time: the checking environment could not reach outside sites. The last full check is the one of 20 November 2026.
+
+## Archive: book cards and hosted files (December 2026)
+
+- On the archive page, a click on a book opens its card above the shelf, in the style of the place card on the Meditation Map page: cover, title, author, description, folder, language, formats, source, terms and buttons; a collection also lists its books. Previous and Next go through the books that are shown (they follow the search and the folder buttons). A link such as `/resources/archive/#ajahn-lee-collection` opens that card. Without JavaScript each book opens its own page, as before.
+- The card and the book page are built from the same template (`src/_includes/bookinfo.njk`).
+- A book hosted on this site lists its files instead of links:
+
+```
+files:
+  - name: PDF
+    file: beyond-i-making.pdf
+```
+
+  The file goes in `src/archive/files/`. The button appears only when the file is there; until then the card says "The file will be added here soon." The same works for a book inside a collection.
+- `import/to-host.csv` lists the files to host with their Drive source and status (`host` = the book's own terms allow it; `check` = terms not yet cleared). `tools/fetch-drive-files.py` copies the files from Drive and reads the titles inside them. See `import/dda-site-report.md` for the full list, the books left out and the open questions.
+- `check_title: true` marks a title taken from the Drive file name and not yet checked against the book. `terms_check: true` marks a file whose terms are not cleared. `csv_row` is the row in `dda-books.csv`.
+- Archive page text: the sentence with the Google Drive link was removed, and "Choose a book to open its card with all its information and links." was added.

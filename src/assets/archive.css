@@ -51,3 +51,36 @@
 .items li{border-top:1px solid var(--line);padding:20px 0 6px}
 .items h2{font-size:26px;margin:0 0 4px}
 .items .by{font:14px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+/* Book card on the archive page, in the style of the place card on the Meditation Map page */
+.book-card{border:1px solid var(--accent);padding:22px 24px;margin:0 0 26px;max-width:880px;background:var(--bg);scroll-margin-top:16px}
+.book-card[hidden],.book-cards{display:none}
+.book-card:focus{outline:none}
+.book-card .tag{font:11px Arial,sans-serif!important;letter-spacing:.17em;text-transform:uppercase;color:var(--accent);margin:0 0 14px!important}
+.book-card .bc-top{display:flex;gap:26px;align-items:flex-start}
+.book-card .bc-main{flex:1;min-width:0}
+.book-card h3{font:400 30px/1.1 EB,Georgia,serif;margin:0 0 6px;border:0;padding:0}
+.book-card .line{font-size:19px;color:var(--secondary);margin:0 0 14px}
+.book-card .detail-info .about{font-size:20px;color:var(--ink)}
+.book-card dl{display:grid;grid-template-columns:100px 1fr;gap:6px 16px;font-size:18px;margin:0 0 16px}
+.book-card dt{color:var(--accent);font:12px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding-top:5px}
+.book-card dd{margin:0}
+.book-card .items{margin:18px 0 0;max-width:none}
+.book-card .items li{padding:14px 0 2px}
+.book-card .items .it-title{font:400 22px/1.2 EB,Georgia,serif;margin:0 0 4px}
+.book-card .items p{font-size:18px;margin:0 0 8px}
+.book-card .buttons{margin:4px 0 10px}
+.book-card .bc-page{font-size:17px;margin:14px 0 0}
+.book-card .card-nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:14px;margin-top:16px}
+.book-card .pc-btn{font:17px EB,Georgia,serif;color:var(--accent);background:transparent;border:1px solid var(--accent);padding:8px 14px;min-height:44px;cursor:pointer}
+.book-card .pc-btn:hover{background:var(--accent);color:var(--bg)}
+.book-card .pc-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.book-card .pc-close{margin-left:auto}
+.book-card .pc-count{font-size:16px;color:var(--secondary)}
+.bk.on .cv{outline:2px solid var(--accent);outline-offset:4px}
+@media(max-width:700px){
+  .book-card{padding:18px 16px}
+  .book-card .bc-top{flex-direction:column;gap:14px}
+  .book-card .bc-cover .cv{font-size:8px}
+  .book-card dl{grid-template-columns:84px 1fr}
+  .book-card h3{font-size:26px}
+}
