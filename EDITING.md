@@ -264,3 +264,7 @@ files:
 ## Cover line removed (5 December 2026)
 
 The "Cover" line was taken off the cards and book pages (Jayadhamma: not useful for the reader). `cover_credit` stays in the book files as a record of where each cover came from.
+
+## Collection name plates (5 December 2026)
+
+The small uppercase name on each collection's board was too small to read (Jayadhamma). Each collection picture now has a plate at the top in the folder's color, with "COLLECTION" and the name in large serif type over up to three lines; a `shelf_label` with " · " puts the second part on its own italic line (e.g. Ānandajoti / Chanting). The spines are shorter to make room.
