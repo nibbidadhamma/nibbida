@@ -10,4 +10,5 @@ files:
   file: "treasures-of-the-buddhas-teaching.epub"
 terms_check: true
 csv_row: 397
+topics: [talks]
 ---

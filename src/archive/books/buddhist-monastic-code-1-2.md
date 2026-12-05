@@ -14,4 +14,5 @@ source: "dhammatalks.org"
 source_url: "https://www.dhammatalks.org/vinaya/bmc/"
 terms: "Creative Commons Attribution-NonCommercial 3.0 (as stated in the book)."
 csv_row: 143
+topics: [vinaya]
 ---

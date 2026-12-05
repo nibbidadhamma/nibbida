@@ -12,5 +12,5 @@ files:
   file: "book-of-the-discipline-horner.mobi"
 terms_check: true
 csv_row: 80
-topics: [suttas]
+topics: [suttas, vinaya]
 ---

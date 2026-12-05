@@ -27,6 +27,10 @@ topics:
     title: Teacher biographies
   - slug: suttas
     title: Suttas and translations
+  - slug: talks
+    title: Dhamma talks and essays
+  - slug: vinaya
+    title: Vinaya
   - slug: chanting
     title: Chanting
   - slug: pali

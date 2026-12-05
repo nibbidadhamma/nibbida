@@ -13,4 +13,5 @@ about: "Buddhist Publication Society (BP 412)."
 source: "Buddhist Publication Society"
 source_url: "https://www.bps.lk/"
 csv_row: 440
+topics: [talks]
 ---

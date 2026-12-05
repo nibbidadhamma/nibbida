@@ -10,4 +10,5 @@ files:
   file: "buddha-nature-human-nature.epub"
 terms_check: true
 csv_row: 393
+topics: [talks]
 ---

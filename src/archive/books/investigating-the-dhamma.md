@@ -13,4 +13,5 @@ about: "Eight essays. Buddhist Publication Society (BP 437 S)."
 source: "Buddhist Publication Society"
 source_url: "https://www.bps.lk/"
 csv_row: 413
+topics: [talks]
 ---

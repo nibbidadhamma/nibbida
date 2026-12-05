@@ -10,4 +10,5 @@ files:
   file: "tragic-comic-personal.epub"
 terms_check: true
 csv_row: 460
+topics: [talks]
 ---

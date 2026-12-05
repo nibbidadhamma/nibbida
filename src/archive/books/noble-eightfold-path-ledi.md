@@ -13,4 +13,5 @@ source: "Buddhist Publication Society"
 source_url: "https://www.bps.lk/"
 terms: "For free distribution. The book says it may be republished and redistributed in any medium on a free and unrestricted basis."
 csv_row: 439
+topics: [talks]
 ---

@@ -12,4 +12,5 @@ terms_check: true
 about: "BuddhaNet eBook edition."
 source: "BuddhaNet eBook library"
 csv_row: 455
+topics: [suttas]
 ---

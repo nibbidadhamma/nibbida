@@ -13,4 +13,5 @@ about: "Buddhist Publication Society (BP 629 S)."
 source: "Buddhist Publication Society"
 source_url: "https://www.bps.lk/"
 csv_row: 476
+topics: [talks]
 ---

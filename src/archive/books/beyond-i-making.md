@@ -13,4 +13,5 @@ source: "Forest Sangha Publications"
 source_url: "https://www.forestsanghapublications.org"
 terms: "Copyright © Ajahn Thiradhammo 2022. Creative Commons Attribution-NonCommercial-NoDerivatives 4.0."
 csv_row: 396
+topics: [talks]
 ---

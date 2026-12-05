@@ -12,4 +12,5 @@ formats:
 source: "Abhayagiri Buddhist Monastery"
 source_url: "https://www.abhayagiri.org/books/423-small-boat-great-mountain"
 csv_row: 342
+topics: [talks]
 ---

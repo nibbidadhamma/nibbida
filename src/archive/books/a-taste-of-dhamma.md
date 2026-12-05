@@ -13,4 +13,5 @@ source: "Gosiṅgārāma Mountain Hermitage"
 source_url: "https://www.gosingarama.org"
 terms: "Copyright © 2026 Gosiṅgārāma Mountain Hermitage. Printed for free distribution as Dhamma-dāna. The book gives permission to reprint it strictly for free distribution, without alterations."
 csv_row: 386
+topics: [talks]
 ---

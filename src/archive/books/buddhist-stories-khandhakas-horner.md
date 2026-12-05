@@ -10,5 +10,5 @@ files:
   file: "buddhist-stories-khandhakas-horner.epub"
 terms_check: true
 csv_row: 10
-topics: [suttas]
+topics: [suttas, vinaya]
 ---

@@ -10,4 +10,5 @@ files:
   file: "broad-view-boundless-heart.epub"
 terms_check: true
 csv_row: 339
+topics: [talks]
 ---

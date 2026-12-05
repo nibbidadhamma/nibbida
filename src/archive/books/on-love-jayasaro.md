@@ -10,4 +10,5 @@ files:
   file: "on-love-jayasaro.epub"
 terms_check: true
 csv_row: 369
+topics: [talks]
 ---

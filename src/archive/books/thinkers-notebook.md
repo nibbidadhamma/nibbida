@@ -13,4 +13,5 @@ about: "Including Pathways of Buddhist Thought. Collected, edited and introduced
 source: "Buddhist Publication Society"
 source_url: "https://www.bps.lk/"
 csv_row: 423
+topics: [talks]
 ---
