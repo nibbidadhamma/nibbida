@@ -35,7 +35,7 @@
 {% if d.pending or (d | fileSoon) %}
 <p class="note-line">The file will be added here soon.{% if d.source_url %} Meanwhile, see <a href="{{ d.source_url }}">{{ d.source }}</a>.{% endif %}</p>
 {% elif d.hosted or (bl.length and bl[0].local) %}
-<p class="note-line">Hosted on this site{% if d.permission %} with permission. {{ d.permission }}{% else %}, as the book’s own terms allow.{% endif %}</p>
+<p class="note-line">{% if d.hosting_note %}{{ d.hosting_note }}{% else %}Hosted on this site{% if d.permission %} with permission. {{ d.permission }}{% else %}, as the book’s own terms allow.{% endif %}{% endif %}</p>
 {% else %}
 <p class="note-line">This book is on the publisher’s website. The button opens it there.</p>
 {% endif %}
@@ -54,6 +54,7 @@
 {%- if it.summary %}{% for para in it.summary | trim | split("\n\n") %}<p class="summary">{{ para | para | safe }}</p>{% endfor %}{% endif %}
 {% if it.about %}<p class="it-about">{{ it.about }}</p>{% endif %}
 {% if it.terms %}<p class="note-line">{{ it.terms }}</p>{% endif %}
+{% if it.hosting_note and (it | bookButtons | first).local %}<p class="note-line">{{ it.hosting_note }}</p>{% endif %}
 {% if bl.length %}{{ buttons(bl) }}{% endif %}
 {% if it | fileSoon %}<p class="note-line">{{ it | formatNames }} · the file will be added here soon.</p>{% endif %}
 </div>

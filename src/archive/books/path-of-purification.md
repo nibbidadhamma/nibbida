@@ -19,4 +19,5 @@ source: "Buddhist Publication Society"
 source_url: "https://www.bps.lk/"
 csv_row: 422
 topics: [suttas]
+terms: "The book’s own notice: “BPS Online Edition © (2014) … For free distribution.”"
 ---

@@ -16,4 +16,5 @@ files:
 terms_check: true
 csv_row: 416
 topics: [suttas]
+terms: "The book’s own notice: “This selection … is licensed under a Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported License.”"
 ---

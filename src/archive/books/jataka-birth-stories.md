@@ -30,4 +30,5 @@ source: ancient-buddhist-texts.net
 source_url: https://ancient-buddhist-texts.net/English-Texts/Jataka/index.htm
 terms: Offered by Ānandajoti Bhikkhu. See the notice on his website.
 topics: [suttas]
+hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
 ---

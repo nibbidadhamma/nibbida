@@ -24,6 +24,7 @@ items:
     file: "amaravati-chanting-book-chanting-book-volume-one.pdf"
   cover_image: /assets/covers/amaravati-chanting-book-01.webp
   csv_row: 123
+  terms: "The book’s own notice: “This book is offered for free distribution, please do not sell this book.”"
 - title: "Chanting Book · Volume Two: Suttas, Parittas and Funeral Chanting"
   summary: |
     The second volume of the chanting book of Amaravati Buddhist Monastery, in Pali and English, with three sections: the cardinal suttas, the parittas (protective chants), and funeral chanting. The suttas section opens with Setting in Motion the Wheel of Dhamma, introduced by a short solo passage before the text is chanted together.
@@ -38,5 +39,6 @@ items:
     file: "amaravati-chanting-book-chanting-book-volume-two.pdf"
   cover_image: /assets/covers/amaravati-chanting-book-02.webp
   csv_row: 124
+  terms: "The book’s own notice: “This book is offered for free distribution, please do not sell this book.”"
 topics: [chanting]
 ---

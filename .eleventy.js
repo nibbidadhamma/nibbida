@@ -158,7 +158,9 @@ module.exports = function (eleventyConfig) {
       url: "/archive/files/" + f.file,
       local: true,
     }));
-    return files.concat(links);
+    // A file hosted here replaces an outside download of the same format; pages and other formats stay.
+    const have = new Set(files.map((f) => String(f.name).toUpperCase()));
+    return files.concat(links.filter((l) => !(isFile(l.url) && have.has(String(l.name).toUpperCase()))));
   });
   // Format names for the shelf line under a cover ("EPUB · PDF"); files that are not here yet still count.
   // A link to a publisher's page lists, under offers, the formats that page has; those are named instead of the link.

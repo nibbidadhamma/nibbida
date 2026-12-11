@@ -290,3 +290,17 @@ Also: on phones the format buttons' second line now wraps instead of being cut o
 Second batch (11 December 2026): 130 more summaries, drafted from the book files on Jayadhamma's computer (import/descriptions-drafts.csv, with based_on and notes per book). There's no summary for Breathing Like a Buddha, because the archive has no copy of it. The six Jatak Tales lost their "Pāli and English" line, because the files are in English only.
 
 Breathing Like a Buddha (11 December 2026): it now links Abhayagiri's page, which Jayadhamma gave, with direct EPUB and PDF buttons instead of Amaravati's page. Its summary is drawn from the PDF's contents and opening note.
+
+## Hosted book files (11 December 2026)
+
+Jayadhamma confirmed the hosting list on 11 December 2026. The 51 files in groups 1 and 2 of import/hosting-list.csv (117.7 MB) are now in src/archive/files, copied unchanged from his archive. import/copy-map.csv records which file went where.
+
+- Where a book had no Terms line, the notice from its own copyright page is given there.
+- BPS books hosted by his decision, whose notice doesn't allow it, carry `hosting_note`, which explains why they are hosted.
+- Ānandajoti Bhikkhu's books carry a note about his permission.
+- A hosted file replaces an outside download link of the same format. Page links and other formats stay.
+- Not hosted:
+  - the 3 Mahasi PDFs (aimwell.org links instead);
+  - Pa-Auk Daily Chants (who made it is unconfirmed);
+  - the five books that need permission;
+  - the Jatak Tales and Pure Inspiration, which have no notice.

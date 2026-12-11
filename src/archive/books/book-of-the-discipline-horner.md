@@ -19,4 +19,5 @@ summary: |
   In her introduction Horner explains that her translation is based on Oldenberg’s edition of the Pali text (1879–1883) and was meant to give a complete translation in place of the partial Vinaya Texts by Rhys Davids and Oldenberg. The text follows the Suttavibhaṅga rule by rule—the four pārājika, the thirteen saṅghādisesa, the aniyata, nissaggiya and pācittiya rules—each with its origin story, final ruling, definitions, permutations, non-offence clause and case rulings.
 summary_based_on: "title page, publication details, contents, translator’s introduction"
 about: "The e-book’s own description: “A complete English translation of the Pali Vinayapiṭaka”"
+terms: "The book’s own notice: “In May 2013, these volumes were kindly released by the Pali Text Society under a Creative Commons Attribution-NonCommercial 3.0 licence (CC BY-NC 3.0).”"
 ---

@@ -8,7 +8,7 @@ shelf_label: "Ānandajoti · Canon"
 about: Eight translations and editions of canonical texts by Ānandajoti Bhikkhu, the larger works first. The author’s website is ancient-buddhist-texts.net.
 source: ancient-buddhist-texts.net
 source_url: https://www.ancient-buddhist-texts.net/
-terms: No licence is stated in the e-books or on the site’s start page. Not verified beyond that.
+terms: "Shared here with Ānandajoti Bhikkhu’s permission."
 items:
 - title: "Jātaka, The Birth Stories"
   summary: |
@@ -26,6 +26,7 @@ items:
     url: https://ancient-buddhist-texts.net/English-Texts/Jataka/index.htm
   cover_image: /assets/covers/anandajoti-bhikkhu-canon-texts-01.webp
   csv_row: 38
+  hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
 - title: "The Earliest Recorded Discourses of the Buddha"
   summary: |
     A compilation by Ānandajoti Bhikkhu of the first four discourses the Buddha is recorded as giving after his awakening, drawn from three early narratives: the Lalitavistara, the Mahākhandhaka of the Theravāda Vinaya, and the Mahāvastu. The introduction explains how these sources differ in what they cover and aims to give a clear, readable version of the teachings common to all of them.
@@ -42,6 +43,7 @@ items:
     url: https://ancient-buddhist-texts.net/English-Texts/Earliest-Discourses/Earliest-Discourses.epub
   cover_image: /assets/covers/anandajoti-bhikkhu-canon-texts-02.webp
   csv_row: 31
+  hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
 - title: "Dhammapada, Dhamma Verses"
   summary: |
     The Dhammapada, the collection of 423 verses in twenty-six chapters from the Khuddaka Nikāya, edited and translated by Ānandajoti Bhikkhu (second edition, November 2017). The introduction presents it as a book of ethical teachings that, with its commentarial stories, has long been central to teaching Buddhist ethics in Theravāda countries, and discusses its types of verse, the layout, conventions and different editions.
@@ -55,6 +57,7 @@ items:
   terms_check: true
   cover_image: /assets/covers/anandajoti-bhikkhu-canon-texts-03.webp
   csv_row: 23
+  hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
 - title: "Patna Dhammapada"
   summary: |
     The Patna Dhammapada, a Dharmapada preserved in a single manuscript in a Middle Indo-Aryan language close to Pali, here in Margaret Cone’s transcription (1989) with an English translation by Ānandajoti Bhikkhu (2017). Cone’s text is reproduced with the consent of the Pali Text Society.
@@ -69,6 +72,7 @@ items:
   terms_check: true
   cover_image: /assets/covers/anandajoti-bhikkhu-canon-texts-04.webp
   csv_row: 27
+  hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
 - title: "Udāna, Exalted Utterances"
   summary: |
     The Udāna, the third book of the Khuddaka Nikāya, in the Pali of the Sri Lankan Buddha Jayanti edition with an English translation by Ānandajoti Bhikkhu (revised version 2.2, February 2008). Repetitions abbreviated in the printed edition are filled in to encourage reciting the text in full.
@@ -85,6 +89,7 @@ items:
     url: https://ancient-buddhist-texts.net/Texts-and-Translations/Udana/Exalted-Utterances.epub
   cover_image: /assets/covers/anandajoti-bhikkhu-canon-texts-05.webp
   csv_row: 78
+  hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
 - title: "Khuddakapāṭha, The Short Readings"
   summary: |
     The Khuddakapāṭha, the first book of the Khuddaka Nikāya, edited and translated by Ānandajoti Bhikkhu, with the Pali and the English printed line by line. It contains nine short texts: Going for Refuge, the Ten Training Rules, the Thirty-Two Fold Nature of the body, the Questions to the Boy, and the Mangala, Ratana, Tirokuḍḍa, Nidhikaṇḍa and Metta suttas.
@@ -99,6 +104,7 @@ items:
     url: https://ancient-buddhist-texts.net/Texts-and-Translations/Khuddakapatha/Khuddakapatha.epub
   cover_image: /assets/covers/anandajoti-bhikkhu-canon-texts-06.webp
   csv_row: 42
+  hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
 - title: "The Stories about the Foremost Elder Nuns"
   summary: |
     Translations by Ānandajoti Bhikkhu (March 2015) of the commentary’s stories about the nuns the Buddha named as foremost in particular qualities. The introduction explains that the Aṅguttaranikāya (1.14) gives only a bare list of seventy-four outstanding monks, nuns, laymen and laywomen, and that the commentary fills this in with each disciple’s history: the aspiration made under the Buddha Padumuttara, the good deeds of past lives, and the circumstances of the last life under the Buddha Gotama.
@@ -112,6 +118,7 @@ items:
   terms_check: true
   cover_image: /assets/covers/anandajoti-bhikkhu-canon-texts-07.webp
   csv_row: 60
+  hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
 - title: "Bhikkhu Pātimokkha (BJT)"
   summary: |
     The Pali text of the Bhikkhu Pātimokkha, the monastic rules recited at the uposatha, edited by Ānandajoti Bhikkhu. His preface (2001) explains that the readings are a transliteration of the rules as they appear in the Pārājikapāḷi and Pācittiyapāḷi of the Sri Lankan Buddha Jayanti Tripitaka Series, where the Pātimokkha is embedded in the Suttavibhaṅga rather than printed separately; missing rule titles were supplied from the Chaṭṭha Saṅgāyana edition, and substantive corrections are recorded in the notes.
@@ -125,5 +132,6 @@ items:
   terms_check: true
   cover_image: /assets/covers/anandajoti-bhikkhu-canon-texts-08.webp
   csv_row: 7
+  hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
 topics: [suttas, vinaya]
 ---
