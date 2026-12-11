@@ -313,3 +313,4 @@ Jayadhamma confirmed the hosting list on 11 December 2026. The 51 files in group
 - Books that cannot be offered carry `unavailable:`, shown in place of buttons: either the notice reserves rights (permission needed) or the file has no notice.
 - The Book of the Discipline keeps its hosted EPUB; the MOBI entry was dropped (no copy).
 - The Practice Which Leads to Nibbāna (public domain) was missed in the hosting copy; its PDF still has to be added to src/archive/files.
+- Later the same day the user decided: Life of the Buddha and Dhamma Reflections fall under the host-all-BPS decision (BPS hosting_note), and Ānandajoti’s permission covers Pure Inspiration, which he compiled.
