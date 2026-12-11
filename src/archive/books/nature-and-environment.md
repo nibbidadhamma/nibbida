@@ -5,9 +5,7 @@ folder: various
 language: English
 cover_image: /assets/covers/nature-and-environment.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-files:
-- name: "PDF"
-  file: "nature-and-environment.pdf"
+unavailable: "Not offered here: the book’s own notice reserves its rights, so the publisher’s or author’s permission is needed first."
 terms_check: true
 summary: |
   A study by S. Dhammika of how nature and the environment appear in the Pali Tipiṭaka, first published in Singapore in 2015; this is the second revised edition, published by the Buddhist Publication Society in 2018 with corrections by Bhikkhu Nyanatusita. The preface tells how a week in the forest around Jamui in Bihar gave him the idea for the book.

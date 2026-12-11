@@ -305,3 +305,11 @@ Jayadhamma confirmed the hosting list on 11 December 2026. The 51 files in group
   - the five books that need permission;
   - the Jatak Tales and Pure Inspiration, which have no notice.
 - Ānandajoti's books also link to their own pages on ancient-buddhist-texts.net ("All formats"), so readers can choose PDF, MOBI or read online. These pages were checked on 11 December 2026. Blessing Chants is not on his site, so its card has no page link.
+
+## 2026-12-11: no more "The file will be added here soon"
+
+- 46 cards showed the line. Causes: a stale `pending: true` on hosted books (Anatomy of Awakening, Concise Buddhist Monastic Code, and three standalone pages), and old `files:` entries for files that are link-only and so never hosted.
+- Link-only books now carry an "All formats" link to the official page (from import/official-sources.csv), with `offers:`.
+- Books that cannot be offered carry `unavailable:`, shown in place of buttons: either the notice reserves rights (permission needed) or the file has no notice.
+- The Book of the Discipline keeps its hosted EPUB; the MOBI entry was dropped (no copy).
+- The Practice Which Leads to Nibbāna (public domain) was missed in the hosting copy; its PDF still has to be added to src/archive/files.

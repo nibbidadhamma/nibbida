@@ -5,9 +5,11 @@ folder: various
 language: English
 cover_image: /assets/covers/mindfulness-path-to-the-deathless.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-files:
-- name: "EPUB"
-  file: "mindfulness-path-to-the-deathless.epub"
+formats:
+- name: "All formats"
+  label: "All formats at amaravati.org"
+  url: "https://media.amaravati.org/en/dhamma-books/mindfulness-the-path-to-the-deathless"
+  offers: ["EPUB", "PDF"]
 terms_check: true
 csv_row: 394
 topics: [meditation]

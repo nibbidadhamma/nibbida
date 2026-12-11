@@ -17,11 +17,11 @@ items:
     The short sections cover developing interest in Dhamma, right effort, sitting, walking and lying down, restlessness, sleepiness, depression, awareness of awareness, attitude and expectations, attachment, watching mental processes, thoughts and labeling, anger, hidden defilements, impermanence, mettā and karuṇā, and samatha and vipassanā, with a section on terms such as saddhā, sati and samādhi.
   summary_based_on: "title page, acknowledgements, opening note, note to the reader, contents"
   about: "Second, revised edition, May 2010."
-  files:
-  - name: "EPUB"
-    file: "sayadaw-u-tejaniya-awareness-alone-is-not-enough.epub"
-  - name: "PDF"
-    file: "sayadaw-u-tejaniya-awareness-alone-is-not-enough.pdf"
+  formats:
+  - name: "All formats"
+    label: "All formats at ashintejaniya.org"
+    url: "https://ashintejaniya.org/books-awareness-is-not-enough"
+    offers: ["EPUB", "PDF"]
   terms_check: true
   cover_image: /assets/covers/sayadaw-u-tejaniya-01.webp
   csv_row: 482
@@ -32,11 +32,11 @@ items:
     The main sections are “What Is Mindfulness Meditation?”, which covers objects, the five spiritual faculties, the right attitude, pain, thoughts and practicing the whole time; “Dhamma Investigation in Practice”; “Right Attitude 101”; and “Mindfulness Meditation Essentials,” on sitting, walking, eating, daily activities, pain, vedanā and consistent effort, followed by excerpts of Dhamma discussions and morning reminders.
   summary_based_on: "title page, acknowledgements, note to the reader, contents"
   about: "2011. Also in the archive as a recommended book."
-  files:
-  - name: "EPUB"
-    file: "sayadaw-u-tejaniya-dhamma-everywhere.epub"
-  - name: "PDF"
-    file: "sayadaw-u-tejaniya-dhamma-everywhere.pdf"
+  formats:
+  - name: "All formats"
+    label: "All formats at ashintejaniya.org"
+    url: "https://ashintejaniya.org/books-dhamma-everywhere"
+    offers: ["EPUB", "PDF"]
   terms_check: true
   cover_image: /assets/covers/sayadaw-u-tejaniya-02.webp
   csv_row: 484
@@ -47,11 +47,11 @@ items:
     It opens by showing how defilements hide in everyday thoughts, speech and actions, then covers mindfulness meditation (satipaṭṭhāna), Dhamma discussions, how mindfulness gains momentum, wisdom, food for thought, keeping up the practice, and the right attitude for meditation, with a glossary of Pali terms.
   summary_based_on: "title page, copyright page, acknowledgements, contents, first chapter, note to the reader"
   about: "Revised edition, September 2011."
-  files:
-  - name: "EPUB"
-    file: "sayadaw-u-tejaniya-dont-look-down-on-the-defilements-th.epub"
-  - name: "PDF"
-    file: "sayadaw-u-tejaniya-dont-look-down-on-the-defilements-th.pdf"
+  formats:
+  - name: "All formats"
+    label: "All formats at ashintejaniya.org"
+    url: "https://ashintejaniya.org/books-dont-look-down-on-the-defilements"
+    offers: ["EPUB", "PDF"]
   terms_check: true
   cover_image: /assets/covers/sayadaw-u-tejaniya-03.webp
   csv_row: 485
@@ -62,9 +62,7 @@ items:
     The book begins with “Mindfulness is a Lifestyle Change.” The early chapters address greed, aversion and delusion, and later ones turn to specific topics of daily life, including cultivating wholesome minds, inquiry and non-doing. It includes “A Note from the Teacher” on Sayadaw’s own story, told by his interpreter Ma Thet, and ends with “Mindfulness in Brief” in an appendix. The editors suggest his other books for readers new to his teaching.
   summary_based_on: "title page, copyright page, acknowledgements, note to the reader"
   about: "Transcribed by Tony Reardon, edited by Laura Zan. 2019."
-  files:
-  - name: "PDF"
-    file: "sayadaw-u-tejaniya-collecting-gold-dust.pdf"
+  unavailable: "Not offered here: the book’s own notice reserves its rights, so the publisher’s or author’s permission is needed first."
   terms_check: true
   cover_image: /assets/covers/sayadaw-u-tejaniya-04.webp
   csv_row: 483
@@ -75,9 +73,11 @@ items:
     The sayings advise not to focus too hard, control, create or reject, and to check whether the observing mind wants something to happen or to stop. They name trying to create something as greed, rejecting what happens as aversion, and not knowing what is happening as delusion. The booklet ends by tracing how faith, effort, mindfulness, stability of mind and understanding support one another.
   summary_based_on: "full text"
   about: "From the back cover: “When you start understanding things as they are (paññā), faith will grow stronger. Only when stability of mind (samādhi) is established, you will start understanding things as they are.”"
-  files:
-  - name: "PDF"
-    file: "sayadaw-u-tejaniya-what-is-the-right-attitude-for-medit.pdf"
+  formats:
+  - name: "All formats"
+    label: "All formats at ashintejaniya.org"
+    url: "https://ashintejaniya.org/books-right-attitude"
+    offers: ["PDF"]
   terms_check: true
   cover_image: /assets/covers/sayadaw-u-tejaniya-05.webp
   csv_row: 486

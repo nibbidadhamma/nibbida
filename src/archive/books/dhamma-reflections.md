@@ -6,9 +6,7 @@ language: English
 recommended: true
 cover_image: /assets/covers/dhamma-reflections.webp
 cover_credit: "Buddhist Publication Society. Shown as a small thumbnail."
-available: PDF
-pending: true
-formats: []
+unavailable: "Not offered here: the book’s own notice reserves its rights, so the publisher’s or author’s permission is needed first."
 summary: |
   A collection of fifty-three essays by Bhikkhu Bodhi, compiled by the Buddhist Publication Society and edited by Nyanatusita Bhikkhu to celebrate his 70th birthday (first edition 2015). The introduction explains that it brings together almost all of his essays published by the BPS over thirty years, and that they range from simple talks on bringing the Dhamma into daily life to longer studies. A biography of Bhikkhu Bodhi and a message of felicitation from the BPS open the book.
 

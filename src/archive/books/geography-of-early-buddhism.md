@@ -5,9 +5,11 @@ folder: dictionaries
 language: English
 cover_image: /assets/covers/geography-of-early-buddhism.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-files:
-- name: "EPUB"
-  file: "geography-of-early-buddhism.epub"
+formats:
+- name: "All formats"
+  label: "All formats at ancient-buddhist-texts.net"
+  url: "https://ancient-buddhist-texts.net/Reference/Geography-of-Early-Buddhism/index.htm"
+  offers: ["EPUB", "PDF"]
 terms_check: true
 csv_row: 147
 summary: |

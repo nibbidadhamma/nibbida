@@ -10,9 +10,11 @@ summary: |
 summary_based_on: "title page, editor’s preface, author’s preface, contents, opening of book one"
 cover_image: /assets/covers/light-of-asia.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-files:
-- name: "EPUB"
-  file: "light-of-asia.epub"
+formats:
+- name: "All formats"
+  label: "All formats at ancient-buddhist-texts.net"
+  url: "https://ancient-buddhist-texts.net/English-Texts/Light-of-Asia/index.htm"
+  offers: ["EPUB", "PDF"]
 terms_check: true
 csv_row: 490
 topics: [biographies]

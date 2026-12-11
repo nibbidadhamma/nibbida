@@ -17,9 +17,11 @@ items:
   summary_based_on: "title page, contents, translator’s foreword, introduction, author sketch"
   about: "Translated from the Pāḷi with notes by Nyānaponika Thera. Buddhist Publication Society."
   terms: "For free distribution only. The book allows copies for personal use and free redistribution on computer networks."
-  files:
-  - name: "PDF"
-    file: "mahasi-sayadaw-the-progress-of-insight.pdf"
+  formats:
+  - name: "All formats"
+    label: "All formats at aimwell.org"
+    url: "https://www.aimwell.org/mahasi.html"
+    offers: ["EPUB"]
   cover_image: /assets/covers/mahasi-sayadaw-01.webp
   csv_row: 450
 - title: "Satipaṭṭhāna Vipassanā: Insight through Mindfulness"
@@ -30,9 +32,11 @@ items:
   summary_based_on: "title page, contents, translator’s preface"
   about: "Translated by U Pe Thin. The Wheel Publication No. 370/371 (BPS, 1990)."
   terms: "For free distribution only. The book allows copies for personal use and free redistribution on computer networks."
-  files:
-  - name: "PDF"
-    file: "mahasi-sayadaw-satipatthana-vipassana.pdf"
+  formats:
+  - name: "All formats"
+    label: "All formats at aimwell.org"
+    url: "https://www.aimwell.org/mahasi.html"
+    offers: ["EPUB"]
   cover_image: /assets/covers/mahasi-sayadaw-02.webp
   csv_row: 451
 - title: "To Nibbāna via the Noble Eightfold Path"
@@ -43,9 +47,11 @@ items:
   summary_based_on: "title page, contents, editor’s foreword"
   about: "Translated by U Htin Fatt (1980). Edited by Bhikkhu Pesala, 2013."
   terms: "All rights reserved."
-  files:
-  - name: "PDF"
-    file: "mahasi-sayadaw-to-nibbana-via-the-noble-eightfold-p.pdf"
+  formats:
+  - name: "All formats"
+    label: "All formats at aimwell.org"
+    url: "https://www.aimwell.org/mahasi.html"
+    offers: ["EPUB"]
   terms_check: true
   cover_image: /assets/covers/mahasi-sayadaw-03.webp
   csv_row: 453
@@ -57,9 +63,11 @@ items:
   summary_based_on: "title page, contents, editor’s preface"
   about: "Translated by U Htin Fatt (1981). Online edition edited by Bhikkhu Pesala, 2013."
   terms: "All rights reserved."
-  files:
-  - name: "PDF"
-    file: "mahasi-sayadaw-on-the-nature-of-nibbana.pdf"
+  formats:
+  - name: "All formats"
+    label: "All formats at aimwell.org"
+    url: "https://www.aimwell.org/mahasi.html"
+    offers: ["EPUB"]
   terms_check: true
   cover_image: /assets/covers/mahasi-sayadaw-04.webp
   csv_row: 448
@@ -70,9 +78,11 @@ items:
     The talks cover tranquility and insight, the five aggregates, knowledge and freedom, the right method, the purpose of meditation, the present phenomenon, how grasping arises, impermanence, the cessation of clinging, the progress of insight and the Noble Path, and close with the stories of the weaver’s daughter and the goddess Uposathā.
   summary_based_on: "title page, contents, editor’s preface, translator’s foreword"
   about: "Translated by Maung Tha Noe (1981). Edited by Bhikkhu Pesala, 2013."
-  files:
-  - name: "PDF"
-    file: "mahasi-sayadaw-fundamentals-of-insight-meditation.pdf"
+  formats:
+  - name: "All formats"
+    label: "All formats at aimwell.org"
+    url: "https://www.aimwell.org/mahasi.html"
+    offers: ["EPUB"]
   terms_check: true
   cover_image: /assets/covers/mahasi-sayadaw-05.webp
   csv_row: 446
@@ -83,9 +93,11 @@ items:
     It begins with the purpose of meditation—realizing nibbāna and escaping old age, illness and death—and then describes the two types of meditation. The section on tranquility meditation covers the forty subjects, with the earth device, the ten impurities, the four divine abidings and mindfulness of breathing as examples. The section on insight meditation covers its direct practice, the development of insight knowledge and the corruptions of insight. The editor refers readers to chapter III of the Visuddhimagga for a fuller treatment.
   summary_based_on: "title page, contents, editor’s foreword, translator’s preface, opening section"
   about: "Translated by U Pe Thin. Edited by Bhikkhu Pesala, 2013 (Buddha Sāsana Council Press)."
-  files:
-  - name: "PDF"
-    file: "mahasi-sayadaw-buddhist-meditation-and-its-forty-su.pdf"
+  formats:
+  - name: "All formats"
+    label: "All formats at aimwell.org"
+    url: "https://www.aimwell.org/mahasi.html"
+    offers: ["EPUB"]
   terms_check: true
   cover_image: /assets/covers/mahasi-sayadaw-06.webp
   csv_row: 445
@@ -97,9 +109,11 @@ items:
   summary_based_on: "title page, contents, preface"
   about: "The Wheel Publication No. 298–300 (BPS, 1983). Reformatted by Bhikkhu Pesala, 2013."
   terms: "For free distribution. The book says it may be republished and redistributed in any medium on a free and unrestricted basis."
-  files:
-  - name: "PDF"
-    file: "mahasi-sayadaw-thoughts-on-the-dhamma.pdf"
+  formats:
+  - name: "All formats"
+    label: "All formats at aimwell.org"
+    url: "https://www.aimwell.org/mahasi.html"
+    offers: ["EPUB"]
   cover_image: /assets/covers/mahasi-sayadaw-07.webp
   csv_row: 452
 - title: "Maha-Si Insight Meditation"
@@ -110,9 +124,7 @@ items:
   summary_based_on: "title page, first chapter, translator’s notes, index"
   about: "Translated from Burmese by Uda Eriyagama Dhammajīva Mahā Thero. Vipassanā Fellowship digital edition."
   terms: "Copyright: The Sangha, Mitirigala Nissarana Vanaya, Sri Lanka."
-  files:
-  - name: "PDF"
-    file: "mahasi-sayadaw-maha-si-insight-meditation.pdf"
+  unavailable: "Not offered here: the book’s own notice reserves its rights, so the publisher’s or author’s permission is needed first."
   terms_check: true
   cover_image: /assets/covers/mahasi-sayadaw-08.webp
   csv_row: 447
@@ -123,9 +135,11 @@ items:
     The book is arranged in seven parts. They explain the meaning of mettā and how to develop it, with ways to subdue anger by reflecting on kamma and on the elements, the persons toward whom mettā should and should not first be developed, and the eleven advantages of mettā. Later parts cover the Mettā Sutta and why reciting it alone is not enough, impermanence, karuṇā, the net of wrong view, and how to combine mettā with vipassanā meditation, illustrated with many stories.
   summary_based_on: "title page, contents, foreword"
   about: "BuddhaNet eBook edition."
-  files:
-  - name: "PDF"
-    file: "mahasi-sayadaw-brahmavihara-dhamma.pdf"
+  formats:
+  - name: "All formats"
+    label: "All formats at buddhanet.net"
+    url: "https://www.buddhanet.net/pdf_file/brahmavihara.pdf"
+    offers: ["PDF"]
   terms_check: true
   cover_image: /assets/covers/mahasi-sayadaw-09.webp
   csv_row: 444
@@ -136,9 +150,11 @@ items:
     The instructions begin with noting the rising and falling of the abdomen, then cover noting thoughts, pain and discomfort, changing posture, walking meditation and mindfulness of daily activities, followed by a summary and a section on the arising of insight. An appendix on techniques of meditation closes the booklet.
   summary_based_on: "title page, opening note, section headings"
   about: "A talk given to meditators on their induction at the Mahāsi Meditation Centre, Rangoon. Translated by U Nyi Nyi."
-  files:
-  - name: "PDF"
-    file: "mahasi-sayadaw-practical-vipassana-meditation-exerc.pdf"
+  formats:
+  - name: "All formats"
+    label: "All formats at aimwell.org"
+    url: "https://www.aimwell.org/mahasi.html"
+    offers: ["EPUB"]
   terms_check: true
   cover_image: /assets/covers/mahasi-sayadaw-10.webp
   csv_row: 449

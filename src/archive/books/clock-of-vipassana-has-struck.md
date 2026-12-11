@@ -5,9 +5,7 @@ folder: various
 language: English
 cover_image: /assets/covers/clock-of-vipassana-has-struck.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-files:
-- name: "EPUB"
-  file: "clock-of-vipassana-has-struck.epub"
+unavailable: "Not offered here: the book’s own notice reserves its rights, so the publisher’s or author’s permission is needed first."
 terms_check: true
 csv_row: 488
 topics: [biographies]

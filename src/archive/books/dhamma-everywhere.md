@@ -7,8 +7,11 @@ recommended: true
 cover_image: /assets/covers/dhamma-everywhere.webp
 cover_credit: "Cover design, layout and photography Hor Tuck Loon. Shown as a small thumbnail."
 available: PDF · EPUB
-pending: true
-formats: []
+formats:
+- name: "All formats"
+  label: "All formats at ashintejaniya.org"
+  url: "https://ashintejaniya.org/books-dhamma-everywhere"
+  offers: ["PDF", "EPUB"]
 summary: |
   Teachings of Sayadaw U Tejaniya (Ashin Tejaniya) on mindfulness meditation in daily life, produced for yogis at the Shwe Oo Min Dhamma Sukha Tawya Meditation Center in Myanmar. The note to the reader explains that it gathers his teachings from several sources: a translation from Burmese of “the little blue book” on right attitude, selections from Dhamma discussions, and transcribed morning Dhamma reminders, and that some words are used in particular ways, explained in a note on words.
 

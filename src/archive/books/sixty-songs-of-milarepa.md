@@ -5,9 +5,11 @@ folder: various
 language: English
 cover_image: /assets/covers/sixty-songs-of-milarepa.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-files:
-- name: "PDF"
-  file: "sixty-songs-of-milarepa.pdf"
+formats:
+- name: "All formats"
+  label: "All formats at buddhanet.net"
+  url: "https://www.buddhanet.net/pdf_file/60songs.pdf"
+  offers: ["PDF"]
 terms_check: true
 summary: |
   Sixty of Milarepa’s songs on the Dhamma, from Garma C. C. Chang’s translation, selected and introduced by Bhikkhu Khantipālo. First published by the Buddhist Publication Society in 1966; this edition (1997) was printed for free distribution in Malaysia with permission from the BPS. The introduction says the songs concern Dhamma common to the whole Buddhist tradition, and compares them to the inspired utterances in the Sutta Nipāta, Udāna and Itivuttaka and to the verses of the Theragāthā and Therīgāthā.

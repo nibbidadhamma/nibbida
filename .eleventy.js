@@ -101,7 +101,7 @@ module.exports = function (eleventyConfig) {
       const d = b.data;
       const hasFormats = (x) => (x.formats || []).length || (x.files || []).length;
       const missing = (d.collection ? ["title", "author", "folder", "items"] : ["title", "author", "folder"]).filter((k) => !d[k] || (k === "items" && !d.items.length));
-      if (!d.collection && !hasFormats(d) && !d.pending) missing.push("formats or files");
+      if (!d.collection && !hasFormats(d) && !d.pending && !d.unavailable) missing.push("formats or files");
       if (missing.length) console.warn(`[archive] WARNING ${b.inputPath}: missing ${missing.join(", ")}`);
       if (d.folder && !known.includes(d.folder)) console.warn(`[archive] WARNING ${b.inputPath}: unknown folder "${d.folder}" (use one of: ${known.join(", ")})`);
       (d.formats || []).forEach((f) => {
@@ -109,7 +109,7 @@ module.exports = function (eleventyConfig) {
         if (/drive\.google\.com/.test(f.url || "")) console.warn(`[archive] WARNING ${b.inputPath}: a Google Drive link (the archive no longer uses Drive)`);
       });
       (d.items || []).forEach((it) => {
-        if (!it.title || !hasFormats(it) || (it.formats || []).some((f) => !f.name || !f.url)) console.warn(`[archive] WARNING ${b.inputPath}: every book in a collection needs a title and formats (name and url) or files (name and file)`);
+        if (!it.title || (!hasFormats(it) && !it.unavailable) || (it.formats || []).some((f) => !f.name || !f.url)) console.warn(`[archive] WARNING ${b.inputPath}: every book in a collection needs a title and formats (name and url) or files (name and file)`);
         if ((it.formats || []).some((f) => /drive\.google\.com/.test(f.url || ""))) console.warn(`[archive] WARNING ${b.inputPath}: a Google Drive link (the archive no longer uses Drive)`);
       });
       if (d.hosted && !d.permission) console.warn(`[archive] WARNING ${b.inputPath}: hosted book without a permission note`);

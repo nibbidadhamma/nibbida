@@ -14,9 +14,11 @@ items:
 
     The talks range widely, among them “The Middle Way Within,” “Convention and Liberation,” “Understanding Dukkha,” “The Four Noble Truths,” “Tranquillity and Insight,” “Still, Flowing Water,” “What is Contemplation?,” “Understanding Vinaya” and “The Training of the Heart,” along with a section of questions and answers. The preface notes that the talks were recorded, transcribed and translated years earlier, and that the book is not meant as a manual on Buddhism.
   summary_based_on: "title page, contents, preface, introduction"
-  files:
-  - name: "EPUB"
-    file: "ajahn-chah-the-collected-teachings-of-ajahn-cha.epub"
+  formats:
+  - name: "All formats"
+    label: "All formats at amaravati.org"
+    url: "https://media.amaravati.org/en/dhamma-books/the-collected-teachings-of-ajahn-chah"
+    offers: ["EPUB", "PDF"]
   terms_check: true
   cover_image: /assets/covers/ajahn-chah-01.webp
   csv_row: 363
@@ -27,9 +29,11 @@ items:
     The foreword also gives a brief note on Ajahn Chah: born in 1917 in Ubon Rachathani province in north-east Thailand, he ordained in his early twenties and taught in the Thai forest tradition. The book begins with instructions on sitting meditation and mindfulness of breathing. This digital edition from Aruno Publications uses a simplified spelling of Pali words.
   summary_based_on: "title page, foreword, first chapter"
   about: "From the foreword: “This small booklet is a selection of some of his teachings dealing specifically with meditation practice.”"
-  files:
-  - name: "EPUB"
-    file: "ajahn-chah-on-meditation.epub"
+  formats:
+  - name: "All formats"
+    label: "All formats at abhayagiri.org"
+    url: "https://www.abhayagiri.org/books/422-on-meditation"
+    offers: ["EPUB", "PDF"]
   terms_check: true
   cover_image: /assets/covers/ajahn-chah-02.webp
   csv_row: 361
@@ -41,11 +45,11 @@ items:
   summary_based_on: "title page, contents, first talk"
   about: "Wat Pah Nanachat; DharmaNet edition 1995."
   terms: "© 1991 The Saṅgha, Bung Wai Forest Monastery. All commercial rights reserved; copies for free distribution may be obtained upon notification."
-  files:
-  - name: "EPUB"
-    file: "ajahn-chah-a-taste-of-freedom.epub"
-  - name: "PDF"
-    file: "ajahn-chah-a-taste-of-freedom.pdf"
+  formats:
+  - name: "All formats"
+    label: "All formats at abhayagiri.org"
+    url: "https://www.abhayagiri.org/books/497-a-taste-of-freedom"
+    offers: ["EPUB", "PDF"]
   terms_check: true
   cover_image: /assets/covers/ajahn-chah-03.webp
   csv_row: 358
@@ -57,9 +61,11 @@ items:
   summary_based_on: "title page, opening page, biographical note, editor’s note, foreword"
   about: "Dhamma Garden, 1994."
   terms: "Published for free distribution only. All rights reserved."
-  files:
-  - name: "PDF"
-    file: "ajahn-chah-a-tree-in-a-forest.pdf"
+  formats:
+  - name: "All formats"
+    label: "All formats at abhayagiri.org"
+    url: "https://www.abhayagiri.org/books/498-a-tree-in-a-forest"
+    offers: ["PDF"]
   terms_check: true
   cover_image: /assets/covers/ajahn-chah-04.webp
   csv_row: 359

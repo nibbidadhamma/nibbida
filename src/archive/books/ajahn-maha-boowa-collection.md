@@ -17,9 +17,11 @@ items:
   summary_based_on: "title page, copyright page, contents, translator’s introduction"
   about: "From the introduction: “Venerable Ācariya Mun Bhūridatta Thera is a towering figure in contemporary Thai Buddhism.”"
   author: "Ajahn Mahā Boowa"
-  files:
-  - name: "EPUB"
-    file: "ajahn-maha-boowa-a-spiritual-biography-of-venerable-a.epub"
+  formats:
+  - name: "All formats"
+    label: "All formats at forestdhamma.org"
+    url: "https://forestdhamma.org/books/english-books/"
+    offers: ["EPUB", "PDF"]
   terms_check: true
   cover_image: /assets/covers/ajahn-maha-boowa-01.webp
   csv_row: 384
@@ -31,9 +33,11 @@ items:
   summary_based_on: "title page, contents, translator’s introduction"
   about: "Subtitle: “Thirteen Talks on the Practice of Meditation”"
   author: "Ajahn Mahā Boowa"
-  files:
-  - name: "EPUB"
-    file: "ajahn-maha-boowa-straight-from-the-heart.epub"
+  formats:
+  - name: "All formats"
+    label: "All formats at forestdhamma.org"
+    url: "https://forestdhamma.org/books/english-books/"
+    offers: ["EPUB", "PDF"]
   terms_check: true
   cover_image: /assets/covers/ajahn-maha-boowa-02.webp
   csv_row: 382
@@ -44,9 +48,11 @@ items:
 
     The ten chapters are “Visions of a Samaṇa,” “Human Values and Human Worth,” “Medicine for the Mind,” “Right Here in the Heart,” “Birth and Death,” “From Ignorance to Emptiness,” “The Middleness of the Middle Way,” “An Heir to the Dhamma,” “The Work of a Contemplative” and “The Heart of a Samaṇa.” The book opens with a verse on the blessing of seeing a samaṇa whose heart is free of defilement.
   summary_based_on: "title page, copyright page, contents"
-  files:
-  - name: "EPUB"
-    file: "ajahn-maha-boowa-samana-a-memorial-book-of-luangta-ma.epub"
+  formats:
+  - name: "All formats"
+    label: "All formats at forestdhamma.org"
+    url: "https://forestdhamma.org/books/english-books/"
+    offers: ["EPUB", "PDF"]
   terms_check: true
   cover_image: /assets/covers/ajahn-maha-boowa-03.webp
   csv_row: 381
@@ -58,9 +64,11 @@ items:
   summary_based_on: "title page, contents, translator’s introduction"
   about: "Subtitle: “A Selection of Talks on Buddhist Practice”"
   author: "Ajahn Mahā Boowa"
-  files:
-  - name: "EPUB"
-    file: "ajahn-maha-boowa-forest-dhamma.epub"
+  formats:
+  - name: "All formats"
+    label: "All formats at forestdhamma.org"
+    url: "https://forestdhamma.org/books/english-books/"
+    offers: ["EPUB", "PDF"]
   terms_check: true
   cover_image: /assets/covers/ajahn-maha-boowa-04.webp
   csv_row: 380
@@ -72,9 +80,11 @@ items:
   summary_based_on: "title page, contents, translator’s introduction, endnotes"
   about: "Subtitle: “A Guide to the Practice of the Buddha’s Meditation Methods”"
   author: "Ajahn Mahā Boowa"
-  files:
-  - name: "EPUB"
-    file: "ajahn-maha-boowa-wisdom-develops-samadhi.epub"
+  formats:
+  - name: "All formats"
+    label: "All formats at forestdhamma.org"
+    url: "https://forestdhamma.org/books/english-books/"
+    offers: ["EPUB", "PDF"]
   terms_check: true
   cover_image: /assets/covers/ajahn-maha-boowa-05.webp
   csv_row: 383
@@ -86,9 +96,11 @@ items:
   summary_based_on: "title page, contents, translator’s introduction"
   about: "From the introduction: “This book is a translation of the Dhutanga Kammaṭṭhāna practices of Venerable Ajaan Mun Bhūridatta Thera, and it was written by Venerable Ajaan Mahā Boowa Ñāṇasampanno Thera as a companion volume to the biography of Venerable Ācariya Mun.”"
   author: "Ajahn Mahā Boowa"
-  files:
-  - name: "EPUB"
-    file: "ajahn-maha-boowa-patipada-ajahn-muns-path-of-practice.epub"
+  formats:
+  - name: "All formats"
+    label: "All formats at forestdhamma.org"
+    url: "https://forestdhamma.org/books/english-books/"
+    offers: ["EPUB", "PDF"]
   terms_check: true
   cover_image: /assets/covers/ajahn-maha-boowa-06.webp
   csv_row: 385
@@ -99,9 +111,11 @@ items:
 
     The first part opens by contrasting the earnest effort of the Buddha’s direct disciples with present-day practice, and describes right effort as keeping steady, mindful watch over the mind in every posture. An appendix and a glossary close the book.
   summary_based_on: "title page, contents, opening of part 1"
-  files:
-  - name: "EPUB"
-    file: "ajahn-maha-boowa-arahattamagga-arahattaphala-the-path.epub"
+  formats:
+  - name: "All formats"
+    label: "All formats at forestdhamma.org"
+    url: "https://forestdhamma.org/books/english-books/"
+    offers: ["EPUB", "PDF"]
   terms_check: true
   cover_image: /assets/covers/ajahn-maha-boowa-07.webp
   csv_row: 379
@@ -112,9 +126,11 @@ items:
 
     It follows his life as a farmer with a family in Ubon Ratchathani, his going forth, his years on the dhutanga path with Ajaan Mun, and his struggles with the kilesas, with chapters on his special affinity for elephants, life with tigers, the Cave of the Midday Drum and the burden of the khandhas. An appendix explains the five khandhas, saññā, the dhutangas and ārammaṇa.
   summary_based_on: "title page, contents, opening chapters"
-  files:
-  - name: "EPUB"
-    file: "ajahn-maha-boowa-ajahn-khao-analayo.epub"
+  formats:
+  - name: "All formats"
+    label: "All formats at forestdhamma.org"
+    url: "https://forestdhamma.org/books/english-books/"
+    offers: ["EPUB", "PDF"]
   terms_check: true
   cover_image: /assets/covers/ajahn-maha-boowa-08.webp
   csv_row: 372

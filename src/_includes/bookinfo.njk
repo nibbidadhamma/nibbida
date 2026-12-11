@@ -23,7 +23,7 @@
 <dl>
 <dt>Folder</dt><dd>{{ fo.title }}</dd>
 <dt>Language</dt><dd>{{ d.language or "English" }}</dd>
-{% if d.collection %}<dt>Books</dt><dd>{{ d.items | length }}</dd>{% else %}<dt>Formats</dt><dd>{% if d.available %}{{ d.available }}{% else %}{{ d | formatNames | replace(" · ", ", ") }}{% endif %}</dd>{% endif %}
+{% if d.collection %}<dt>Books</dt><dd>{{ d.items | length }}</dd>{% else %}<dt>Formats</dt><dd>{% if d.available %}{{ d.available }}{% elif d | formatNames %}{{ d | formatNames | replace(" · ", ", ") }}{% else %}None offered here{% endif %}</dd>{% endif %}
 {% if d.source %}<dt>Source</dt><dd>{% if d.source_url %}<a href="{{ d.source_url }}">{{ d.source }}</a>{% else %}{{ d.source }}{% endif %}</dd>{% endif %}
 {% if d.terms %}<dt>Terms</dt><dd>{{ d.terms }}</dd>{% endif %}
 </dl>
@@ -32,7 +32,9 @@
 {% else %}
 {%- set bl = d | bookButtons %}
 {% if bl.length %}{{ buttons(bl) }}{% endif %}
-{% if d.pending or (d | fileSoon) %}
+{% if d.unavailable and not bl.length %}
+<p class="note-line">{{ d.unavailable }}</p>
+{% elif d.pending or (d | fileSoon) %}
 <p class="note-line">The file will be added here soon.{% if d.source_url %} Meanwhile, see <a href="{{ d.source_url }}">{{ d.source }}</a>.{% endif %}</p>
 {% elif d.hosted or (bl.length and bl[0].local) %}
 <p class="note-line">{% if d.hosting_note %}{{ d.hosting_note }}{% else %}Hosted on this site{% if d.permission %} with permission. {{ d.permission }}{% else %}, as the book’s own terms allow.{% endif %}{% endif %}</p>
@@ -56,7 +58,8 @@
 {% if it.terms %}<p class="note-line">{{ it.terms }}</p>{% endif %}
 {% if it.hosting_note and (it | bookButtons | first).local %}<p class="note-line">{{ it.hosting_note }}</p>{% endif %}
 {% if bl.length %}{{ buttons(bl) }}{% endif %}
-{% if it | fileSoon %}<p class="note-line">{{ it | formatNames }} · the file will be added here soon.</p>{% endif %}
+{% if it.unavailable and not bl.length %}<p class="note-line">{{ it.unavailable }}</p>
+{% elif it | fileSoon %}<p class="note-line">{{ it | formatNames }} · the file will be added here soon.</p>{% endif %}
 </div>
 </li>
 {%- endfor %}

@@ -5,9 +5,11 @@ folder: canon
 language: English
 cover_image: /assets/covers/buddhist-legends-burlingame.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-files:
-- name: "EPUB"
-  file: "buddhist-legends-burlingame.epub"
+formats:
+- name: "All formats"
+  label: "All formats at ancient-buddhist-texts.net"
+  url: "https://ancient-buddhist-texts.net/English-Texts/Buddhist-Legends/index.htm"
+  offers: ["EPUB", "PDF"]
 terms_check: true
 csv_row: 9
 topics: [suttas]

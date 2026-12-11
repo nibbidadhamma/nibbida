@@ -5,9 +5,7 @@ folder: various
 language: English
 cover_image: /assets/covers/against-the-grain.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-files:
-- name: "PDF"
-  file: "against-the-grain.pdf"
+unavailable: "Not offered here: the book’s own notice reserves its rights, so the publisher’s or author’s permission is needed first."
 terms_check: true
 summary: |
   A long commentary on the Satipaṭṭhāna discourse by Mettiko Bhikkhu of Muttodaya Monastery, rewritten by the author in English from his German original of 2024 and edited by Michael Sansom. Each chapter is introduced by a section of the discourse itself, so the book follows the text from beginning to end. It also contains cartoons drawn by the author.

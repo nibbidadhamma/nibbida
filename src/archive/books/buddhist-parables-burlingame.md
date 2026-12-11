@@ -5,9 +5,11 @@ folder: canon
 language: English
 cover_image: /assets/covers/buddhist-parables-burlingame.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-files:
-- name: "EPUB"
-  file: "buddhist-parables-burlingame.epub"
+formats:
+- name: "All formats"
+  label: "All formats at ancient-buddhist-texts.net"
+  url: "https://ancient-buddhist-texts.net/English-Texts/Buddhist-Parables/index.htm"
+  offers: ["EPUB", "PDF"]
 terms_check: true
 csv_row: 15
 topics: [suttas]

@@ -10,9 +10,11 @@ summary: |
 summary_based_on: "title page, contents, first chapter"
 cover_image: /assets/covers/broad-view-boundless-heart.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-files:
-- name: "EPUB"
-  file: "broad-view-boundless-heart.epub"
+formats:
+- name: "All formats"
+  label: "All formats at abhayagiri.org"
+  url: "https://www.abhayagiri.org/books/448-broad-view-boundless-heart"
+  offers: ["EPUB", "PDF"]
 terms_check: true
 csv_row: 339
 topics: [talks]

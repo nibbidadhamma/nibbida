@@ -5,9 +5,11 @@ folder: various
 language: English
 cover_image: /assets/covers/on-love-jayasaro.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-files:
-- name: "EPUB"
-  file: "on-love-jayasaro.epub"
+formats:
+- name: "All formats"
+  label: "All formats at abhayagiri.org"
+  url: "https://www.abhayagiri.org/books/479-on-love"
+  offers: ["EPUB", "PDF"]
 terms_check: true
 csv_row: 369
 topics: [talks]

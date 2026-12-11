@@ -5,9 +5,11 @@ folder: various
 language: English
 cover_image: /assets/covers/mae-chee-kaew.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-files:
-- name: "EPUB"
-  file: "mae-chee-kaew.epub"
+formats:
+- name: "All formats"
+  label: "All formats at forestdhamma.org"
+  url: "https://forestdhamma.org/books/english-books/"
+  offers: ["EPUB", "PDF"]
 terms_check: true
 summary: |
   A biography of Mae Chee Kaew (1901–1991), a Thai Buddhist nun, compiled from Thai sources and written by Bhikkhu Dick Sīlaratano, published by Forest Dhamma Books in 2009 for free distribution. The preface explains that he began by translating a short biographical sketch for Nakamnoi Forest Monastery and then wrote a fuller account from wider research; the excerpts from her teachings that open each chapter were recorded mostly in her native Phu Tai dialect.

@@ -5,9 +5,11 @@ folder: various
 language: English
 cover_image: /assets/covers/for-the-benefit-of-many.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-files:
-- name: "PDF"
-  file: "for-the-benefit-of-many.pdf"
+formats:
+- name: "All formats"
+  label: "All formats at vridhamma.org"
+  url: "https://www.vridhamma.org/node/4719"
+  offers: ["PDF"]
 terms_check: true
 summary: |
   Talks and answers to questions by S. N. Goenka for students of Vipassana, given between 1983 and 2000 and compiled by the Vipassana Research Institute (first edition 2002). The foreword explains that they come from yearly meetings in India and visits to centers, mostly in chronological order, and that their central theme is Dhamma service: what it means to serve and how a server ought to work, beginning with the point that service must arise from one’s own practice.

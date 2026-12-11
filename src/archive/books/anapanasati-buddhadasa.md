@@ -5,9 +5,11 @@ folder: canon
 language: English
 cover_image: /assets/covers/anapanasati-buddhadasa.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-files:
-- name: "PDF"
-  file: "anapanasati-buddhadasa.pdf"
+formats:
+- name: "All formats"
+  label: "All formats at bia.or.th"
+  url: "https://main.bia.or.th/en/anapanasati-mindfulness-of-breathing/"
+  offers: ["PDF"]
 terms_check: true
 summary: |
   A manual of meditation on mindfulness of breathing by Buddhadāsa Bhikkhu, given as lectures to the monks of Suan Mokkha in 1959 and translated from the Thai by Bhikkhu Nāgasena (first edition, Sublime Life Mission, Bangkok, 1980). In his preface the author explains that ānāpānasati means keeping mindfulness on an object with each in- and out-breath, moving from the breath itself to feelings, states of mind, impermanence and finally relinquishment.
