@@ -304,3 +304,4 @@ Jayadhamma confirmed the hosting list on 11 December 2026. The 51 files in group
   - Pa-Auk Daily Chants (who made it is unconfirmed);
   - the five books that need permission;
   - the Jatak Tales and Pure Inspiration, which have no notice.
+- Ānandajoti's books also link to their own pages on ancient-buddhist-texts.net ("All formats"), so readers can choose PDF, MOBI or read online. These pages were checked on 11 December 2026. Blessing Chants is not on his site, so its card has no page link.

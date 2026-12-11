@@ -24,6 +24,10 @@ items:
   - name: "EPUB"
     label: "Download EPUB (ancient-buddhist-texts.net)"
     url: "https://ancient-buddhist-texts.net/Texts-and-Translations/Safeguard/Safeguard-Recitals.epub"
+  - name: "All formats"
+    label: "All formats at ancient-buddhist-texts.net"
+    url: "https://ancient-buddhist-texts.net/Texts-and-Translations/Safeguard/index.htm"
+    offers: ["Online", "EPUB", "PDF", "MOBI"]
   cover_image: /assets/covers/anandajoti-bhikkhu-chanting-01.webp
   csv_row: 133
   hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
@@ -41,6 +45,10 @@ items:
   - name: "EPUB"
     label: "Download EPUB (ancient-buddhist-texts.net)"
     url: "https://ancient-buddhist-texts.net/Texts-and-Translations/Daily-Chanting/Daily-Chanting.epub"
+  - name: "All formats"
+    label: "All formats at ancient-buddhist-texts.net"
+    url: "https://ancient-buddhist-texts.net/Texts-and-Translations/Daily-Chanting/index.htm"
+    offers: ["Online", "EPUB", "PDF", "MOBI"]
   cover_image: /assets/covers/anandajoti-bhikkhu-chanting-02.webp
   csv_row: 128
   hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
@@ -54,6 +62,11 @@ items:
   files:
   - name: "EPUB"
     file: "anandajoti-bhikkhu-chanting-chanting-for-meditators.epub"
+  formats:
+  - name: "All formats"
+    label: "All formats at ancient-buddhist-texts.net"
+    url: "https://ancient-buddhist-texts.net/Texts-and-Translations/Chanting-for-Meditators/index.htm"
+    offers: ["Online", "EPUB", "PDF", "MOBI"]
   terms_check: true
   cover_image: /assets/covers/anandajoti-bhikkhu-chanting-03.webp
   csv_row: 127
@@ -79,6 +92,11 @@ items:
   files:
   - name: "EPUB"
     file: "anandajoti-bhikkhu-chanting-thai-chanting.epub"
+  formats:
+  - name: "All formats"
+    label: "All formats at ancient-buddhist-texts.net"
+    url: "https://ancient-buddhist-texts.net/Texts-and-Translations/Thai-Chanting/index.htm"
+    offers: ["Online", "EPUB", "PDF", "MOBI"]
   terms_check: true
   cover_image: /assets/covers/anandajoti-bhikkhu-chanting-05.webp
   csv_row: 134

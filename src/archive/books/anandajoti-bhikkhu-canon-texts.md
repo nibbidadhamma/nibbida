@@ -41,6 +41,10 @@ items:
   - name: EPUB
     label: "Download EPUB (ancient-buddhist-texts.net)"
     url: https://ancient-buddhist-texts.net/English-Texts/Earliest-Discourses/Earliest-Discourses.epub
+  - name: "All formats"
+    label: "All formats at ancient-buddhist-texts.net"
+    url: "https://ancient-buddhist-texts.net/English-Texts/Earliest-Discourses/index.htm"
+    offers: ["Online", "EPUB", "PDF", "MOBI"]
   cover_image: /assets/covers/anandajoti-bhikkhu-canon-texts-02.webp
   csv_row: 31
   hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
@@ -54,6 +58,11 @@ items:
   files:
   - name: EPUB
     file: anandajoti-dhammapada.epub
+  formats:
+  - name: "All formats"
+    label: "All formats at ancient-buddhist-texts.net"
+    url: "https://ancient-buddhist-texts.net/Texts-and-Translations/Dhammapada/index.htm"
+    offers: ["Online", "EPUB", "PDF"]
   terms_check: true
   cover_image: /assets/covers/anandajoti-bhikkhu-canon-texts-03.webp
   csv_row: 23
@@ -69,6 +78,11 @@ items:
   files:
   - name: EPUB
     file: anandajoti-patna-dhammapada.epub
+  formats:
+  - name: "All formats"
+    label: "All formats at ancient-buddhist-texts.net"
+    url: "https://ancient-buddhist-texts.net/Texts-and-Translations/Patna-Dhammapada/index.htm"
+    offers: ["Online", "EPUB", "PDF"]
   terms_check: true
   cover_image: /assets/covers/anandajoti-bhikkhu-canon-texts-04.webp
   csv_row: 27
@@ -87,6 +101,10 @@ items:
   - name: EPUB
     label: "Download EPUB (ancient-buddhist-texts.net)"
     url: https://ancient-buddhist-texts.net/Texts-and-Translations/Udana/Exalted-Utterances.epub
+  - name: "All formats"
+    label: "All formats at ancient-buddhist-texts.net"
+    url: "https://ancient-buddhist-texts.net/Texts-and-Translations/Udana/index.htm"
+    offers: ["Online", "EPUB", "PDF", "MOBI"]
   cover_image: /assets/covers/anandajoti-bhikkhu-canon-texts-05.webp
   csv_row: 78
   hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
@@ -102,6 +120,9 @@ items:
   - name: EPUB
     label: "Download EPUB (ancient-buddhist-texts.net)"
     url: https://ancient-buddhist-texts.net/Texts-and-Translations/Khuddakapatha/Khuddakapatha.epub
+  - name: "All formats"
+    label: "All formats at ancient-buddhist-texts.net"
+    url: "https://ancient-buddhist-texts.net/Texts-and-Translations/Khuddakapatha/index.htm"
   cover_image: /assets/covers/anandajoti-bhikkhu-canon-texts-06.webp
   csv_row: 42
   hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
@@ -115,6 +136,11 @@ items:
   files:
   - name: EPUB
     file: anandajoti-foremost-elder-nuns.epub
+  formats:
+  - name: "All formats"
+    label: "All formats at ancient-buddhist-texts.net"
+    url: "https://ancient-buddhist-texts.net/English-Texts/Foremost-Elder-Nuns/index.htm"
+    offers: ["Online", "EPUB", "PDF", "MOBI"]
   terms_check: true
   cover_image: /assets/covers/anandajoti-bhikkhu-canon-texts-07.webp
   csv_row: 60
@@ -129,6 +155,11 @@ items:
   files:
   - name: EPUB
     file: anandajoti-bhikkhu-patimokkha.epub
+  formats:
+  - name: "All formats"
+    label: "All formats at ancient-buddhist-texts.net"
+    url: "https://ancient-buddhist-texts.net/Buddhist-Texts/V6-Patimokkha-BJT/index.htm"
+    offers: ["Online", "EPUB", "PDF"]
   terms_check: true
   cover_image: /assets/covers/anandajoti-bhikkhu-canon-texts-08.webp
   csv_row: 7
