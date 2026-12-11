@@ -314,3 +314,12 @@ Jayadhamma confirmed the hosting list on 11 December 2026. The 51 files in group
 - The Book of the Discipline keeps its hosted EPUB; the MOBI entry was dropped (no copy).
 - The Practice Which Leads to Nibbāna (public domain) was missed in the hosting copy; its PDF still has to be added to src/archive/files.
 - Later the same day the user decided: Life of the Buddha and Dhamma Reflections fall under the host-all-BPS decision (BPS hosting_note), and Ānandajoti’s permission covers Pure Inspiration, which he compiled.
+
+## 2026-12-11: books in 3D (prototype)
+
+- Every book cover in the archive (shelf, book card, book page, and the small covers in a collection's list) is drawn as a book in 3D with CSS only: no new script, library or file to download. The rules are at the end of src/assets/archive.css; the markup is in src/_includes/cover.njk.
+- The front face is the original cover, unchanged (not cropped, tinted or stretched), or the generated cover. The spine (folder color, with the title) and the page edge are generated.
+- The book turns slightly to show its spine. On hover or keyboard focus it lifts and turns to show its pages; phones (no hover) and visitors who ask for reduced motion get the still book.
+- Books not offered here (an `unavailable:` reason and no file or link) get the plain generated cover instead of the original: Nature and the Environment in Early Buddhism, The Clock of Vipassana Has Struck, Against the Grain, and 8 books inside collections (the six Jatak Tales, Collecting Gold Dust, Maha-Si Insight Meditation). The `bookCover` filter in .eleventy.js decides this.
+- Collection pictures (name plate and spines) stay as they were and lift a little on hover.
+- Screenshots: previews/3d-books/.

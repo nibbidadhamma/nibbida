@@ -38,7 +38,7 @@ plain: true
 {%- for b in collections.books %}
 {%- set fo = b.data.folder | folderInfo(archive.folders) %}
 <a class="bk" href="{{ b.url | url }}" data-slug="{{ b.fileSlug }}" aria-label="{{ b.data.title }}, by {{ b.data.author }}" data-folder="{{ b.data.folder }}" data-rec="{% if b.data.recommended %}1{% else %}0{% endif %}" data-coll="{% if b.data.collection %}1{% else %}0{% endif %}" data-authors="{{ b.data | authorKeys }}" data-topics="|{{ (b.data.topics or []) | join("|") }}|" data-search="{{ (b.data.title ~ ' ' ~ b.data.author ~ ' ' ~ (b.data.about or '') ~ ' ' ~ (b.data.items | itemText)) | plain }}">
-{{ cover(b.data.title, b.data.author, fo.tone, "", "", b.data.cover_image | coverFile, b.data.collection, b.data.shelf_label) }}
+{{ cover(b.data.title, b.data.author, fo.tone, "", "", b.data | bookCover, b.data.collection, b.data.shelf_label) }}
 <span class="fm">{% if b.data.collection %}Collection · {{ b.data.items | length }} books{% elif b.data.available %}{{ b.data.available }}{% elif b.data.unavailable and not (b.data | formatNames) %}Not offered here{% else %}{{ b.data | formatNames | replace(" · ", " · ") }}{% endif %}</span>
 </a>
 {%- endfor %}
@@ -50,14 +50,14 @@ plain: true
 <template data-slug="{{ b.fileSlug }}">
 <p class="tag">{{ fo.title }}{% if b.data.collection %} · Collection of {{ b.data.items | length }} books{% endif %}</p>
 <div class="bc-top">
-<div class="bc-cover">{{ cover(b.data.title, b.data.author, fo.tone, "", "", b.data.cover_image | coverFile, b.data.collection, b.data.shelf_label) }}</div>
+<div class="bc-cover">{{ cover(b.data.title, b.data.author, fo.tone, "", "", b.data | bookCover, b.data.collection, b.data.shelf_label) }}</div>
 <div class="bc-head">
 <h3>{{ b.data.title }}</h3>
 <p class="line">{{ b.data.author }}</p>
 </div>
 </div>
 <div class="detail-info">{{ info(b.data, fo, 4) }}</div>
-{% if b.data.collection %}{{ items(b.data, 4) }}{% endif %}
+{% if b.data.collection %}{{ items(b.data, 4, fo.tone) }}{% endif %}
 <p class="bc-page"><a href="{{ b.url | url }}">The book’s own page</a></p>
 </template>
 {%- endfor %}

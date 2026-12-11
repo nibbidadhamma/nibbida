@@ -1,4 +1,4 @@
-{#- A generated book cover. Colors come from the book's folder; the title shrinks for long titles. -#}
+{#- A book cover. Colors come from the book's folder; the title of a generated cover shrinks for long titles. -#}
 {#- The picture for a collection: a name plate above a short row of book spines. Colors follow the folder. -#}
 {%- macro spines() -%}
 <svg class="spines" viewBox="0 0 150 209" focusable="false">
@@ -20,14 +20,20 @@
 {%- set nm = (label or author).split(" · ") %}
 <span class="plate"><span class="imp">COLLECTION</span><span class="cn">{{ nm[0] }}</span>{% if nm[1] %}<span class="cs">{{ nm[1] }}</span>{% endif %}</span>
 </div>
-{%- elif image %}
-<div class="cv has-img{% if size %} {{ size }}{% endif %}" aria-hidden="true"><img class="cvi" src="{{ image | url }}" alt="" loading="lazy"></div>
 {%- else %}
-<div class="cv{% if size %} {{ size }}{% endif %}" style="--cv:{{ tone }};--fs:{{ title | coverSize }}" aria-hidden="true">
+{#- A book drawn in 3D with CSS: the front face is the original cover, unchanged, or a generated one;
+    the spine (folder color, with the title) and the page edge are generated. -#}
+<div class="cv b3d{% if size %} {{ size }}{% endif %}{% if image %} has-img{% endif %}" style="--cv:{{ tone }};--fs:{{ title | coverSize }}" aria-hidden="true">
+<span class="book">
+{%- if image %}<img class="cvi" src="{{ image | url }}" alt="" loading="lazy">
+{%- else %}<span class="face">
 <span class="imp">{{ imprint or "DHAMMA-DĀNA" }}</span>
 <span class="tt">{{ title }}</span>
 <img class="mz" src="{{ '/assets/labyrinth-white.svg' | url }}" alt="">
 <span class="au">{{ author | upper }}</span>
+</span>{% endif %}
+<span class="spine"><span class="st">{{ title }}</span></span><span class="pages"></span>
+</span>
 </div>
 {%- endif %}
 {%- endmacro -%}

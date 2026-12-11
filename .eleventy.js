@@ -182,6 +182,12 @@ module.exports = function (eleventyConfig) {
 
   // A cover picture is used only if its file exists; otherwise the generated cover is shown.
   eleventyConfig.addFilter("coverFile", (p) => (p && fs.existsSync("src" + p) ? p : ""));
+  // The cover picture for a book or a book in a collection. A book this site does not offer (its notice reserves
+  // its rights and nothing links to it) gets the plain generated cover instead of its original cover.
+  eleventyConfig.addFilter("bookCover", (d) => {
+    if (!d || (d.unavailable && !(d.files || []).length && !(d.formats || []).length)) return "";
+    return d.cover_image && fs.existsSync("src" + d.cover_image) ? d.cover_image : "";
+  });
 
   // Only the folders that hold at least one book (the archive shows no empty folder buttons).
   eleventyConfig.addFilter("usedFolders", (list, books) => list.filter((f) => books.some((b) => b.data.folder === f.slug)));

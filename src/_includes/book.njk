@@ -13,12 +13,12 @@ plain: true
 <p class="subtitle">{{ author }}</p>
 {{ "D3-B" | ornament("orn-d3b orn-title") | safe }}
 <div class="detail">
-<div class="detail-cover">{{ cover(title, author, fo.tone, "lg", "", cover_image | coverFile, collection, shelf_label) }}</div>
+<div class="detail-cover">{{ cover(title, author, fo.tone, "lg", "", me | bookCover, collection, shelf_label) }}</div>
 <div class="detail-info">
 {{ info(me, fo, 2) }}
 </div>
 </div>
-{% if collection %}{{ items(me, 2) }}{% endif %}
+{% if collection %}{{ items(me, 2, fo.tone) }}{% endif %}
 <p><a href="{{ '/resources/archive/' | url }}">← Back to the archive</a></p>
 {{ "O2" | ornament("orn-o2 orn-end") | safe }}
 </div>

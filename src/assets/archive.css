@@ -22,7 +22,8 @@
 .bk[hidden]{display:none!important}
 .fm{display:block;font:13px Arial,sans-serif;letter-spacing:.08em;margin-top:8px;color:var(--secondary)}
 /* cover: all sizes in em so one cover can be drawn at any size */
-.cv{font-size:10px;width:15em;height:20.9em;background:var(--cv);color:#1b1917;position:relative;overflow:hidden;padding:1.5em;display:flex;flex-direction:column}
+.cv{font-size:10px;width:15em;height:20.9em;color:#1b1917;position:relative}
+.cv .face{width:15em;height:20.9em;background:var(--cv);overflow:hidden;padding:1.5em;display:flex;flex-direction:column;position:relative}
 .cv.lg{font-size:13px}
 .cv .imp{font:.7em Arial,sans-serif;letter-spacing:.17em}
 .cv .tt{font:calc(var(--fs) * 1em)/1.08 EB,Georgia,serif;margin-top:.9em;max-width:12em;position:relative;z-index:1;overflow-wrap:anywhere}
@@ -44,9 +45,6 @@
   .detail dl{grid-template-columns:90px 1fr}
 }
 .detail-info .about{font-size:20px;color:var(--secondary);margin:0 0 18px}
-/* Real cover pictures: shown unchanged, standing on the shelf */
-.cv.has-img{background:none;padding:0;align-items:center;justify-content:flex-end}
-.cv.has-img .cvi{display:block;max-width:100%;max-height:100%;width:auto;height:auto;box-shadow:0 2px 6px rgba(0,0,0,.35)}
 /* Collections: a spine picture instead of a cover, and a list of the books inside */
 .cv.coll{background:none;padding:0}
 .cv.coll .spines{display:block;width:100%;height:100%}
@@ -89,9 +87,8 @@
 }
 /* The books inside a collection, with their own small cover when there is one */
 .items li.has-cv{display:flex;gap:18px;align-items:flex-start}
-.items .it-cv{width:72px;height:auto;flex:none;box-shadow:0 2px 6px rgba(0,0,0,.35);margin-top:4px}
+.items .it-cv{flex:none;margin-top:4px}
 .items .it-body{flex:1;min-width:0}
-@media(max-width:700px){.items .it-cv{width:56px}}
 /* Design pass (December 2026) */
 /* The card as a drawer under the row of the chosen book */
 .shelf .book-card{grid-column:1/-1;margin:6px 0 30px;max-width:none}
@@ -110,7 +107,6 @@
 /* Books inside a collection on the card: one tight line each */
 .book-card .items li{padding:10px 0 4px}
 .book-card .items li.has-cv{gap:14px}
-.book-card .items .it-cv{width:46px}
 .book-card .items .it-title{font-size:20px;margin:0 0 2px}
 .book-card .items .by{font-size:12px;margin:0 0 4px}
 .book-card .items p{font-size:16px;line-height:1.35;margin:0 0 6px}
@@ -152,3 +148,33 @@
 .book-card .detail-info .summary ~ .about,.detail-info .summary ~ .about,.summary ~ .it-about{font-size:17px;color:var(--secondary)}
 .items .summary{font-size:17px}
 @media(max-width:700px){.summary{font-size:17px}.items .summary{font-size:16px}}
+/* Books in 3D, drawn with CSS only (December 2026).
+   The front face is the original cover, unchanged (or a generated cover); the spine and the page edge are generated:
+   the spine in the folder's color with the title, the page edge in paper tones. The book turns slightly to show its
+   spine and, on hover or keyboard focus, turns the other way to show its pages. Without hover (phones) it stays still.
+   Sizes are in em, so the same book is drawn at any size (shelf, card, book page, list of books in a collection). */
+.cv.b3d{--t:2.6em;--ry:30deg;display:flex;align-items:flex-end;justify-content:center}
+.b3d .book{position:relative;display:block;transform-style:preserve-3d;transform:perspective(60em) rotateY(var(--ry));transform-origin:50% 100%;transition:transform .45s cubic-bezier(.3,.7,.3,1)}
+.b3d .cvi{display:block;max-width:15em;max-height:20.9em;width:auto;height:auto}
+.b3d .face,.b3d .cvi{box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.b3d .spine,.b3d .pages{position:absolute;top:0;bottom:0;width:var(--t);backface-visibility:hidden}
+.b3d .spine{right:100%;transform-origin:100% 50%;transform:rotateY(-90deg);background:var(--cv);background:linear-gradient(90deg,rgba(0,0,0,.28),rgba(0,0,0,.08) 30%,rgba(255,255,255,.12) 55%,rgba(0,0,0,.2)),var(--cv);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.b3d .st{writing-mode:vertical-rl;font:1.05em/1 EB,Georgia,serif;color:#1b1917;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-height:86%;padding:.2em 0}
+.b3d .pages{left:100%;transform-origin:0 50%;transform:rotateY(90deg);background:repeating-linear-gradient(90deg,#f3ecdc 0 .18em,#d9cfb9 .18em .26em);box-shadow:inset 0 .25em .3em -.2em rgba(0,0,0,.25),inset 0 -.25em .3em -.2em rgba(0,0,0,.25)}
+/* a soft shadow on the shelf under the book */
+.cv.b3d::after{content:"";position:absolute;left:12%;right:4%;bottom:-.5em;height:1em;background:radial-gradient(closest-side,rgba(0,0,0,.4),transparent);pointer-events:none;z-index:-1}
+@media (hover:hover){
+  a.bk:hover .b3d .book,a.bk:focus-visible .b3d .book{transform:perspective(60em) translateY(-.8em) rotateY(-16deg)}
+  a.bk .cv.coll{transition:transform .3s}
+  a.bk:hover .cv.coll,a.bk:focus-visible .cv.coll{transform:translateY(-.6em)}
+}
+/* the books inside a collection: small, turned a little less, still */
+.cv.it{font-size:4.8px;--ry:22deg;--t:2.2em}
+.cv.it .tt,.cv.it .au,.cv.it .imp,.cv.it .st{visibility:hidden}
+.book-card .cv.it{font-size:3.4px}
+@media(max-width:700px){.cv.it{font-size:3.7px}.book-card .cv.it{font-size:3.1px}}
+@media (prefers-reduced-motion:reduce){
+  .b3d .book,a.bk .cv.coll{transition:none}
+  a.bk:hover .b3d .book,a.bk:focus-visible .b3d .book{transform:perspective(60em) rotateY(var(--ry))}
+  a.bk:hover .cv.coll,a.bk:focus-visible .cv.coll{transform:none}
+}

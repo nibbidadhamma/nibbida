@@ -1,3 +1,4 @@
+{% from "cover.njk" import cover %}
 {#- The information about one book, shared by the book's own page and its card on the archive page.
     d = the book's data, h = the heading level for the books inside a collection. -#}
 {#- Format buttons with a small icon: a document with the format on it for files (EPUB, PDF …),
@@ -43,13 +44,13 @@
 {% endif %}
 {% endif %}
 {%- endmacro -%}
-{%- macro items(d, h) -%}
+{%- macro items(d, h, tone) -%}
 <ol class="items">
 {%- for it in d.items %}
 {%- set bl = it | bookButtons %}
-{%- set ci = it.cover_image | coverFile %}
-<li{% if ci %} class="has-cv"{% endif %}>
-{% if ci %}<img class="it-cv" src="{{ ci | url }}" alt="" loading="lazy">{% endif %}
+{%- set ci = it | bookCover %}
+<li class="has-cv">
+<div class="it-cv">{{ cover(it.title, it.author or d.author, tone, "it", "", ci) }}</div>
 <div class="it-body">
 <h{{ h }} class="it-title">{{ it.title }}</h{{ h }}>
 {% if it.author %}<p class="by">{{ it.author }}</p>{% endif %}
