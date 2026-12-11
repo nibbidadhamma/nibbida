@@ -146,4 +146,9 @@
 .book-card .items .fbtn .fi{width:22px;height:26px}
 .book-card .items .fbtn .ft b{font-size:13px}
 .book-card .items .fbtn .ft small{font-size:12px}
-@media(max-width:700px){.buttons.fbtns{gap:8px}.page a.fbtn{flex:1 1 100%;min-width:0}.fbtn .ft small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}.fbtn .ft{min-width:0}}
+@media(max-width:700px){.buttons.fbtns{gap:8px}.page a.fbtn{flex:1 1 100%;min-width:0}.fbtn .ft small{overflow-wrap:anywhere;max-width:100%}.fbtn .ft{min-width:0}}
+/* A fuller description in our own words, drawn from the book; the book's own words (about) follow it, smaller */
+.summary{font-size:19px;line-height:1.5;margin:0 0 12px;max-width:44em}
+.book-card .detail-info .summary ~ .about,.detail-info .summary ~ .about,.summary ~ .it-about{font-size:17px;color:var(--secondary)}
+.items .summary{font-size:17px}
+@media(max-width:700px){.summary{font-size:17px}.items .summary{font-size:16px}}
