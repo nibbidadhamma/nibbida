@@ -8,6 +8,9 @@ cover_image: /assets/covers/concise-buddhist-monastic-code.webp
 cover_credit: "Design by the author. Shown as a small thumbnail."
 available: PDF
 pending: true
+files:
+- name: "PDF"
+  file: "concise-buddhist-monastic-code.pdf"
 formats: []
 summary: |
   A guide to the Bhikkhu Pāṭimokkha based on The Buddhist Monastic Code 1, written for fellow bhikkhus by an author who uses the pen name “Bhikkhu Anon” (version 4.2). It goes through the rules in order: the pārājika and saṅghādisesa rules, the aniyata, the nissaggiya pācittiya rules in their robe-cloth, silk and bowl chapters, the ninety-two pācittiya rules chapter by chapter, the pāṭidesanīya and sekhiya rules, and the adhikaraṇa-samatha.

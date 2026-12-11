@@ -17,4 +17,5 @@ summary: |
   The 423 verses are arranged in the traditional twenty-six chapters, from Pairs (Yamakavagga) to The Holy Man (Brāhmaṇavagga), with the verse numbers given for each chapter, followed by notes. This e-book is version 1.3 (February 2012).
 summary_based_on: "title page, contents, preface"
 about: "The e-book’s own description: “This much-beloved collection of 423 short verses from the Pali Canon has been studied and learned by heart over the centuries by millions of Buddhists around the world.”"
+terms: "The book’s own notice: “For Non-Commercial distribution only”"
 ---

@@ -17,4 +17,5 @@ summary: |
   The second part turns to mindfulness itself. It surveys earlier studies (von Hinüber, Anālayo, Thích Nhất Hạnh, Ṭhānissaro, Gethin and others), meditation before the Buddha in Brahmanical and Jain sources, and the building blocks of satipaṭṭhāna. It then compares the Saṁyutta material, early Abhidhamma texts, and the Sarvāstivāda, Ekāyana and Theravāda versions of the Satipaṭṭhāna Sutta, and follows the theme into the commentaries, the Abhidharmakośa, the Mahāyāna, Yogacāra and Mādhyamaka. This revised edition was published by Santipada in 2012.
 summary_based_on: "title page, contents"
 about: "Subtitle: “How tranquillity worsted insight in the Satipaṭṭhāna Sutta”"
+terms: "The book’s own notice: “Copyright © Bhikkhu Sujato 2012.”"
 ---

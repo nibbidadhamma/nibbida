@@ -6,6 +6,9 @@ language: English
 recommended: true
 cover_image: /assets/covers/jataka-birth-stories.webp
 cover_credit: "ancient-buddhist-texts.net. Shown as a small thumbnail."
+files:
+- name: "EPUB"
+  file: "jataka-birth-stories.epub"
 formats:
 - name: "EPUB"
   label: "Download EPUB (ancient-buddhist-texts.net)"
@@ -27,4 +30,5 @@ source: ancient-buddhist-texts.net
 source_url: https://ancient-buddhist-texts.net/English-Texts/Jataka/index.htm
 terms: Offered by Ānandajoti Bhikkhu. See the notice on his website.
 topics: [suttas]
+hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
 ---

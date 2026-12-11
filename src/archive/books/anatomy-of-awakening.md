@@ -8,6 +8,9 @@ cover_image: /assets/covers/anatomy-of-awakening.webp
 cover_credit: "Gosingārāma Mountain Hermitage. Shown as a small thumbnail."
 available: PDF
 pending: true
+files:
+- name: "PDF"
+  file: "anatomy-of-awakening.pdf"
 formats: []
 summary: |
   A treatise on meditation and the path to awakening by Ajaan Nico Jotidhammo Thera of Gosingārāma Mountain Hermitage. In the preface the author says he wrote it for sincere practitioners who want clear guidance and an overview of a direct path (ekāyano maggo) to the realization of saccadhamma. It assumes readers already familiar with Buddhist terms, so it has no glossary, though most Pali terms are translated where they first appear.

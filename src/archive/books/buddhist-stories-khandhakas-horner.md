@@ -17,4 +17,5 @@ summary: |
   The stories follow the chapters of the Khandhakas. The chapter on going forth tells of the time after the awakening—at the Goatherds’ Banyan tree, Mucalinda, Brahmā’s invitation, the group of five, Yasa, the miracles at Uruvelā, Bimbisāra, and the going forth of Sāriputta and Moggallāna, Upāli and Rāhula. Further chapters on the observance, the rains, the invitation, leather, medicine and robes include the stories of Soṇa Koḷivisa, Soṇa Kuṭikaṇṇa, Pāṭaligāma, Ambapālī, General Sīha and the physician Jīvaka.
 summary_based_on: "title page, publication details, contents"
 about: "The e-book’s own description: “Selections of the stories found in the Mahavagga and Cullavagga”"
+terms: "The book’s own notice: “In May 2013, these volumes were kindly released by the Pali Text Society under a Creative Commons Attribution-NonCommercial 3.0 licence (CC BY-NC 3.0).”"
 ---

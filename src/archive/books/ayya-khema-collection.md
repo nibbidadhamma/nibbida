@@ -22,6 +22,8 @@ items:
   terms_check: true
   cover_image: /assets/covers/ayya-khema-01.webp
   csv_row: 400
+  terms: "The book’s own notice: “This book is published with the consent of the original publisher.”"
+  hosting_note: "Hosted on this site because the Buddhist Publication Society’s free online library is no longer available. The book’s own notice is under Terms."
 - title: "The Meditative Mind"
   summary: |
     Ten Dhamma talks given by Sister Ayyā Khemā at a meditation retreat in Sri Lanka in 1987, first published in 1989 as To Be Seen Here and Now and republished by the Buddhist Publication Society in 2012. In her preface she invites the reader to imagine being on retreat, where nothing matters but the clarity and wholesomeness of one’s own mind.
@@ -35,6 +37,8 @@ items:
   terms_check: true
   cover_image: /assets/covers/ayya-khema-02.webp
   csv_row: 402
+  terms: "The book’s own notice: “Copyright © 1989 Sister Ayyā Khemā … Republished with the kind permission of Jhana Verlag”"
+  hosting_note: "Hosted on this site because the Buddhist Publication Society’s free online library is no longer available. The book’s own notice is under Terms."
 - title: "Within Our Own Hearts"
   summary: |
     Twelve Dhamma talks on meditation practice by Ayyá Khemá, published by the Buddhist Publication Society (BPS edition 2006, 2012). A note explains that the book first appeared in a limited private edition under the title Little Dust in Our Eyes. In her preface she offers the talks as a way out of suffering through the Buddha’s path of moral conduct, meditation and insight.
@@ -48,6 +52,8 @@ items:
   terms_check: true
   cover_image: /assets/covers/ayya-khema-03.webp
   csv_row: 403
+  terms: "The book’s own notice: “Copyright © 1988 by Ayyá Khemá.”"
+  hosting_note: "Hosted on this site because the Buddhist Publication Society’s free online library is no longer available. The book’s own notice is under Terms."
 - title: "All of Us: Beset by Birth, Decay and Death"
   summary: |
     Twelve Dhamma talks on practice given by Sister Ayyá Khemá to the nuns and anágárikás at Parappuduwa Nuns Island in Sri Lanka, published by the Buddhist Publication Society in 2008. In her preface she offers the book to everyone who knows dukkha, which she describes as not only suffering and grief but all the unsatisfactoriness we meet in life.
@@ -61,6 +67,8 @@ items:
   terms_check: true
   cover_image: /assets/covers/ayya-khema-04.webp
   csv_row: 399
+  terms: "The book’s own notice: “Copyright © 1988 Sister Ayyá Khemá … Published with the kind permission of Jhana Verlag, Germany.”"
+  hosting_note: "Hosted on this site because the Buddhist Publication Society’s free online library is no longer available. The book’s own notice is under Terms."
 - title: "Meditating on No-Self: A Dhamma Talk"
   summary: |
     A single Dhamma talk by Ayya Khema on anattā, edited for the Buddhist Publication Society’s Bodhi Leaves series (No. 95, 1983). She explains that to experience no-self one must first fully know the self, and describes how we keep affirming “self” by identifying with a name, an age, an occupation and the people we are attached to, and through our reactions to praise and blame, gain and loss.

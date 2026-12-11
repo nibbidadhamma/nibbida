@@ -19,4 +19,6 @@ source: "Buddhist Publication Society"
 source_url: "https://www.bps.lk/"
 csv_row: 413
 topics: [talks]
+terms: "The book’s own notice: “Information on the sources of and the copyrights to the individual essays is given on the sources page.”"
+hosting_note: "Hosted on this site because the Buddhist Publication Society’s free online library is no longer available. The book’s own notice is under Terms."
 ---

@@ -16,4 +16,5 @@ files:
 terms_check: true
 csv_row: 36
 topics: [suttas]
+terms: "The book’s own notice: “For free distribution.”"
 ---
