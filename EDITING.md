@@ -286,3 +286,5 @@ Books and collection items can carry a `summary:`, one or two paragraphs in our 
 First batch: the 42 dhammatalks.org and SuttaCentral entries, from their pages on dhammatalks.org and suttacentral.net. The remaining entries are drafted from the book files on Jayadhamma's computer (import/descriptions-drafts.csv) and reviewed before they go in.
 
 Also: on phones the format buttons' second line now wraps instead of being cut off.
+
+Second batch (11 December 2026): 130 more summaries, drafted from the book files on Jayadhamma's computer (import/descriptions-drafts.csv, with based_on and notes per book). There's no summary for Breathing Like a Buddha, because the archive has no copy of it. The six Jatak Tales lost their "Pāli and English" line, because the files are in English only.

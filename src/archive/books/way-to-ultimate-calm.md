@@ -9,6 +9,11 @@ files:
 - name: "PDF"
   file: "way-to-ultimate-calm.pdf"
 terms_check: true
+summary: |
+  Selected discourses of Webu Sayādaw of Myanmar, translated from the Burmese by Roger Bischoff and published by the Buddhist Publication Society (2001), first issued by the International Meditation Centre, U.K., as Dhamma Texts Series 3. The introduction outlines the Four Noble Truths and the threefold training of sīla, samādhi and paññā, and explains that Webu Sayādaw stressed meditation practice as the only way to bring the Buddha’s teaching to fulfillment, with study of the scriptures helpful but not essential.
+
+  Part One gives eight discourses, among them “What Really Matters,” “Extinguishing the Fires Within,” “Keep Your Mind on the Spot” and “A Happiness That Ever Grows.” Part Two gathers further discourses and stories, such as “The Power of Forbearance” and “Practising a Brief Teaching.” Part Three concerns Webu Sayādaw and Sayagyi U Ba Khin. Notes and a Pali-English glossary follow.
+summary_based_on: "title page, copyright page, contents, introduction"
 about: "Buddhist Publication Society (BP 514 S)."
 source: "Buddhist Publication Society"
 source_url: "https://www.bps.lk/"
