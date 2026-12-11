@@ -5,9 +5,11 @@ folder: various
 language: English
 cover_image: /assets/covers/tragic-comic-personal.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-files:
-- name: "EPUB"
-  file: "tragic-comic-personal.epub"
+formats:
+- name: "All formats"
+  label: "All formats at nanavira.org"
+  url: "https://nanavira.org/index.php/writings/192-the-tragic-the-comic-the-personal"
+  offers: ["EPUB"]
 terms_check: true
 csv_row: 460
 topics: [talks]

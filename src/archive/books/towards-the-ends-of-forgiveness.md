@@ -10,9 +10,11 @@ summary: |
 summary_based_on: "title page, acknowledgements, preface, contents"
 cover_image: /assets/covers/towards-the-ends-of-forgiveness.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-files:
-- name: "EPUB"
-  file: "towards-the-ends-of-forgiveness.epub"
+formats:
+- name: "All formats"
+  label: "All formats at satipanya.org.uk"
+  url: "https://www.satipanya.org.uk/audio-video/encouragements/"
+  offers: ["EPUB", "PDF"]
 terms_check: true
 csv_row: 405
 ---

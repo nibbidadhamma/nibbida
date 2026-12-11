@@ -7,8 +7,10 @@ recommended: true
 cover_image: /assets/covers/life-of-the-buddha.webp
 cover_credit: "Cover design Amy Cao, cover photograph Jerry Davis (BPS Pariyatti Edition). Shown as a small thumbnail."
 available: PDF
-pending: true
-formats: []
+files:
+- name: "PDF"
+  file: "life-of-the-buddha.pdf"
+hosting_note: "Hosted on this site because the Buddhist Publication Society’s free online library is no longer available. The book’s own notice is under Terms."
 summary: |
   A life of the Buddha assembled from the Pali Canon, translated, selected and arranged by Bhikkhu Ñāṇamoli and published after his death. The editor’s preface explains that much of it first appeared in serial form in Buddha Jayanti (Colombo, 1954–1956) and that the author later revised and expanded it, adding a framework explained in the section “Voices.” The introduction notes that the Vinaya and Sutta Piṭakas are arranged as anthologies, never as history, so a continuous account of the Buddha’s life has to be pieced together from material scattered across them.
 

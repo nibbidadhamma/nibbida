@@ -8,9 +8,11 @@ summary: |
 summary_based_on: "title page, contents, text"
 cover_image: /assets/covers/dhammapada-burlingame.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-files:
-- name: "EPUB"
-  file: "dhammapada-burlingame.epub"
+formats:
+- name: "All formats"
+  label: "All formats at org"
+  url: "https://archive.org/details/buddhistlegends01budd"
+  offers: ["PDF"]
 terms_check: true
 csv_row: 25
 topics: [suttas]

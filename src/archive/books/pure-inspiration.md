@@ -8,6 +8,7 @@ cover_credit: "The book’s own cover. Shown as a small thumbnail."
 files:
 - name: "EPUB"
   file: "pure-inspiration.epub"
+terms: "Shared here with Ānandajoti Bhikkhu’s permission."
 terms_check: true
 csv_row: 470
 topics: [biographies]

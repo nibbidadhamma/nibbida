@@ -8,8 +8,6 @@ cover_credit: "The book’s own cover. Shown as a small thumbnail."
 files:
 - name: "EPUB"
   file: "book-of-the-discipline-horner.epub"
-- name: "MOBI"
-  file: "book-of-the-discipline-horner.mobi"
 terms_check: true
 csv_row: 80
 topics: [suttas, vinaya]

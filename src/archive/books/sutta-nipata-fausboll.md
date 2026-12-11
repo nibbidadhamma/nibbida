@@ -10,9 +10,11 @@ summary: |
 summary_based_on: "title page, note to the electronic edition, contents, opening sutta"
 cover_image: /assets/covers/sutta-nipata-fausboll.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-files:
-- name: "EPUB"
-  file: "sutta-nipata-fausboll.epub"
+formats:
+- name: "All formats"
+  label: "All formats at sacred-texts.com"
+  url: "https://archive.sacred-texts.com/bud/sbe10/index.htm"
+  offers: ["Online"]
 terms_check: true
 csv_row: 63
 topics: [suttas]

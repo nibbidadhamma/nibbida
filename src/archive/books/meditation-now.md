@@ -5,9 +5,11 @@ folder: various
 language: English
 cover_image: /assets/covers/meditation-now.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-files:
-- name: "PDF"
-  file: "meditation-now.pdf"
+formats:
+- name: "All formats"
+  label: "All formats at vridhamma.org"
+  url: "https://www.vridhamma.org/node/4721"
+  offers: ["PDF"]
 terms_check: true
 summary: |
   A collection of writings by S. N. Goenka published by the Vipassana Research Institute in 2003 to mark his tour of North America from April to August 2002. It opens with “A Teacher for the World,” a sketch of Goenka’s life as a student of Sayagyi U Ba Khin and a teacher of Vipassana, and an interview with him by Alan AtKisson, “Vipassana Meditation and the Laws of Nature.”

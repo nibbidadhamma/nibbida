@@ -5,9 +5,11 @@ folder: various
 language: English
 cover_image: /assets/covers/the-broken-gong.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-files:
-- name: "PDF"
-  file: "the-broken-gong.pdf"
+formats:
+- name: "All formats"
+  label: "All formats at amaravati.org"
+  url: "https://media.amaravati.org/en/dhamma-books/the-broken-gong"
+  offers: ["PDF"]
 terms_check: true
 summary: |
   Harold Beaver’s study of the Buddha as a master of language, published by Dhamma Moon with an introduction by Ajahn Sucitto and dedicated to him and the Sangha of Cittaviveka (Chithurst Buddhist Monastery). Ajahn Sucitto’s introduction, “How This Book Came to Be,” tells how his former tutor in English and American literature at the University of Warwick visited Cittaviveka in 2001 with a draft manuscript on the Buddha’s use of language and asked for comments, and how the book reached the monastery after Beaver’s death.

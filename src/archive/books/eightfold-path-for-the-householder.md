@@ -5,9 +5,11 @@ folder: various
 language: English
 cover_image: /assets/covers/eightfold-path-for-the-householder.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-files:
-- name: "PDF"
-  file: "eightfold-path-for-the-householder.pdf"
+formats:
+- name: "All formats"
+  label: "All formats at buddhanet.net"
+  url: "https://www.buddhanet.net/pdf_file/ritepath.pdf"
+  offers: ["PDF"]
 terms_check: true
 summary: |
   Ten Dharma talks by Jack Kornfield on the Eightfold Path as it applies to lay life, transcribed and edited from audio tape by Evelyn Sweeney and offered for free distribution through DharmaNet in 1995. The chapters take the path factors in turn—right understanding, attitude, speech, action, livelihood, effort, concentration and awareness—and end with a talk on the hindrances of the householder.

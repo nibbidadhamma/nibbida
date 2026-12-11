@@ -5,9 +5,11 @@ folder: various
 language: English
 cover_image: /assets/covers/manual-of-zen-buddhism.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-files:
-- name: "PDF"
-  file: "manual-of-zen-buddhism.pdf"
+formats:
+- name: "All formats"
+  label: "All formats at sacred-texts.com"
+  url: "https://archive.sacred-texts.com/bud/mzb/index.htm"
+  offers: ["Online"]
 terms_check: true
 summary: |
   A collection of texts used in Zen monastery life, compiled by Daisetz Teitaro Suzuki, professor of Buddhist philosophy at Otani University in Kyoto, and first published in 1935; this is a BuddhaNet PDF edition. In his preface Suzuki explains that it completes a triptych with his Introduction to Zen Buddhism and The Training of the Zen Monk, telling readers what the Zen monk reads in his daily service, what he reflects on, and what objects of worship are found in the monastery.

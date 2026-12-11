@@ -5,9 +5,11 @@ folder: various
 language: English
 cover_image: /assets/covers/encouragements-towards-awakening.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-files:
-- name: "EPUB"
-  file: "encouragements-towards-awakening.epub"
+formats:
+- name: "All formats"
+  label: "All formats at satipanya.org.uk"
+  url: "https://www.satipanya.org.uk/audio-video/encouragements/"
+  offers: ["EPUB", "PDF"]
 terms_check: true
 csv_row: 404
 topics: [meditation]

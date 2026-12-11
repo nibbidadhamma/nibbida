@@ -5,9 +5,11 @@ folder: various
 language: English
 cover_image: /assets/covers/handbook-for-mankind.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-files:
-- name: "PDF"
-  file: "handbook-for-mankind.pdf"
+formats:
+- name: "All formats"
+  label: "All formats at bia.or.th"
+  url: "https://main.bia.or.th/en/handbook-for-mankind/"
+  offers: ["PDF"]
 terms_check: true
 summary: |
   Lectures on Buddhism given by Buddhadāsa Bhikkhu in 1956 to a group of prospective judges, later edited and arranged as The Handbook for Mankind and translated by Rod Bucknell. The foreword presents it as a guide for newcomers that contains the essential teachings, for readers who approach the Buddha’s teaching as a way to understand their own lives rather than as a subject for study. It was first published in English by the Sublime Life Mission.
