@@ -3,6 +3,11 @@ title: "Small Boat, Great Mountain"
 author: "Ajahn Amaro"
 folder: various
 language: English
+summary: |
+  Teachings by Ajahn Amaro (Amaro Bhikkhu) comparing the Thai forest tradition with the Dzogchen teaching of the natural great perfection, published by Amaravati Publications, with a foreword by Tsoknyi Rinpoche (2002) and a preface by Guy Armstrong. The acknowledgements explain that the book grew from talks and dialogues transcribed and edited by a team, at Guy Armstrong’s suggestion, and that Ajahn Amaro taught together with Tsoknyi Rinpoche.
+
+  The preface notes parallels between the forest tradition and the Mahāyāna doctrine of Buddha-nature, such as Ajahn Chah’s “One Who Knows.” The book has three parts: “Essence of Mind” (ultimate and conventional reality, the place of nonabiding), “Being Buddha” (the view from the forest, cessation of consciousness, immanent and transcendent) and “Who Are You?” (no Buddha elsewhere, off the wheel, the portable retreat), followed by selected chants and a glossary.
+summary_based_on: "title page, foreword, preface, acknowledgements, contents"
 cover_image: /assets/covers/small-boat-great-mountain.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
 formats:

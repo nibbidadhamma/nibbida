@@ -278,3 +278,13 @@ Cards no longer say only "Online" or "Downloads" where the publisher's page offe
 - SuttaCentral: the download pages moved from /editions/… to /edition/…?lang=en. Cards link the edition page (EPUB, HTML, print ZIP; no PDF), not the files, because the files are renamed on every rebuild and the old links break.
 - Sutta Nipāta (Mills): SuttaCentral has no Mills edition to download; the old link opened Sujato's Anthology of Discourses. The card now links Mills's translation online, starting at Snp 1.1.
 - Not checked: Breathing Like a Buddha (Amaravati's page needs a browser); it still says "Download".
+
+## Fuller descriptions (5 December 2026)
+
+Books and collection items can carry a `summary:`, one or two paragraphs in our own words, drawn only from the book's own front matter (blurb, contents, preface, foreword, introduction) or the publisher's own description (Jayadhamma approved this, 5 December 2026). `summary_based_on:` records which parts were used. The summary is shown above the book's own words (`about`), which stay as the source line in smaller type. Write *title* for italics. No praise and no claims the book doesn't make; "Pali" in our own sentences, the book's spelling for its terms.
+
+First batch: the 42 dhammatalks.org and SuttaCentral entries, from their pages on dhammatalks.org and suttacentral.net. The remaining entries are drafted from the book files on Jayadhamma's computer (import/descriptions-drafts.csv) and reviewed before they go in.
+
+Also: on phones the format buttons' second line now wraps instead of being cut off.
+
+Second batch (11 December 2026): 130 more summaries, drafted from the book files on Jayadhamma's computer (import/descriptions-drafts.csv, with based_on and notes per book). There's no summary for Breathing Like a Buddha, because the archive has no copy of it. The six Jatak Tales lost their "Pāli and English" line, because the files are in English only.

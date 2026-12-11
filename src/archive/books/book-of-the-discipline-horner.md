@@ -13,5 +13,10 @@ files:
 terms_check: true
 csv_row: 80
 topics: [suttas, vinaya]
+summary: |
+  The complete English translation of the Vinayapiṭaka, the Pali Canon’s collection of monastic discipline, made by I. B. Horner in six volumes (1938–1966) and prepared as a digital edition for SuttaCentral by Bhikkhu Sujato in 2014, with a supplementary translation by Bhikkhu Brahmali. It includes Horner’s introductions, an editorial note and a preface to the SuttaCentral edition.
+
+  In her introduction Horner explains that her translation is based on Oldenberg’s edition of the Pali text (1879–1883) and was meant to give a complete translation in place of the partial Vinaya Texts by Rhys Davids and Oldenberg. The text follows the Suttavibhaṅga rule by rule—the four pārājika, the thirteen saṅghādisesa, the aniyata, nissaggiya and pācittiya rules—each with its origin story, final ruling, definitions, permutations, non-offence clause and case rulings.
+summary_based_on: "title page, publication details, contents, translator’s introduction"
 about: "The e-book’s own description: “A complete English translation of the Pali Vinayapiṭaka”"
 ---

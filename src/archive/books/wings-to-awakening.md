@@ -17,6 +17,11 @@ formats:
   label: "All formats at dhammatalks.org"
   url: "https://www.dhammatalks.org/books/Wings/"
   offers: ["Online", "EPUB", "PDF", "AZW3", "KEPUB", "Audiobook"]
+summary: |
+  An anthology of discourses from the Pali Canon, arranged around the thirty-seven Wings to Awakening, the qualities the Buddha named as the heart of his teaching. Ṭhānissaro Bhikkhu translated the passages and wrote the commentary. A long introduction on Awakening and skillful kamma is followed by three parts: basic principles, the seven sets, and the basic factors. Each section opens with an essay that gives the doctrinal, historical and practical background.
+
+  The preface says the main source is the Canon itself, with some use of Chinese Sarvāstivādin texts, the Abhidhamma and commentaries, modern scholarship and the Thai forest tradition. It suggests several ways of reading the book for both practitioners and newcomers. Pali–English and English–Pali glossaries are included.
+summary_based_on: "blurb, contents, preface"
 about: The 37 Wings to Awakening were the Buddha’s own summary of his teachings. This book contains sutta translations organized by topic, with relevant discussion by the author.
 source: Metta Forest Monastery
 source_url: https://www.dhammatalks.org/books/Wings/

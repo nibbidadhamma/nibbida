@@ -9,6 +9,11 @@ files:
 - name: "PDF"
   file: "eightfold-path-for-the-householder.pdf"
 terms_check: true
+summary: |
+  Ten Dharma talks by Jack Kornfield on the Eightfold Path as it applies to lay life, transcribed and edited from audio tape by Evelyn Sweeney and offered for free distribution through DharmaNet in 1995. The chapters take the path factors in turn—right understanding, attitude, speech, action, livelihood, effort, concentration and awareness—and end with a talk on the hindrances of the householder.
+
+  The first talk, given after a day of sitting and walking practice, begins with the story of the Buddha answering “I am awake” and presents the purpose of meditation as understanding our human capacity to awaken.
+summary_based_on: "title page, distribution notice, contents, first talk"
 about: "Ten Dharma talks, transcribed and edited from audio tape by Evelyn Sweeney. DharmaNet edition 1995."
 source: "BuddhaNet eBook library"
 terms: "© 1995 Jack Kornfield. Offered for free distribution via DharmaNet by arrangement with the author."
