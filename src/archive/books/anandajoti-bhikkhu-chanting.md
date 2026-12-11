@@ -17,6 +17,9 @@ items:
     The book opens with the Mahāparitta, the Great Safeguard, with its opening ceremony, worship of the Three Treasures, and the Discourses on the Great Blessings, the Treasures and Friendliness. It then gives the Four Recitals in full, including the Questions to the Novice, the Reflections, the Discourse on the Ten Things, the Peacock’s, Moon’s and Sun’s safeguards, the Banner safeguard, and the awakening-factor discourses of the great elders.
   summary_based_on: "title page, contents, introduction"
   about: "A large collection of protection chants."
+  files:
+  - name: "EPUB"
+    file: "anandajoti-bhikkhu-chanting-safeguard-recitals.epub"
   formats:
   - name: "EPUB"
     label: "Download EPUB (ancient-buddhist-texts.net)"
@@ -30,6 +33,9 @@ items:
     The weekly cycle includes the Discourse on the Ten Things, Recollection of the Buddha, the Discourses on the Great Blessings, the Treasures and Friendliness Meditation, perception of the unattractive, conditional arising, recollection of death, the Banner safeguard and verses from the Dhammapada. The conclusion has verses of determination, a confession of faults and a benediction, and an appendix gives two short pieces for when monastics are present. The book is dedicated to Ven. Rerukane Chandavimala.
   summary_based_on: "title page, contents, editor’s preface"
   about: "From the preface: “This work gives a selection of verses that are recited when worshipping the Buddha, the Dhamma, and the Saṅgha; and a collection of discourses that are popularly used as Safeguards.”"
+  files:
+  - name: "EPUB"
+    file: "anandajoti-bhikkhu-chanting-daily-chanting-devasika-sajjhayana.epub"
   formats:
   - name: "EPUB"
     label: "Download EPUB (ancient-buddhist-texts.net)"

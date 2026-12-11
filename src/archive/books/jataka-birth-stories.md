@@ -6,6 +6,9 @@ language: English
 recommended: true
 cover_image: /assets/covers/jataka-birth-stories.webp
 cover_credit: "ancient-buddhist-texts.net. Shown as a small thumbnail."
+files:
+- name: "EPUB"
+  file: "jataka-birth-stories.epub"
 formats:
 - name: "EPUB"
   label: "Download EPUB (ancient-buddhist-texts.net)"
