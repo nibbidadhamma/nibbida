@@ -85,3 +85,13 @@
 .own-card a.btn{display:inline-flex;align-items:center;min-height:44px;border:1px solid var(--accent);color:var(--accent);font:16px/1.2 Arial,sans-serif;padding:11px 16px;text-decoration:none}
 .own-card a.btn::after{content:"\00a0\2197"}
 .own-card a.btn:hover{background:var(--accent);color:var(--bg)}
+
+/* Websites / Apps filter and small card tags. */
+.form-filter{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:18px}
+.form-filter .ff-label{font:13px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-right:4px}
+.form-filter button{font:17px EB,Georgia,serif;color:var(--secondary);background:transparent;border:1px solid var(--line);padding:9px 16px;min-height:44px;cursor:pointer}
+.form-filter button:hover{border-color:var(--accent);color:var(--accent)}
+.form-filter button[aria-pressed="true"]{border-color:var(--accent);background:var(--accent);color:var(--bg)}
+.link-card .tags{display:flex;gap:8px;margin:0 0 8px}
+.pick-tag,.form-tag{font:11px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);padding:2px 7px}
+.pick-tag{background:var(--accent);color:var(--bg)}

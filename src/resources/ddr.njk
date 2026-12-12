@@ -9,10 +9,11 @@ intro: Dhamma sites, publishers, tools and podcasts.
 ---
 {% from "frame.njk" import frame %}
 {%- macro card(l) -%}
-<article class="link-card">
+<article class="link-card" data-form="{{ l.form or 'site' }}">
 <h3><a href="{{ l.url }}">{{ l.name }} <span aria-hidden="true">↗</span></a></h3>
 <p class="host">{{ l.url | host }}</p>
 {%- if l.google %}<p class="g-tag">Google account needed</p>{% endif %}
+{%- if l.form == "app" or l.pick %}<p class="tags">{% if l.pick %}<span class="pick-tag">Start here</span>{% endif %}{% if l.form == "app" %}<span class="form-tag">App</span>{% endif %}</p>{% endif %}
 {%- if l.text %}<p>{{ l.text }}</p>{% endif %}
 </article>
 {%- endmacro -%}
@@ -46,6 +47,7 @@ intro: Dhamma sites, publishers, tools and podcasts.
 </section>
 <section class="band link-tools" id="links-top">
 <label class="srch"><span>Search the links</span><input type="search" id="link-search" placeholder="Name, site or topic"></label>
+<div class="form-filter" role="group" aria-label="Show"><span class="ff-label">Show</span><button type="button" data-form="all" aria-pressed="true">All</button><button type="button" data-form="site" aria-pressed="false">Websites</button><button type="button" data-form="app" aria-pressed="false">Apps</button></div>
 <p class="count" id="link-count" aria-live="polite"></p>
 <nav class="jump" aria-label="Link groups">
 <a class="own-jump" href="#own">Our projects</a>
@@ -58,26 +60,14 @@ intro: Dhamma sites, publishers, tools and podcasts.
 <section class="band link-group" id="{{ g.id }}">
 <h2>{{ g.title }}</h2>
 {%- if g.intro %}<p class="sub-intro">{{ g.intro }}</p>{% endif %}
-{%- if g.signpost %}<p class="signpost">{{ g.signpost.text }} <a href="{{ g.signpost.url | url }}">{{ g.signpost.label }} →</a></p>{% endif %}
-{%- if g.items %}
+{%- for sp in g.signposts %}
+<p class="signpost">{{ sp.text }} <a href="{{ sp.url | url }}">{{ sp.label }} →</a></p>
+{%- endfor %}
 <div class="link-grid">
 {%- for l in g.items %}
 {{ card(l) }}
 {%- endfor %}
 </div>
-{%- endif %}
-{%- for s in g.subgroups %}
-<div class="link-sub">
-<h3 class="sub-title">{% if s.url %}<a href="{{ s.url }}">{{ s.title }} <span aria-hidden="true">↗</span></a>{% else %}{{ s.title }}{% endif %}</h3>
-{%- if s.intro %}<p class="sub-intro">{{ s.intro }}</p>{% endif %}
-{%- if s.signpost %}<p class="signpost">{{ s.signpost.text }} <a href="{{ s.signpost.url | url }}">{{ s.signpost.label }} →</a></p>{% endif %}
-<div class="link-grid">
-{%- for l in s.items %}
-{{ card(l) }}
-{%- endfor %}
-</div>
-</div>
-{%- endfor %}
 </section>
 {%- endfor %}
 <p class="none band" id="link-none" hidden>No links match.</p>
