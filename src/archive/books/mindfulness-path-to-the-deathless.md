@@ -3,6 +3,10 @@ title: "Mindfulness: The Path to the Deathless"
 author: "Ajahn Sumedho"
 folder: various
 language: English
+other_languages:
+  list: ["Russian"]
+  at: "amaravati.org"
+  url: "https://media.amaravati.org/en/dhamma-books/mindfulness-the-path-to-the-deathless-ru"
 cover_image: /assets/covers/mindfulness-path-to-the-deathless.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
 formats:

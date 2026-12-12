@@ -2,7 +2,7 @@
 title: "Ānandajoti Bhikkhu — Chanting Books"
 author: "Ānandajoti Bhikkhu"
 folder: chanting
-language: English
+language: Pali and English
 collection: true
 shelf_label: "Ānandajoti · Chanting"
 about: "Ānandajoti Bhikkhu’s chanting books on one page."

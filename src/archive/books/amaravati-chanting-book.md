@@ -2,7 +2,7 @@
 title: "Amaravati Chanting Book, Volumes One and Two"
 author: "Amaravati Publications"
 folder: chanting
-language: English
+language: Pali and English
 collection: true
 shelf_label: "Amaravati Chanting"
 about: "Pāli and English. Edited by Ajahn Amaro and Ajahn Gavesako, 2021."

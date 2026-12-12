@@ -2,7 +2,7 @@
 title: Ānandajoti Bhikkhu — Texts from the Canon
 author: Ānandajoti Bhikkhu
 folder: canon
-language: English
+language: "English, Pali and English, or Pali (see each book)"
 collection: true
 shelf_label: "Ānandajoti · Canon"
 about: Eight translations and editions of canonical texts by Ānandajoti Bhikkhu, the larger works first. The author’s website is ancient-buddhist-texts.net.
@@ -11,6 +11,7 @@ source_url: https://www.ancient-buddhist-texts.net/
 terms: "Shared here with Ānandajoti Bhikkhu’s permission."
 items:
 - title: "Jātaka, The Birth Stories"
+  language: "English"
   summary: |
     The Jātaka, the commentary’s collection of stories of the Bodhisatta’s former lives, in the English translation made by T. W. Rhys Davids, Robert Chalmers, H. T. Francis, W. H. D. Rouse and E. B. Cowell between 1880 and 1907, revised by Ānandajoti Bhikkhu (version 3, August 2023). His introduction tells the history of Fausböll’s Pali edition and of the translation, and explains how he revised the vocabulary and reconstructed the stories into their component parts.
 
@@ -28,6 +29,7 @@ items:
   csv_row: 38
   hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
 - title: "The Earliest Recorded Discourses of the Buddha"
+  language: "English"
   summary: |
     A compilation by Ānandajoti Bhikkhu of the first four discourses the Buddha is recorded as giving after his awakening, drawn from three early narratives: the Lalitavistara, the Mahākhandhaka of the Theravāda Vinaya, and the Mahāvastu. The introduction explains how these sources differ in what they cover and aims to give a clear, readable version of the teachings common to all of them.
 
@@ -49,6 +51,7 @@ items:
   csv_row: 31
   hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
 - title: "Dhammapada, Dhamma Verses"
+  language: "Pali and English"
   summary: |
     The Dhammapada, the collection of 423 verses in twenty-six chapters from the Khuddaka Nikāya, edited and translated by Ānandajoti Bhikkhu (second edition, November 2017). The introduction presents it as a book of ethical teachings that, with its commentarial stories, has long been central to teaching Buddhist ethics in Theravāda countries, and discusses its types of verse, the layout, conventions and different editions.
 
@@ -68,6 +71,7 @@ items:
   csv_row: 23
   hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
 - title: "Patna Dhammapada"
+  language: "Patna text, Pali parallels and English"
   summary: |
     The Patna Dhammapada, a Dharmapada preserved in a single manuscript in a Middle Indo-Aryan language close to Pali, here in Margaret Cone’s transcription (1989) with an English translation by Ānandajoti Bhikkhu (2017). Cone’s text is reproduced with the consent of the Pali Text Society.
 
@@ -88,6 +92,7 @@ items:
   csv_row: 27
   hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
 - title: "Udāna, Exalted Utterances"
+  language: "Pali and English"
   summary: |
     The Udāna, the third book of the Khuddaka Nikāya, in the Pali of the Sri Lankan Buddha Jayanti edition with an English translation by Ānandajoti Bhikkhu (revised version 2.2, February 2008). Repetitions abbreviated in the printed edition are filled in to encourage reciting the text in full.
 
@@ -109,6 +114,7 @@ items:
   csv_row: 78
   hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
 - title: "Khuddakapāṭha, The Short Readings"
+  language: "Pali and English"
   summary: |
     The Khuddakapāṭha, the first book of the Khuddaka Nikāya, edited and translated by Ānandajoti Bhikkhu, with the Pali and the English printed line by line. It contains nine short texts: Going for Refuge, the Ten Training Rules, the Thirty-Two Fold Nature of the body, the Questions to the Boy, and the Mangala, Ratana, Tirokuḍḍa, Nidhikaṇḍa and Metta suttas.
   summary_based_on: "title page, contents, text"
@@ -127,6 +133,7 @@ items:
   csv_row: 42
   hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
 - title: "The Stories about the Foremost Elder Nuns"
+  language: "English"
   summary: |
     Translations by Ānandajoti Bhikkhu (March 2015) of the commentary’s stories about the nuns the Buddha named as foremost in particular qualities. The introduction explains that the Aṅguttaranikāya (1.14) gives only a bare list of seventy-four outstanding monks, nuns, laymen and laywomen, and that the commentary fills this in with each disciple’s history: the aspiration made under the Buddha Padumuttara, the good deeds of past lives, and the circumstances of the last life under the Buddha Gotama.
 
@@ -146,6 +153,7 @@ items:
   csv_row: 60
   hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
 - title: "Bhikkhu Pātimokkha (BJT)"
+  language: "Pali"
   summary: |
     The Pali text of the Bhikkhu Pātimokkha, the monastic rules recited at the uposatha, edited by Ānandajoti Bhikkhu. His preface (2001) explains that the readings are a transliteration of the rules as they appear in the Pārājikapāḷi and Pācittiyapāḷi of the Sri Lankan Buddha Jayanti Tripitaka Series, where the Pātimokkha is embedded in the Suttavibhaṅga rather than printed separately; missing rule titles were supplied from the Chaṭṭha Saṅgāyana edition, and substantive corrections are recorded in the notes.
 
