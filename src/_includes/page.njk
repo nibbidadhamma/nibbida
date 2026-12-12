@@ -3,6 +3,7 @@ layout: base.njk
 plain: true
 ---
 <div class="page{% if pageclass %} {{ pageclass }}{% endif %}">
+{% from "share.njk" import share %}{{ share(env.siteUrl + (page.url | url), (title + " — " + site.name) if title else site.name, "share-top") }}
 {% if eyebrow %}<p class="eyebrow">{{ eyebrow }}</p>{% endif %}
 <h1>{{ title }}</h1>
 {% if subtitle %}<p class="subtitle">{{ subtitle }}</p>{% endif %}

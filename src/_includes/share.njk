@@ -1,10 +1,10 @@
 {#- Share button: a menu of plain links that works without JavaScript. src/assets/share.js
     adds Copy link and Print, and opens the device's own share sheet where there is one.
     The address uses env.siteUrl (see src/_data/env.js); the script uses the address in the browser. -#}
-{%- macro share(url, title) -%}
+{%- macro share(url, title, cls) -%}
 {%- set u = url | urlencode -%}
 {%- set t = title | urlencode -%}
-<details class="share" data-url="{{ url }}" data-title="{{ title }}">
+<details class="share{% if cls %} {{ cls }}{% endif %}" data-url="{{ url }}" data-title="{{ title }}">
 <summary aria-label="Share this page"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 11v9h14v-9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Share</span></summary>
 <ul class="share-menu">
 <li><a href="mailto:?subject={{ t }}&amp;body={{ u }}">Email</a></li>
