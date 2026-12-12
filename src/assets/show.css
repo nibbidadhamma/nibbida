@@ -155,3 +155,14 @@
 .c-panel a.c-open{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;border:1px solid #d6aa6e;color:#ffe3a8;padding:8px 16px;text-decoration:none;font:16px Arial,sans-serif}
 .c-panel a.c-open:hover{background:#d6aa6e;color:#14110f}
 .map-note{max-width:none}
+.c-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}
+.c-sec{font:13px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#d6aa6e}
+.c-zoomout{font:15px Arial,sans-serif;color:#ffe3a8;background:transparent;border:1px solid #d6aa6e;min-height:44px;padding:8px 14px;cursor:pointer}
+.c-sel{background:#241b16;border-left:3px solid #ffd68c;padding:10px 14px;margin-bottom:10px}
+.c-list{list-style:none;margin:0;padding:0;display:grid;gap:6px;max-height:340px;overflow-y:auto}
+.c-list button{width:100%;text-align:left;font:18px EB,Georgia,serif;color:#f2e6d0;background:transparent;border:1px solid #3a2f27;min-height:44px;padding:8px 12px;cursor:pointer}
+.c-list button:hover{border-color:#d6aa6e;color:#ffe3a8}
+.c-ctl{display:flex;gap:6px;justify-content:flex-end;align-items:center;margin-top:8px}.c-ctl::before{content:"Pinch, scroll or use the buttons to zoom; drag to move.";font:italic 15px EB,Georgia,serif;color:var(--secondary);margin-right:auto}
+.c-ctl button{min-width:44px;min-height:44px;font:20px Arial,sans-serif;color:#ffe3a8;background:#14110f;border:1px solid #d6aa6e;border-radius:4px;cursor:pointer}
+.c-ctl .c-reset{font-size:14px;padding:0 12px}
+@media(max-width:500px){.c-ctl::before{display:none}.c-ctl{justify-content:center}}
