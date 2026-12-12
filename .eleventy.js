@@ -183,6 +183,26 @@ module.exports = function (eleventyConfig) {
   // A cover picture is used only if its file exists; otherwise the generated cover is shown.
   eleventyConfig.addFilter("coverFile", (p) => (p && fs.existsSync("src" + p) ? p : ""));
 
+  // --- Share previews (Open Graph) ------------------------------------------
+  // Each page's preview picture is src/assets/previews/<name>.jpg, made by tools/make-previews.js.
+  const previewName = (url) => (String(url).replace(/^\/|\/$/g, "").replace(/\//g, "-") || "home");
+  eleventyConfig.addFilter("previewImage", (url) => {
+    const p = `/assets/previews/${previewName(url)}.jpg`;
+    return fs.existsSync("src" + p) ? p : "/assets/previews/home.jpg";
+  });
+  // The preview text of a book: the first sentence of its summary (at most about 200 characters),
+  // otherwise its own words (about).
+  eleventyConfig.addFilter("previewText", (d) => {
+    const clean = (t) => String(t || "").replace(/\*([^*]+)\*/g, "$1").replace(/\s+/g, " ").trim();
+    let t = clean(d.summary);
+    if (t) {
+      const m = t.match(/^.{40,}?[.!?](?=\s|$)/);
+      t = m ? m[0] : t;
+    } else t = clean(d.about);
+    if (t.length > 200) t = t.slice(0, 200).replace(/\s+\S*$/, "") + "…";
+    return t;
+  });
+
   // Only the folders that hold at least one book (the archive shows no empty folder buttons).
   eleventyConfig.addFilter("usedFolders", (list, books) => list.filter((f) => books.some((b) => b.data.folder === f.slug)));
 
