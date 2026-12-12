@@ -95,3 +95,5 @@
 .link-card .tags{display:flex;gap:8px;margin:0 0 8px}
 .pick-tag,.form-tag{font:11px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);padding:2px 7px}
 .pick-tag{background:var(--accent);color:var(--bg)}
+.new-tag,.lead-tag{font:11px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:2px 7px;border:1px solid var(--secondary);color:var(--secondary)}
+.lead-tag{border-style:dashed}

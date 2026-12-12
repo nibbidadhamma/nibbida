@@ -13,7 +13,7 @@ intro: Dhamma sites, publishers, tools and podcasts.
 <h3><a href="{{ l.url }}">{{ l.name }} <span aria-hidden="true">↗</span></a></h3>
 <p class="host">{{ l.url | host }}</p>
 {%- if l.google %}<p class="g-tag">Google account needed</p>{% endif %}
-{%- if l.form == "app" or l.pick %}<p class="tags">{% if l.pick %}<span class="pick-tag">Start here</span>{% endif %}{% if l.form == "app" %}<span class="form-tag">App</span>{% endif %}</p>{% endif %}
+{%- if l.form == "app" or l.pick or l.new %}<p class="tags">{% if l.pick %}<span class="pick-tag">Start here</span>{% endif %}{% if l.new %}<span class="new-tag">New</span>{% endif %}{% if l.lead %}<span class="lead-tag">Not yet checked</span>{% endif %}{% if l.form == "app" %}<span class="form-tag">App</span>{% endif %}</p>{% endif %}
 {%- if l.text %}<p>{{ l.text }}</p>{% endif %}
 </article>
 {%- endmacro -%}

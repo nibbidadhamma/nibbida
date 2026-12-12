@@ -57,6 +57,13 @@ groups:
       - {name: "TipitakaPali.org", url: "https://tipitakapali.org/", text: "Platform for the Chaṭṭha Saṅgāyana Tipiṭaka with integrated dictionaries and search tools."}
       - {name: "Palikanon.com", url: "https://www.palikanon.com/", text: "German and English collection of Buddhist texts, dictionaries, and meditation manuals."}
       - {name: "Words of the Buddha", url: "https://www.wordsofthebuddha.org/", text: "Side-by-side Pāli-English corpus with contextual tooltips and notes."}
+      - {name: "Pāli Text Society: non-PTS editions", url: "https://palitextsociety.org/non-pts-editions-of-pali-texts/", text: "Guide to six editions of the canon with free scans (Thai, Burmese, Devanāgarī, Sinhala, commentaries).", new: true}
+      - {name: "Pali Commentaries (Aṭṭhakathā): English Translations Collection", url: "https://archive.org/details/PaliCommentariesCollection", text: "English translations of commentaries and sub-commentaries, including the Visuddhimagga. States \"only free ebooks included.\"", new: true}
+      - {name: "Thaitipitaka (SourceForge)", url: "https://sourceforge.net/p/thaitipitaka", text: "Free Windows program bundling Thai editions of the Tipitaka (Royal, Mahachula, Mahamakut). GPL v2.", new: true}
+      - {name: "Sri Lankan Pāḷi Texts (now part of Pali Text Images)", url: "https://dharma-records.buddhasasana.net/notices/new-website-sri-lankan-pali-texts", text: "Announcement (2012, updated 2016): over 17,000 page images of the 52-volume Sri Lankan edition, lighter PDFs, tables of contents. Made by Ānandajoti for the BPS.", new: true}
+      - {name: "Sri Lanka Tipitaka Project library", url: "https://aisls.org/sri-lanka-tipitaka-project-library/", text: "A dated page says Sinhala-script files can be freely downloaded for personal use, not fully proofread. Not opened.", new: true, lead: true}
+      - {name: "Sri Jayewardenepura University: Tripitaka download", url: "https://sjp.ac.lk/news/download-theravada-tripitaka/", text: "Not opened.", new: true, lead: true}
+      - {name: "Apadāna translation", url: "https://apadanatranslation.org", text: "From awesome-theravada: a full translation of the Apadāna. Not opened.", new: true, lead: true}
   - title: "Listen"
     short: "Listen"
     id: listen
@@ -73,6 +80,25 @@ groups:
       - {name: "Audio Dharma", url: "https://www.audiodharma.org/", text: "Dhamma talks from most teachers can be downloaded here."}
       - {name: "Pariyatti podcasts", url: "https://pariyatti.org/Free-Resources/Podcasts/", text: "A selection of different video and audio podcasts."}
       - {name: "Insight Myanmar", url: "https://insightmyanmar.org/", text: "Podcast about Dhamma and meditation in Myanmar."}
+      - {name: "dhamma.ru: audio talks directory", url: "https://dhamma.ru/sadhu/232-audio_talks", text: "Undated list of about 18 talk sites (Sobhana, Dhammatalks, Dharma Seed and others; see the leads below).", new: true}
+      - {name: "The Imperfect Buddha Podcast", url: "https://podcasts.apple.com/au/podcast/the-imperfect-buddha-podcast/id1182826944", text: "Secular-leaning, critical podcast on contemporary Western Buddhism.", new: true}
+      - {name: "Collected talks of Ajahn Chah (archive.org)", url: "https://archive.org/details/AjahnCha", text: "Not opened. Uploader and rights unknown.", new: true, lead: true}
+      - {name: "Forest Dhamma Talks (Ajahn Martin Piyadhammo)", url: "https://forestdhammatalks.org", text: "From the dhamma.ru talks list. Not opened.", new: true, lead: true}
+      - {name: "Forest Sangha: audio teachings", url: "https://forestsangha.org/teachings/audio", text: "From the dhamma.ru talks list. Not opened.", new: true, lead: true}
+      - {name: "Aruna Ratanagiri talks", url: "https://ratanagiri.org.uk", text: "From the dhamma.ru talks list. Not opened.", new: true, lead: true}
+      - {name: "Luang Ta: Maha Boowa talks in English", url: "https://luangta.com", text: "From the dhamma.ru talks list. Not opened.", new: true, lead: true}
+      - {name: "Dhammadownload (talks by Burmese monks)", url: "https://dhammadownload.com", text: "From the dhamma.ru talks list. Burmese and English. Not opened.", new: true, lead: true}
+      - {name: "Bodhi Monastery: Majjhima Nikāya class audio", url: "https://bodhimonastery.org", text: "From the dhamma.ru talks list. Not opened.", new: true, lead: true}
+      - {name: "Satipanya (Bhante Bodhidhamma talks)", url: "https://satipanya.org.uk", text: "From the dhamma.ru talks list. Not opened.", new: true, lead: true}
+      - {name: "Vipassana.com audio files", url: "https://vipassana.com/audio_files", text: "Pāli and English chanting and guided meditations. Not opened.", new: true, lead: true}
+      - {name: "Insight Meditation Community of Washington: talks", url: "https://imcw.org/Talks", text: "Tara Brach and guests. Not opened.", new: true, lead: true}
+      - {name: "Basic Buddhism: talks by Ven. Amatha Gavesi Thera", url: "https://basicbuddhism.org", text: "Recorded in Singapore, 1992. Not opened.", new: true, lead: true}
+      - {name: "Das Buddhistische Haus: audio talks", url: "https://das-buddhistische-haus.de", text: "German and English. Not opened.", new: true, lead: true}
+      - {name: "Cambodian View: talks", url: "https://cambodianview.com", text: "Khmer and English. Not opened.", new: true, lead: true}
+      - {name: "YouTube: Abhayagiri Buddhist Monastery", url: "https://youtube.com/channel/UCFAuQ5fmYYVv5_Dim0EQpVA", text: "From awesome-theravada (2021-era list). Current state not checked.", new: true, lead: true}
+      - {name: "YouTube: Ajahn Sona", url: "https://youtube.com/user/AjahnSona", text: "From awesome-theravada. Not checked.", new: true, lead: true}
+      - {name: "YouTube: AjahnBrahmRetreats", url: "https://youtube.com/user/AjahnBrahmRetreats", text: "From awesome-theravada. Not checked.", new: true, lead: true}
+      - {name: "YouTube: 1983dukkha", url: "https://youtube.com/user/1983dukkha", text: "From awesome-theravada. Not checked.", new: true, lead: true}
   - title: "Learn Pāli"
     short: "Learn Pāli"
     id: learn-pali
@@ -83,6 +109,14 @@ groups:
       - {name: "Buddhist University", url: "https://buddhistuniversity.net/", text: "Free online platform offering structured courses, syllabuses, and a digital library for early Buddhist studies."}
       - {name: "AnkiWeb Forums", url: "https://forums.ankiweb.net/", text: "Community support for Anki users; useful for troubleshooting flashcards for memorization."}
       - {name: "OCBS Courses", url: "https://www.ocbs-courses.org/", text: "Self-paced academic Pāli language courses from the Oxford Centre for Buddhist Studies."}
+      - {name: "SBS DhammaVinaya Learning Tools", url: "https://sasanarakkha.github.io/study-tools/", text: "Pre-Pāli course, recitations, Pāṭimokkha book, Pāli dictionary, Anki decks, classes. Run by the Sāsanārakkha Buddhist Sanctuary. CC BY-NC 4.0.", new: true}
+      - {name: "Pali Language Study Aids (Access to Insight)", url: "https://accesstoinsight.org/lib/pali", text: "Not opened.", new: true, lead: true}
+      - {name: "Pāli learning (Vipassana Research Institute)", url: "https://palilearning.vridhamma.org", text: "Not opened.", new: true, lead: true}
+      - {name: "Yogic Studies: Pāli courses", url: "https://yogicstudies.com/pali", text: "Not opened. Cost unknown.", new: true, lead: true}
+      - {name: "Pali Studies blog: resources", url: "https://palistudies.blogspot.com/p/resources.html", text: "Not opened.", new: true, lead: true}
+      - {name: "Dhamma.ru: Pāli learning guides", url: "https://dhamma.ru/sadhu/96-learning_guides", text: "Not opened.", new: true, lead: true}
+      - {name: "Bhikkhu Bodhi: A Course in the Pali Language (Bodhi Monastery)", url: "https://bodhimonastery.org", text: "From awesome-theravada. Exact page not given.", new: true, lead: true}
+      - {name: "Chant Pali", url: "https://chantpali.org", text: "From awesome-theravada. Not opened.", new: true, lead: true}
   - title: "Dictionaries and word lookup"
     short: "Dictionaries"
     id: dictionaries
@@ -92,6 +126,7 @@ groups:
       - {name: "Digital Dictionary of Buddhism", url: "http://buddhism-dict.net/", text: "Large, scholarly online dictionary of Buddhist terms, texts, and people (requires login/guest access)."}
       - {name: "Critical Pāli Dictionary (Online)", url: "https://cpd.uni-koeln.de/", text: "Comprehensive, scholarly lexicon of the Pāli language maintained by the University of Cologne."}
       - {name: "Dictionary of Pāḷi Roots", url: "https://obo.genaud.net/backmatter/glossology/pali_roots.htm", text: "Lists Pāḷi verbal roots with meanings and Sanskrit cognates for deep language study."}
+      - {name: "Digital Pāḷi Dictionary: install guides", url: "https://digitalpalidictionary.github.io", text: "Install guides for GoldenDict, MDict, DictTango on Windows, Mac, Linux, iOS, Android; Kindle and KOReader. CC BY-NC-SA 4.0.", new: true, form: app}
   - title: "Search and compare texts"
     short: "Search"
     id: search
@@ -102,6 +137,8 @@ groups:
       - {name: "ReadingFaithfully – Sutta Tools Lab", url: "https://readingfaithfully.org/lab/", text: "Small utilities for sutta study: citation helpers, random sutta pickers, and link tools."}
       - {name: "Awesome SuttaCentral (developer tools)", url: "https://suttacentral.github.io/awesome/", text: "Curated list of tools, APIs, and add-ons built around SuttaCentral (e.g. Voice, Bilara tools)."}
       - {name: "SC Citation Helper", url: "https://mini-sc.netlify.app/", text: "Simple tool to generate standardized citations (e.g., DN.1) for Pāli texts."}
+      - {name: "CanonRAG (Dharma Access)", url: "https://discourse.suttacentral.net/t/introducing-canonrag-search-engine-across-the-pali-chinese-tibetan-and-sanskrit-texts/45209", text: "Retrieval service returning verbatim passages from Pāli, Chinese, Sanskrit and Tibetan sources. Does not generate text.", new: true}
+      - {name: "Tripitaka MCP", url: "https://tripitaka-mcp.com", text: "Free reader (about 444,000 segments, English by Bhikkhu Sujato and Bhikkhu Brahmali) plus a server for AI assistants. Non-commercial.", new: true}
   - title: "Ask questions (AI tools)"
     short: "AI tools"
     id: ai
@@ -109,6 +146,8 @@ groups:
     items:
       - {name: "NORBU", url: "https://norbu-ai.org/en/norbu", text: "AI guide of the foundational principles of Buddhist teachings, help clarify key terms and concepts"}
       - {name: "NORBU Early Buddhist Texts", url: "https://norbu-ai.org/en/norbu_ebt", text: "contains only suttas from the Pali Tipitaka, Chinese Agamas, Sanskrit fragments as well as some sutras preserved in Tibetan translation."}
+      - {name: "Tipitaka.ai", url: "https://tipitaka.ai", text: "Describes itself as an AI grounded in the Theravāda Pāli Tipiṭaka, with a Pāli library and dictionary.", new: true}
+      - {name: "Gotama (gotama.ai)", url: "https://gotama.ai", text: "Chat grounded only in the Atthakavagga (Sutta Nipāta, book 4); daily verse, library, timer. Free tier with daily limits.", new: true}
   - title: "Apps to install"
     short: "Apps"
     id: apps
@@ -117,6 +156,14 @@ groups:
       - {name: "Tipitaka Pali Reader", url: "https://americanmonk.org/tipitaka-pali-reader/", text: "Reader app with integrated dictionaries and search, designed for Pāli Canon study.", form: app}
       - {name: "Tipitaka.app", url: "https://tipitaka.app/", text: "Mobile-friendly web app for browsing the Pāli Canon."}
       - {name: "Simsapa Dhamma Reader", url: "https://simsapa.github.io/", text: "Excellent sutta reader and Pali dictionary application.", form: app}
+      - {name: "Zazen (Android, F-Droid)", url: "https://f-droid.org/packages/com.zazen/", text: "Minimal offline meditation timer: interval bells, silent mode, history. No account, network access, tracking or ads. MIT. v1.6.1, added 2 Oct 2026.", new: true, form: app}
+      - {name: "Meditate (Android and GNOME, F-Droid)", url: "https://f-droid.org/packages/io.github.janekbt.Meditate/", text: "Timer with countdown, stopwatch, Box Breath, bells, session log; optional sync through your own Nextcloud. No analytics. GPL v3+. v26.11.1, added 11 Nov 2026.", new: true, form: app}
+      - {name: "Pocket Paritta (iOS)", url: "https://apps.apple.com/app/id949358532", text: "Store listing only. Author, accuracy of the Pāli, privacy unknown.", new: true, lead: true, form: app}
+      - {name: "Pa-Auk Paritta Chants (iOS)", url: "https://appshunter.io/ios/app/pa/id6450262560", text: "Store listing only.", new: true, lead: true, form: app}
+      - {name: "Serene Pirith Recitations from Mahamevnawa (Android)", url: "https://sourceforge.net/app/mahamevnawa-pirith/android/", text: "Store listing only.", new: true, lead: true, form: app}
+      - {name: "Dharma Seed app (iOS)", url: "https://apps.apple.com/us/app/dharma-seed/id507779665", text: "Dharma Seed is already on your list. Android not checked.", new: true, lead: true, form: app}
+      - {name: "Audio Dharma app (iOS)", url: "https://apps.apple.com/us/app/audio-dharma/id1273013847", text: "Audio Dharma is already on your list. Android not checked.", new: true, lead: true, form: app}
+      - {name: "Sutta Pitaka app (work in progress)", url: "https://discourse.suttacentral.net/t/sutta-pitaka-app-work-in-progress-feedback-and-collaboration-welcome/40496", text: "A forum thread. State of development unknown.", new: true, lead: true, form: app}
   - title: "Books, publishers and teachers"
     short: "Books"
     id: books
@@ -139,6 +186,16 @@ groups:
       - {name: "Suan Mokkh", url: "https://www.suanmokkh.org/", text: "Books, audio, poems, and more by Ajahn Buddhadasa."}
       - {name: "Ashintejaniya.org", url: "https://ashintejaniya.org/", text: "Home of Sayadaw U Tejaniya, with books available in many languages."}
       - {name: "Aim Well", url: "https://aimwell.org/", text: "Books and Buddhist information by Bhikkhu Pesala."}
+      - {name: "Online Burma/Myanmar Library: Buddhism section", url: "https://burmalibrary.org/taxonomy/term/411", text: "Directory of links: Mahasi tradition centers, Buddhanet, Dhammadownload, and documents by Mahasi and Pa-Auk Sayadaw.", new: true}
+      - {name: "Buddhan läror: En introduktion (Swedish)", url: "https://origin.dhammatalks.org/Archive/svenska/BuddhasTeachings_SWE.pdf", text: "Swedish translation by Julia Uddén of Ṭhānissaro Bhikkhu's introduction to the Buddha's teachings. CC BY-NC 4.0.", new: true}
+      - {name: "A Handful of Leaves", url: "https://ahandfulofleaves.org", text: "From awesome-theravada: hard-to-find books and papers. Not opened.", new: true, lead: true}
+      - {name: "Sirimangalo (Yuttadhammo)", url: "https://sirimangalo.org", text: "From awesome-theravada. Not opened.", new: true, lead: true}
+      - {name: "Forest Sangha: books", url: "https://forestsangha.org", text: "From awesome-theravada. Not opened.", new: true, lead: true}
+      - {name: "Dhamma Musings (Shravasti Dhammika)", url: "https://sdhammika.blogspot.com", text: "From awesome-theravada. Not opened.", new: true, lead: true}
+      - {name: "Bosque Theravada (Spanish)", url: "https://bosquetheravada.org", text: "From awesome-theravada. Spanish-language. Not opened.", new: true, lead: true}
+      - {name: "Abhayagiri Buddhist Monastery", url: "https://abhayagiri.org", text: "From awesome-theravada. Not opened.", new: true, lead: true}
+      - {name: "Bodhinyanarama (New Zealand)", url: "https://bodhinyanarama.net.nz", text: "From awesome-theravada. Not opened.", new: true, lead: true}
+      - {name: "Bhikkhu Anālayo (Universität Hamburg)", url: "https://buddhismuskunde.uni-hamburg.de/personen/analayo", text: "Not opened.", new: true, lead: true}
   - title: "Study and reference"
     short: "Reference"
     id: reference
@@ -153,6 +210,19 @@ groups:
       - {name: "BuddhaNet", url: "https://www.buddhanet.net/", text: "Long-standing directory of Buddhist centers, eBooks, and global resources."}
       - {name: "DhammaWiki", url: "https://www.dhammawiki.com/index.php?title=Main_Page", text: "Encyclopedia of Buddhist teachings and terminology, focused on early Buddhism."}
       - {name: "Oxford Bibliographies: Buddhism", url: "https://www.oxfordbibliographies.com/browse?module_0=obo-9780195393521", text: "Curated academic research guides and reading lists on Buddhist topics."}
+      - {name: "SuttaCentral Discourse (Discuss & Discover forum)", url: "https://discourse.suttacentral.net", text: "Forum on the Early Buddhist Texts: discussion, Q&A, translation work, reading guides, wiki. Volunteer moderators. No AI-generated content.", new: true}
+      - {name: "Vinaya Bookshelf", url: "https://labs.buddhistuniversity.net/vinaya", text: "Offline Vinaya study collection built on the Obsidian note app. Version v2025.10.29.", new: true}
+      - {name: "Ancient Buddhist Texts: Links page", url: "https://ancient-buddhist-texts.net/Miscellaneous/Links.htm", text: "Long categorized list: canonical texts, dictionaries, journals, forums, tools, non-English sites. Updated May 2024.", new: true}
+      - {name: "awesome-theravada (GitHub list)", url: "https://github.com/johnjago/awesome-theravada", text: "List of about 104 resources in 12 categories (videos, places, suttas, books, blogs, Pāli).", new: true}
+      - {name: "dhamma.ru: forum directory", url: "https://dhamma.ru/sadhu/78-forums", text: "Undated list of forums: Sangham Dhamma-Vinaya Forum (sangham.net), Mahasi-method Vipassana forum, Theravada and Thai Forest subreddits, Buddhism Stack Exchange.", new: true}
+      - {name: "Journal of the Pali Text Society", url: "https://hasp.ub.uni-heidelberg.de/journals/jpts", text: "Opening it was blocked, so what is free is unknown.", new: true, lead: true}
+      - {name: "Journal of Buddhist Ethics", url: "https://blogs.dickinson.edu/buddhistethics/", text: "Not opened. Scope is wider than Theravāda.", new: true, lead: true}
+      - {name: "Bhikkhuni Vibhanga Project", url: "https://bhikkhuni.net/projects-translation/", text: "Not opened.", new: true, lead: true}
+      - {name: "Reddit: r/theravada", url: "https://reddit.com/r/theravada", text: "Seen only in search results and on the dhamma.ru list. Moderation unknown.", new: true, lead: true}
+      - {name: "Reddit: r/EarlyBuddhism", url: "https://reddit.com/r/EarlyBuddhism", text: "Seen only in search results.", new: true, lead: true}
+      - {name: "Buddhism Stack Exchange", url: "https://buddhism.stackexchange.com", text: "Named on the dhamma.ru forum list. Not opened.", new: true, lead: true}
+      - {name: "Sangham Dhamma-Vinaya Forum", url: "https://sangham.net", text: "Named on the dhamma.ru forum list (volunteer lay forum since 2007). Not opened.", new: true, lead: true}
+      - {name: "Barre Center for Buddhist Studies", url: "https://buddhistinquiry.org", text: "From awesome-theravada and the Ancient Buddhist Texts list. Not opened.", new: true, lead: true}
   - title: "Charts and visual summaries"
     short: "Charts"
     id: visual
