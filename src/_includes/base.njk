@@ -5,6 +5,7 @@
 <span class="soon">{{ i.title }} <small>coming soon</small></span>
 {%- endif -%}
 {%- endmacro -%}
+{%- from "share.njk" import share -%}
 <!doctype html>
 <html lang="en" style="--field:2350px;--x:-125px;--y:-775px;--mx:-650px;--my:-900px;">
 <head>
@@ -26,12 +27,14 @@
 <link rel="stylesheet" href="{{ '/assets/archive.css' | url }}">
 <link rel="stylesheet" href="{{ '/assets/start.css' | url }}">
 <link rel="stylesheet" href="{{ '/assets/show.css' | url }}">
+<link rel="stylesheet" href="{{ '/assets/share.css' | url }}">
 {%- for c in extra_css %}
 <link rel="stylesheet" href="{{ c | url }}">
 {%- endfor %}
 <script src="{{ '/assets/menu.js' | url }}" defer></script>
 <script src="{{ '/assets/theme.js' | url }}" defer></script>
 <script src="{{ '/assets/passages.js' | url }}" defer></script>
+<script src="{{ '/assets/share.js' | url }}" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -74,6 +77,7 @@
 {{ entry(f, page) }}
 {%- endfor %}
 </div>
+{{ share(env.siteUrl + (page.url | url), (title + " — " + site.name) if title else site.name) }}
 <a href="#top">Back to the beginning ↑</a>
 </footer>
 </div>

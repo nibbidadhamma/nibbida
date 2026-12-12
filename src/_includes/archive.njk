@@ -37,7 +37,7 @@ plain: true
 <div class="shelf" id="shelf">
 {%- for b in collections.books %}
 {%- set fo = b.data.folder | folderInfo(archive.folders) %}
-<a class="bk" href="{{ b.url | url }}" data-slug="{{ b.fileSlug }}" aria-label="{{ b.data.title }}, by {{ b.data.author }}" data-folder="{{ b.data.folder }}" data-rec="{% if b.data.recommended %}1{% else %}0{% endif %}" data-coll="{% if b.data.collection %}1{% else %}0{% endif %}" data-authors="{{ b.data | authorKeys }}" data-topics="|{{ (b.data.topics or []) | join("|") }}|" data-search="{{ (b.data.title ~ ' ' ~ b.data.author ~ ' ' ~ (b.data.about or '') ~ ' ' ~ (b.data.items | itemText)) | plain }}">
+<a class="bk" href="{{ b.url | url }}" data-slug="{{ b.fileSlug }}" data-title="{{ b.data.title }}" aria-label="{{ b.data.title }}, by {{ b.data.author }}" data-folder="{{ b.data.folder }}" data-rec="{% if b.data.recommended %}1{% else %}0{% endif %}" data-coll="{% if b.data.collection %}1{% else %}0{% endif %}" data-authors="{{ b.data | authorKeys }}" data-topics="|{{ (b.data.topics or []) | join("|") }}|" data-search="{{ (b.data.title ~ ' ' ~ b.data.author ~ ' ' ~ (b.data.about or '') ~ ' ' ~ (b.data.items | itemText)) | plain }}">
 {{ cover(b.data.title, b.data.author, fo.tone, "", "", b.data.cover_image | coverFile, b.data.collection, b.data.shelf_label) }}
 <span class="fm">{% if b.data.collection %}Collection · {{ b.data.items | length }} books{% elif b.data.available %}{{ b.data.available }}{% elif b.data.unavailable and not (b.data | formatNames) %}Not offered here{% else %}{{ b.data | formatNames | replace(" · ", " · ") }}{% endif %}</span>
 </a>

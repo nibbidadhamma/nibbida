@@ -160,25 +160,31 @@
         go(1);
       }));
     }
-    var copy = button("Copy link", function () {
-      var url = location.origin + location.pathname + "#" + slug;
-      var done = function () {
-        copy.textContent = "Link copied";
-        setTimeout(function () {
-          copy.textContent = "Copy link";
-        }, 2000);
-      };
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(url).then(done, function () {
+    // Share points to the book's own page, which works without JavaScript and can have its own preview.
+    var sh = window.nibShare ? window.nibShare(bk.href, bk.getAttribute("data-title") + " — Dhamma-Dāna Archive") : null;
+    if (sh) {
+      nav.appendChild(sh);
+    } else {
+      var copy = button("Copy link", function () {
+        var url = location.origin + location.pathname + "#" + slug;
+        var done = function () {
+          copy.textContent = "Link copied";
+          setTimeout(function () {
+            copy.textContent = "Copy link";
+          }, 2000);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(done, function () {
+            fallback(url);
+            done();
+          });
+        } else {
           fallback(url);
           done();
-        });
-      } else {
-        fallback(url);
-        done();
-      }
-    }, "pc-btn pc-copy");
-    nav.appendChild(copy);
+        }
+      }, "pc-btn pc-copy");
+      nav.appendChild(copy);
+    }
     nav.appendChild(button("Close", closeCard, "pc-btn pc-close"));
     card.appendChild(nav);
     card.hidden = false;

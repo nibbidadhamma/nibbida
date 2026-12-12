@@ -1,0 +1,20 @@
+{#- Share button: a menu of plain links that works without JavaScript. src/assets/share.js
+    adds Copy link and Print, and opens the device's own share sheet where there is one.
+    The address uses env.siteUrl (see src/_data/env.js); the script uses the address in the browser. -#}
+{%- macro share(url, title) -%}
+{%- set u = url | urlencode -%}
+{%- set t = title | urlencode -%}
+<details class="share" data-url="{{ url }}" data-title="{{ title }}">
+<summary aria-label="Share this page"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 11v9h14v-9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Share</span></summary>
+<ul class="share-menu">
+<li><a href="mailto:?subject={{ t }}&amp;body={{ u }}">Email</a></li>
+<li><a href="https://wa.me/?text={{ t }}%20{{ u }}" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+<li><a href="https://t.me/share/url?url={{ u }}&amp;text={{ t }}" target="_blank" rel="noopener noreferrer">Telegram</a></li>
+<li><a href="https://www.facebook.com/sharer/sharer.php?u={{ u }}" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+<li><a href="https://x.com/intent/tweet?url={{ u }}&amp;text={{ t }}" target="_blank" rel="noopener noreferrer">X</a></li>
+<li><a href="fb-messenger://share/?link={{ u }}">Messenger</a></li>
+<li><a href="https://social-plugins.line.me/lineit/share?url={{ u }}" target="_blank" rel="noopener noreferrer">Line</a></li>
+<li><a href="https://bsky.app/intent/compose?text={{ t }}%20{{ u }}" target="_blank" rel="noopener noreferrer">Bluesky</a></li>
+</ul>
+</details>
+{%- endmacro -%}
