@@ -97,3 +97,16 @@
 .pick-tag{background:var(--accent);color:var(--bg)}
 .new-tag,.lead-tag{font:11px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:2px 7px;border:1px solid var(--secondary);color:var(--secondary)}
 .lead-tag{border-style:dashed}
+
+/* Phone: make the "Our own projects" strip compact (small picture beside the text, no long description). */
+@media(max-width:700px){
+.own-grid{gap:14px;margin-top:4px}
+.own-card{display:grid;grid-template-columns:92px 1fr;column-gap:14px;align-items:start}
+.own-card .proj-img{grid-row:1/4;grid-column:1}
+.own-card>*:not(.proj-img){grid-column:2}
+.own-card .tag{font-size:16px;margin:0 0 2px}
+.own-card h3{font-size:22px;margin:0 0 6px}
+.own-card p:not(.tag){display:none}
+.own-card a.btn{min-height:40px;padding:8px 12px;font-size:15px;justify-self:start}
+.own-strip{padding-top:22px;padding-bottom:22px}
+}
