@@ -37,7 +37,7 @@ groups:
           - {name: "A Buddhist View", url: "https://abuddhistview.com/", text: "Essays and reflections grounded in early Buddhist teachings and practice."}
       - title: "Pali texts & study tools (original language, dictionaries)"
         items:
-          - {name: "BuddhaNexus – Pāli", url: "https://buddhanexus.net/pli/", text: "Pāli text viewer with powerful parallel search across Pāli Nikāyas and Chinese Āgamas."}
+          - {name: "Dharmamitra Database (formerly BuddhaNexus)", url: "https://dharmamitra.org/db", text: "Explore parallel passages across Pāli, Sanskrit, Tibetan and Chinese Buddhist texts. BuddhaNexus now redirects here."}
           - {name: "Tipitaka.org", url: "https://www.tipitaka.org", text: "Online Pāli Canon in multiple scripts, with line-by-line text navigation."}
           - {name: "Digital Pāli Reader (web)", url: "https://www.digitalpalireader.online/_dprhtml/index.html", text: "Browser-based version of the classic DPR: instant word lookup and dictionary integration."}
           - {name: "Tipitaka Pali Reader", url: "https://americanmonk.org/tipitaka-pali-reader/", text: "Reader app with integrated dictionaries and search, designed for Pāli Canon study."}
