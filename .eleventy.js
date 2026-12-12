@@ -21,6 +21,15 @@ module.exports = function (eleventyConfig) {
   // Books hosted on this site are kept in src/archive/files and published at /archive/files/.
   eleventyConfig.addPassthroughCopy("src/archive/files");
 
+  // "/assets/site.css" -> "/assets/site.css?v=1a2b3c4d": the number changes when the file changes,
+  // so browsers fetch a style or script again after an update instead of using an old copy.
+  const crypto = require("crypto");
+  eleventyConfig.addFilter("v", (p) => {
+    const f = "src" + p;
+    if (!fs.existsSync(f)) return p;
+    return p + "?v=" + crypto.createHash("md5").update(fs.readFileSync(f)).digest("hex").slice(0, 8);
+  });
+
   // Inline Markdown (for example *italic*) inside data files.
   const inlineMd = new MarkdownIt({ html: false });
   eleventyConfig.addFilter("mdInline", (s) => inlineMd.renderInline(String(s)));
