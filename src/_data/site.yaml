@@ -21,7 +21,7 @@ resources:
     url: /resources/visa/
     ready: true
   - title: Digital Dhamma Resources
-    url: /links/
+    url: /resources/ddr/
     ready: true
 
 footer:

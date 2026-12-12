@@ -35,7 +35,7 @@ A short guide to applying for the Myanmar meditation visa, which allows a long s
 
 ## Digital Dhamma Resources (DDR)
 
-[Open the list]({{ '/links/' | url }})
+[Open the list]({{ '/resources/ddr/' | url }})
 
 A large, sortable list of Dhamma sites, publishers, tools and podcasts around the web, with a search box and groups for texts, study, talks and more.
 
