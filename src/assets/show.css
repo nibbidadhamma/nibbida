@@ -139,3 +139,7 @@
 .map-note{font:italic 16px EB,Georgia,serif;color:var(--secondary);text-align:center}
 .map-box a,.map-box a:hover{text-decoration:none;border:0}
 .m-lab{paint-order:stroke;stroke:var(--bg);stroke-width:6px;stroke-linejoin:round}
+.map-band{padding-top:18px;padding-bottom:8px}
+.map-band .ddr-map{margin-top:0}
+.map-band .ddr-map summary{display:inline-flex;border:1px solid var(--accent);padding:10px 18px;font-size:18px}
+.map-band .ddr-map[open] summary{background:var(--accent);color:var(--bg)}

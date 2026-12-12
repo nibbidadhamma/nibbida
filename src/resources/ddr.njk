@@ -17,6 +17,9 @@ intro: Dhamma sites, publishers, tools and podcasts.
 {%- if l.text %}<p>{{ l.text }}</p>{% endif %}
 </article>
 {%- endmacro -%}
+<section class="band map-band">
+<details class="ddr-map" id="ddr-map"><summary>Show the map of all sections</summary><div class="map-box" id="map-box"></div><p class="map-note">Each circle is a section; the size shows how many links it holds. Lines from our own projects show where they are signposted. Select a circle to go to that section.</p></details>
+</section>
 <section class="band own-strip" id="own">
 <h2>{{ links.own.title }}</h2>
 <p class="sub-intro">{{ links.own.intro }}</p>
@@ -49,7 +52,6 @@ intro: Dhamma sites, publishers, tools and podcasts.
 <label class="srch"><span>Search the links</span><input type="search" id="link-search" placeholder="Name, site or topic"></label>
 <div class="form-filter" role="group" aria-label="Show"><span class="ff-label">Show</span><button type="button" data-form="all" aria-pressed="true">All</button><button type="button" data-form="site" aria-pressed="false">Websites</button><button type="button" data-form="app" aria-pressed="false">Apps</button></div>
 <p class="count" id="link-count" aria-live="polite"></p>
-<details class="ddr-map" id="ddr-map"><summary>Show the map</summary><div class="map-box" id="map-box"></div><p class="map-note">Each circle is a section; the size shows how many links it holds. Lines from our own projects show where they are signposted. Select a circle to go to that section.</p></details>
 <nav class="jump" aria-label="Link groups">
 <a class="own-jump" href="#own">Our projects</a>
 {%- for g in links.groups %}
