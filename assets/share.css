@@ -1,4 +1,5 @@
-/* Share button (src/_includes/share.njk). The menu opens upward, over the page. */
+/* Share button (src/_includes/share.njk), at the top right of each page beside the title.
+   In an archive card it sits with the card's buttons and its menu opens upward. */
 .share{position:relative;display:inline-block}
 .share>summary{display:inline-flex;align-items:center;gap:7px;min-height:44px;font:15px EB,Georgia,serif;color:var(--accent);cursor:pointer;list-style:none}
 .share>summary::-webkit-details-marker{display:none}
@@ -8,11 +9,8 @@
 .share-menu{position:absolute;bottom:100%;right:0;z-index:20;margin:0 0 6px;padding:6px 0;list-style:none;min-width:190px;background:var(--bg);border:1px solid var(--accent);box-shadow:0 6px 24px rgba(0,0,0,.18)}
 .book-card .share-menu a,.share-menu a,.share-menu button{display:flex;align-items:center;width:100%;min-height:40px;padding:4px 18px;font:17px EB,Georgia,serif;color:var(--ink);background:none;border:0;text-decoration:none;text-align:left;cursor:pointer}
 .share-menu a:hover,.share-menu button:hover,.share-menu a:focus-visible,.share-menu button:focus-visible{background:var(--accent);color:var(--bg);text-decoration:none;outline:none}
-.footer .share{margin-left:auto}
-.footer .share+a{margin-left:0}
 @media(max-width:700px){
-  .footer .share{margin-left:0}
-  .share-menu{right:auto;left:0}
+  .book-card .share-menu{right:auto;left:0}
   .share-menu a,.share-menu button{min-height:44px}
 }
 @media print{.share,.card-nav{display:none!important}}
@@ -22,3 +20,15 @@
 .book-card .share>summary:hover span{text-decoration:none}
 .book-card .share{margin-left:auto}
 .book-card .share + .pc-close{margin-left:0}
+/* At the top right of the page, beside the title; the menu opens downward. */
+.page,.hero{position:relative}
+.share-top{position:absolute;top:56px;right:64px;z-index:5}
+.share-top>summary{font-size:18px}
+.share-top>summary svg{width:19px;height:19px}
+.share-top .share-menu{top:100%;bottom:auto;margin:4px 0 0}
+.share-top+.eyebrow,.share-top+h1{padding-right:110px}
+.hero>.share-top{top:28px;right:48px}
+@media(max-width:700px){
+  .share-top{top:18px;right:18px}
+  .hero>.share-top{top:14px;right:18px}
+}
