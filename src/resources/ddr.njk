@@ -7,6 +7,7 @@ kicker: Digital Dhamma Resources
 headline: Good places to<br>read and listen
 intro: Dhamma sites, publishers, tools and podcasts.
 ---
+{% from "frame.njk" import frame %}
 {%- macro card(l) -%}
 <article class="link-card">
 <h3><a href="{{ l.url }}">{{ l.name }} <span aria-hidden="true">↗</span></a></h3>
@@ -15,8 +16,23 @@ intro: Dhamma sites, publishers, tools and podcasts.
 {%- if l.text %}<p>{{ l.text }}</p>{% endif %}
 </article>
 {%- endmacro -%}
-<section class="band">
-<p class="lead-note">If you’re looking for places to meditate, you might want to visit the <a href="{{ '/resources/map/' | url }}">Meditation Map of the Dhamma</a>. If you’re looking for books to download easily, you can visit the <a href="{{ '/resources/archive/' | url }}">Dhamma-Dāna Archive</a>. A lot of different Pali related links are also available in the <a href="{{ '/resources/pali/' | url }}">Pali Resource Guide</a>.</p>
+<section class="band own-strip" id="own">
+<h2>{{ links.own.title }}</h2>
+<p class="sub-intro">{{ links.own.intro }}</p>
+<div class="own-grid">
+{%- for u in links.own.urls %}{% for p in projects.projects %}{% if p.url == u %}
+<article class="proj own-card">
+<a class="proj-img" href="{{ p.url | url }}" tabindex="-1" aria-hidden="true">{{ frame(('/assets/images/' ~ p.image), p.alt, 1200, 675, 'wide') }}</a>
+<p class="tag">{{ p.tagline }}</p>
+<h3>{{ p.title }}</h3>
+<p>{{ p.text | mdInline | safe }}</p>
+<a class="btn local" href="{{ p.url | url }}">{{ p.link or "Open" }}</a>
+</article>
+{%- endif %}{% endfor %}{% endfor %}
+</div>
+</section>
+<section class="band own-then">
+<p class="lead-note">{{ links.own.then }}</p>
 <p class="lead-note credit">{{ links.credit | mdInline | safe }}</p>
 </section>
 <section class="band link-start" id="start">
@@ -32,6 +48,7 @@ intro: Dhamma sites, publishers, tools and podcasts.
 <label class="srch"><span>Search the links</span><input type="search" id="link-search" placeholder="Name, site or topic"></label>
 <p class="count" id="link-count" aria-live="polite"></p>
 <nav class="jump" aria-label="Link groups">
+<a class="own-jump" href="#own">Our projects</a>
 {%- for g in links.groups %}
 <a href="#{{ g.id }}">{{ g.short or g.title }}</a>
 {%- endfor %}
@@ -41,6 +58,7 @@ intro: Dhamma sites, publishers, tools and podcasts.
 <section class="band link-group" id="{{ g.id }}">
 <h2>{{ g.title }}</h2>
 {%- if g.intro %}<p class="sub-intro">{{ g.intro }}</p>{% endif %}
+{%- if g.signpost %}<p class="signpost">{{ g.signpost.text }} <a href="{{ g.signpost.url | url }}">{{ g.signpost.label }} →</a></p>{% endif %}
 {%- if g.items %}
 <div class="link-grid">
 {%- for l in g.items %}
@@ -52,6 +70,7 @@ intro: Dhamma sites, publishers, tools and podcasts.
 <div class="link-sub">
 <h3 class="sub-title">{% if s.url %}<a href="{{ s.url }}">{{ s.title }} <span aria-hidden="true">↗</span></a>{% else %}{{ s.title }}{% endif %}</h3>
 {%- if s.intro %}<p class="sub-intro">{{ s.intro }}</p>{% endif %}
+{%- if s.signpost %}<p class="signpost">{{ s.signpost.text }} <a href="{{ s.signpost.url | url }}">{{ s.signpost.label }} →</a></p>{% endif %}
 <div class="link-grid">
 {%- for l in s.items %}
 {{ card(l) }}

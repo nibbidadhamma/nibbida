@@ -1,6 +1,12 @@
 # Links page. Add a link by copying one line of an "items" list. Each line: {name, url, text}.
 # A link that needs a Google account gets ", google: true" and is kept in the "Needs a Google account" group.
 # Credit shown at the top of the page (Markdown).
+# Our own projects, shown as a strip at the top. Each address must match a project in projects.yaml.
+own:
+  title: "Our own projects"
+  intro: "Three guides made here, offered freely."
+  then: "Beyond our own projects, here are good resources found elsewhere."
+  urls: [/resources/pali/, /resources/archive/, /resources/map/]
 credit: "Most of the links below come from *Online Dhamma Resources*, a list compiled by Kusalacāra Bhikkhu for the [Early Buddhist Obsidian Vault](https://github.com/dhamma-vinaya-connections/early-buddhist-connections/releases). Many thanks to him for sharing it."
 recommended:
   title: "Start here"
@@ -36,6 +42,7 @@ groups:
           - {name: "Buddha Dust", url: "https://buddhadust.net/backmatter/indexes/sutta/sutta_toc.htm", text: "Extensive index pointing to sutta translations across several websites and collections."}
           - {name: "A Buddhist View", url: "https://abuddhistview.com/", text: "Essays and reflections grounded in early Buddhist teachings and practice."}
       - title: "Pali texts & study tools (original language, dictionaries)"
+        signpost: {text: "To learn Pali, start with our own", label: "Pali Resource Guide", url: /resources/pali/}
         items:
           - {name: "Dharmamitra Database (formerly BuddhaNexus)", url: "https://dharmamitra.org/db", text: "Explore parallel passages across Pāli, Sanskrit, Tibetan and Chinese Buddhist texts. BuddhaNexus now redirects here."}
           - {name: "Tipitaka.org", url: "https://www.tipitaka.org", text: "Online Pāli Canon in multiple scripts, with line-by-line text navigation."}
@@ -112,6 +119,7 @@ groups:
       - {name: "Palikanon.com", url: "https://www.palikanon.com/", text: "German and English collection of Buddhist texts, dictionaries, and meditation manuals."}
       - {name: "Words of the Buddha", url: "https://www.wordsofthebuddha.org/", text: "Side-by-side Pāli-English corpus with contextual tooltips and notes."}
   - title: "Publishers, magazines & monasteries (books and articles)"
+    signpost: {text: "Looking for free books to read or download? Start with our own", label: "Dhamma-Dāna Archive", url: /resources/archive/}
     short: "Publishers"
     id: publishers
     items:
@@ -124,6 +132,7 @@ groups:
       - {name: "Ashintejaniya.org", url: "https://ashintejaniya.org/", text: "Home of Sayadaw U Tejaniya, with books available in many languages."}
       - {name: "Aim Well", url: "https://aimwell.org/", text: "Books and Buddhist information by Bhikkhu Pesala."}
   - title: "Podcasts & talks (listening to teachers)"
+    signpost: {text: "Looking for a place to practice? See our own", label: "Meditation Map of the Dhamma", url: /resources/map/}
     short: "Talks"
     id: podcasts
     items:

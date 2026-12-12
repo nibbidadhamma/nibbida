@@ -69,3 +69,16 @@
 .link-start[hidden]{display:none}
 .g-tag{display:inline-block;font:12px Arial,sans-serif!important;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)!important;border:1px solid var(--accent);padding:3px 8px;margin:0 0 10px!important}
 .link-start{background:var(--bg)}
+
+/* Our own projects: a featured strip at the top of the Digital Dhamma Resources page. */
+.own-strip{background:color-mix(in srgb,var(--accent) 7%,var(--bg));border-top:2px solid var(--accent)}
+.own-strip h2{margin-bottom:8px}
+.own-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 36px;margin-top:8px}
+.own-card .tag{font:italic 18px/1.35 EB,Georgia,serif;color:var(--accent);margin:0 0 6px}
+.own-card h3{font-size:28px;margin:0 0 10px}
+.own-card p:not(.tag){font-size:19px;line-height:1.5;color:var(--secondary);margin:0 0 16px}
+.own-then{border-top:0;padding-top:34px;padding-bottom:6px}
+.jump .own-jump{font-weight:bold}
+.signpost{font:italic 19px/1.45 EB,Georgia,serif;color:var(--secondary);margin:0 0 22px}
+.signpost a{white-space:nowrap}
+@media(max-width:900px){.own-grid{grid-template-columns:1fr;gap:34px}}
