@@ -110,3 +110,32 @@
 .own-card a.btn{min-height:40px;padding:8px 12px;font-size:15px;justify-self:start}
 .own-strip{padding-top:22px;padding-bottom:22px}
 }
+
+/* Shelf layout: each section is a row on a shelf, scrolled sideways. */
+.link-group .link-grid{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 2px 26px;margin-top:6px;-webkit-overflow-scrolling:touch;position:relative;border-bottom:10px solid color-mix(in srgb,var(--accent) 22%,var(--bg));box-shadow:0 8px 8px -8px color-mix(in srgb,var(--ink) 35%,transparent)}
+.link-group .link-card{flex:0 0 280px;scroll-snap-align:start;border:1px solid var(--line);border-top:3px solid var(--accent);padding:16px 16px 18px;background:color-mix(in srgb,var(--bg) 92%,var(--ink))}
+.link-group .link-card h3{font-size:22px}
+.link-group .link-card p:last-child{font-size:17px}
+.shelf-hint{font:italic 16px EB,Georgia,serif;color:var(--secondary);margin:6px 0 0}
+@media(max-width:700px){.link-group .link-card{flex-basis:78vw}}
+.link-start .link-grid{display:flex;gap:22px;overflow-x:auto;padding-bottom:20px}
+.link-start .link-card{flex:0 0 280px}
+
+/* Overview map. */
+.ddr-map{margin-top:18px}
+.ddr-map summary{font:17px EB,Georgia,serif;color:var(--accent);cursor:pointer;min-height:44px;display:flex;align-items:center}
+.map-box svg{width:100%;max-width:760px;display:block;margin:0 auto}
+.m-hub{stroke:var(--line);stroke-width:1.5}
+.m-own{stroke:var(--accent);stroke-width:2;stroke-dasharray:6 5}
+.m-center{fill:var(--accent)}
+.m-ctext{fill:var(--bg);font:bold 22px Arial,sans-serif;text-anchor:middle}
+.m-node circle{fill:color-mix(in srgb,var(--accent) 16%,var(--bg));stroke:var(--accent);stroke-width:2}
+.m-node:hover circle,.m-node:focus circle{fill:var(--accent)}
+.m-node:hover .m-num{fill:var(--bg)}
+.m-num{fill:var(--ink);font:bold 20px Arial,sans-serif;text-anchor:middle;pointer-events:none}
+.m-lab{fill:var(--ink);font:26px EB,Georgia,serif;text-anchor:middle}
+.m-small{font-size:21px;fill:var(--accent)}
+.m-own-node rect{fill:var(--accent)}
+.map-note{font:italic 16px EB,Georgia,serif;color:var(--secondary);text-align:center}
+.map-box a,.map-box a:hover{text-decoration:none;border:0}
+.m-lab{paint-order:stroke;stroke:var(--bg);stroke-width:6px;stroke-linejoin:round}

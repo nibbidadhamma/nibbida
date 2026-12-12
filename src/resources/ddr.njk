@@ -22,7 +22,7 @@ intro: Dhamma sites, publishers, tools and podcasts.
 <p class="sub-intro">{{ links.own.intro }}</p>
 <div class="own-grid">
 {%- for u in links.own.urls %}{% for p in projects.projects %}{% if p.url == u %}
-<article class="proj own-card">
+<article class="proj own-card" data-own="{{ p.url }}" data-title="{{ p.title }}">
 <a class="proj-img" href="{{ p.url | url }}" tabindex="-1" aria-hidden="true">{{ frame(('/assets/images/' ~ p.image), p.alt, 1200, 675, 'wide') }}</a>
 <p class="tag">{{ p.tagline }}</p>
 <h3>{{ p.title }}</h3>
@@ -49,6 +49,7 @@ intro: Dhamma sites, publishers, tools and podcasts.
 <label class="srch"><span>Search the links</span><input type="search" id="link-search" placeholder="Name, site or topic"></label>
 <div class="form-filter" role="group" aria-label="Show"><span class="ff-label">Show</span><button type="button" data-form="all" aria-pressed="true">All</button><button type="button" data-form="site" aria-pressed="false">Websites</button><button type="button" data-form="app" aria-pressed="false">Apps</button></div>
 <p class="count" id="link-count" aria-live="polite"></p>
+<details class="ddr-map" id="ddr-map"><summary>Show the map</summary><div class="map-box" id="map-box"></div><p class="map-note">Each circle is a section; the size shows how many links it holds. Lines from our own projects show where they are signposted. Select a circle to go to that section.</p></details>
 <nav class="jump" aria-label="Link groups">
 <a class="own-jump" href="#own">Our projects</a>
 {%- for g in links.groups %}
@@ -57,7 +58,7 @@ intro: Dhamma sites, publishers, tools and podcasts.
 </nav>
 </section>
 {%- for g in links.groups %}
-<section class="band link-group" id="{{ g.id }}">
+<section class="band link-group" id="{{ g.id }}" data-short="{{ g.short or g.title }}"{% if g.signposts %} data-own-links="{% for sp in g.signposts %}{{ sp.url }}{% if not loop.last %} {% endif %}{% endfor %}"{% endif %}>
 <h2>{{ g.title }}</h2>
 {%- if g.intro %}<p class="sub-intro">{{ g.intro }}</p>{% endif %}
 {%- for sp in g.signposts %}
@@ -72,3 +73,4 @@ intro: Dhamma sites, publishers, tools and podcasts.
 {%- endfor %}
 <p class="none band" id="link-none" hidden>No links match.</p>
 <script src="{{ '/assets/links.js' | v | url }}" defer></script>
+<script src="{{ '/assets/ddr-map.js' | v | url }}" defer></script>
