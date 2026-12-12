@@ -3,6 +3,10 @@ title: "Mae Chee Kaew: Her Journey to Spiritual Awakening & Enlightenment"
 author: "Bhikkhu Sīlaratano"
 folder: various
 language: English
+other_languages:
+  list: ["Chinese", "Portuguese", "Sinhala", "Spanish", "Vietnamese"]
+  at: "forestdhamma.org"
+  url: "https://forestdhamma.org/"
 cover_image: /assets/covers/mae-chee-kaew.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
 formats:

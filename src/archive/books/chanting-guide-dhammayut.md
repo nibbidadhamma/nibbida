@@ -2,7 +2,7 @@
 title: "A Chanting Guide: Pāli Passages with English Translations Drawn from the Pāli Canon"
 author: "The Dhammayut Order in the United States of America"
 folder: chanting
-language: English
+language: Pali and English
 cover_image: /assets/covers/chanting-guide-dhammayut.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
 formats:

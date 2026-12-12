@@ -23,6 +23,7 @@
 <dl>
 <dt>Folder</dt><dd>{{ fo.title }}</dd>
 <dt>Language</dt><dd>{{ d.language or "English" }}</dd>
+{% if d.other_languages %}<dt>Other languages</dt><dd>{{ d.other_languages.list | join(", ") }}, at <a href="{{ d.other_languages.url }}">{{ d.other_languages.at }}</a></dd>{% endif %}
 {% if d.collection %}<dt>Books</dt><dd>{{ d.items | length }}</dd>{% else %}<dt>Formats</dt><dd>{% if d.available %}{{ d.available }}{% elif d | formatNames %}{{ d | formatNames | replace(" · ", ", ") }}{% else %}None offered here{% endif %}</dd>{% endif %}
 {% if d.source %}<dt>Source</dt><dd>{% if d.source_url %}<a href="{{ d.source_url }}">{{ d.source }}</a>{% else %}{{ d.source }}{% endif %}</dd>{% endif %}
 {% if d.terms %}<dt>Terms</dt><dd>{{ d.terms }}</dd>{% endif %}
@@ -55,6 +56,8 @@
 {% if it.author %}<p class="by">{{ it.author }}</p>{% endif %}
 {%- if it.summary %}{% for para in it.summary | trim | split("\n\n") %}<p class="summary">{{ para | para | safe }}</p>{% endfor %}{% endif %}
 {% if it.about %}<p class="it-about">{{ it.about }}</p>{% endif %}
+{% if it.language %}<p class="it-about">Language: {{ it.language }}</p>{% endif %}
+{% if it.other_languages %}<p class="it-about">Other languages: {{ it.other_languages.list | join(", ") }}, at <a href="{{ it.other_languages.url }}">{{ it.other_languages.at }}</a></p>{% endif %}
 {% if it.terms %}<p class="note-line">{{ it.terms }}</p>{% endif %}
 {% if it.hosting_note and (it | bookButtons | first).local %}<p class="note-line">{{ it.hosting_note }}</p>{% endif %}
 {% if bl.length %}{{ buttons(bl) }}{% endif %}

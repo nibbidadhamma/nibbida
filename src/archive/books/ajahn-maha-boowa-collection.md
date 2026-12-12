@@ -10,6 +10,10 @@ source: "Forest Dhamma Books"
 source_url: "https://forestdhamma.org/"
 items:
 - title: "Venerable Ācariya Mun Bhūridatta Thera: A Spiritual Biography"
+  other_languages:
+    list: ["Chinese", "Indonesian", "Portuguese", "Sinhala", "Thai", "Vietnamese"]
+    at: "forestdhamma.org"
+    url: "https://forestdhamma.org/"
   summary: |
     A biography of Venerable Ācariya Mun Bhūridatta Thera, the meditation master of the Thai forest tradition, written by his disciple Ācariya Mahā Boowa Ñāṇasampanno and translated from the Thai by Bhikkhu Dick Sīlaratano. The translator’s introduction explains that Ācariya Mun left no written record of his own, and that this biography, compiled some twenty years after his death, is the main source through which his life and teachings became widely known in Thailand.
 
@@ -42,6 +46,10 @@ items:
   cover_image: /assets/covers/ajahn-maha-boowa-02.webp
   csv_row: 382
 - title: "Samaṇa"
+  other_languages:
+    list: ["Chinese"]
+    at: "forestdhamma.org"
+    url: "https://forestdhamma.org/"
   author: "Dick Silaratano"
   summary: |
     A memorial book for Luangta Mahā Boowa Ñāṇasampanno (1913–2011), published by Forest Dhamma Books in 2011. It collects passages from his spoken discourses, adapted for the most part from Ajaan Ṭhānissaro’s translations in A Life of Inner Quality, Straight From the Heart and Things As They Are.
@@ -73,6 +81,10 @@ items:
   cover_image: /assets/covers/ajahn-maha-boowa-04.webp
   csv_row: 380
 - title: "Wisdom Develops Samādhi"
+  other_languages:
+    list: ["Portuguese", "Vietnamese"]
+    at: "forestdhamma.org"
+    url: "https://forestdhamma.org/"
   summary: |
     A guide to meditation written by Ācariya Mahā Boowa Ñāṇasampanno, one of the few books he wrote himself, translated by Ācariya Paññāvaḍḍho. The translator’s introduction (2003) describes how the author trained for years under Ācariya Mun and later founded Baan Taad Forest Monastery.
 
@@ -89,6 +101,10 @@ items:
   cover_image: /assets/covers/ajahn-maha-boowa-05.webp
   csv_row: 383
 - title: "Paṭipadā: Venerable Ācariya Mun’s Path of Practice"
+  other_languages:
+    list: ["Chinese", "Vietnamese"]
+    at: "forestdhamma.org"
+    url: "https://forestdhamma.org/"
   summary: |
     A companion volume to the biography of Ācariya Mun, written by Ajaan Mahā Boowa Ñāṇasampanno and translated by Ācariya Paññāvaḍḍho. The translator’s introduction (1995) describes it as an account of the dhutanga kammaṭṭhāna practices of Ajaan Mun and of what the author himself learned and went through during his years with him.
 
@@ -105,6 +121,10 @@ items:
   cover_image: /assets/covers/ajahn-maha-boowa-06.webp
   csv_row: 385
 - title: "Arahattamagga • Arahattaphala: The Path to Arahantship"
+  other_languages:
+    list: ["Chinese", "French", "Indonesian", "Portuguese", "Spanish"]
+    at: "forestdhamma.org"
+    url: "https://forestdhamma.org/"
   author: "Ajahn Mahā Boowa"
   summary: |
     A compilation of Ācariya Mahā Boowa Ñāṇasampanno’s Dhamma talks about his own path of practice, translated from the Thai by Bhikkhu Dick Sīlaratano and published by Forest Dhamma Books. It is in three parts: “Arahattamagga—The Direct Route to the End of All Suffering,” on the development of his meditation practice; “Arahattaphala—Shedding Tears in Amazement with Dhamma”; and “Arahattapatta—How Can an Arahant Shed Tears?”
@@ -120,6 +140,10 @@ items:
   cover_image: /assets/covers/ajahn-maha-boowa-07.webp
   csv_row: 379
 - title: "Venerable Ajaan Khao Analayo: A True Spiritual Warrior"
+  other_languages:
+    list: ["Chinese", "Indonesian", "Thai"]
+    at: "forestdhamma.org"
+    url: "https://forestdhamma.org/"
   author: "Ajahn Mahā Boowa"
   summary: |
     A biography of Venerable Ajaan Khao Anālayo (1888–1983), a disciple of Ajaan Mun, written by Ajaan Mahā Boowa Ñāṇasampanno and translated by Ajaan Paññāvaḍḍho (Forest Dhamma, 2006). The book is arranged after the three walking-meditation paths Ajaan Khao had laid out in the forest, one each for homage to the Buddha, the Dhamma and the Sangha.

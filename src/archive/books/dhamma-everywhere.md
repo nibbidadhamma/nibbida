@@ -3,6 +3,10 @@ title: 'Dhamma Everywhere: Welcoming Each Moment with Awareness + Wisdom'
 author: Sayadaw U Tejaniya
 folder: various
 language: English
+other_languages:
+  list: ["Chinese", "Dutch", "German", "Russian"]
+  at: "ashintejaniya.org"
+  url: "https://ashintejaniya.org/books-dhamma-everywhere"
 recommended: true
 cover_image: /assets/covers/dhamma-everywhere.webp
 cover_credit: "Cover design, layout and photography Hor Tuck Loon. Shown as a small thumbnail."

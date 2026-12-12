@@ -11,6 +11,10 @@ source_url: "https://www.ashintejaniya.org"
 terms: "The books allow photocopies for one’s own use or to give away. Hosting a copy here needs his permission first."
 items:
 - title: "Awareness Alone Is Not Enough: Questions & Answers with Ashin Tejaniya"
+  other_languages:
+    list: ["Chinese", "Czech", "Polish"]
+    at: "ashintejaniya.org"
+    url: "https://ashintejaniya.org/books-awareness-is-not-enough"
   summary: |
     Questions and answers with Sayadaw U Tejaniya (Ashin Tejaniya) on mindfulness meditation, produced for meditators at the Shwe Oo Min Meditation Centre in Myanmar; this is the second, revised edition (2010). The note to the reader explains that it is a sequel to Don’t Look Down on the Defilements, put in question-and-answer form because that is how he teaches, using recorded Dhamma discussions and personal notes that he checked in draft. It offers practical hints and advice rather than a complete account of meditation, and cannot replace a teacher’s guidance.
 
@@ -26,6 +30,10 @@ items:
   cover_image: /assets/covers/sayadaw-u-tejaniya-01.webp
   csv_row: 482
 - title: "Dhamma Everywhere: Welcoming Each Moment with Awareness+Wisdom"
+  other_languages:
+    list: ["Chinese", "Dutch", "German", "Russian"]
+    at: "ashintejaniya.org"
+    url: "https://ashintejaniya.org/books-dhamma-everywhere"
   summary: |
     Teachings of Sayadaw U Tejaniya (Ashin Tejaniya) on mindfulness meditation, collected in 2011 for meditators at the Shwe Oo Min Dhamma Sukha Tawya Meditation Center in Yangon. The note to the reader explains that it draws on translations from Burmese—the little blue book on the right attitude for meditation and selections from Dhamma discussions and morning reminders—together with transcriptions of reminders given in English, and that some words are used in his own way, explained in “A Note on Words.”
 
@@ -41,6 +49,10 @@ items:
   cover_image: /assets/covers/sayadaw-u-tejaniya-02.webp
   csv_row: 484
 - title: "Don’t Look Down on the Defilements, They Will Laugh at You"
+  other_languages:
+    list: ["Chinese", "Czech", "Dutch", "German", "Italian", "Japanese", "Polish", "Portuguese", "Russian", "Spanish", "Swedish", "Vietnamese"]
+    at: "ashintejaniya.org"
+    url: "https://ashintejaniya.org/books-dont-look-down-on-the-defilements"
   summary: |
     Sayadaw U Tejaniya’s (Ashin Tejaniya’s) first book on his approach to mindfulness meditation, first printed in 2006 for meditators at the Shwe Oo Min Dhamma Sukha Tawya center in Yangon; this is the revised edition of September 2011, published for free distribution in Malaysia. The note to the reader, from the interpreter, ghostwriter and editors, says it is not a complete or systematic description of a method but shares practical aspects of the approach, and explains how words such as “awareness,” “mindfulness” and “wisdom” are used.
 
@@ -67,6 +79,10 @@ items:
   cover_image: /assets/covers/sayadaw-u-tejaniya-04.webp
   csv_row: 483
 - title: "What Is the Right Attitude for Meditation?"
+  other_languages:
+    list: ["Chinese", "Czech", "Dutch", "French", "German", "Hebrew", "Indonesian", "Italian", "Japanese", "Polish", "Spanish"]
+    at: "ashintejaniya.org"
+    url: "https://ashintejaniya.org/books-right-attitude"
   summary: |
     A short illustrated booklet by Sayadaw U Tejaniya (Ashin Tejaniya) on the attitude to bring to meditation, set out in brief sayings, one or two to a page. It describes meditating as acknowledging and observing whatever happens, pleasant or unpleasant, in a relaxed way, and waiting patiently with awareness and understanding, rather than trying to experience something one has read or heard about.
 

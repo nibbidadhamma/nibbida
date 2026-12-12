@@ -3,6 +3,10 @@ title: 'Uncommon Wisdom: Life and Teachings of Ajaan Paññāvaddho'
 author: Ajaan Dick Sīlaratano
 folder: various
 language: English
+other_languages:
+  list: ["Italian", "Sinhala", "Spanish", "Thai"]
+  at: "forestdhamma.org"
+  url: "https://forestdhamma.org/"
 recommended: true
 cover_image: /assets/covers/uncommon-wisdom.webp
 cover_credit: "Forest Dhamma Monastery. Shown as a small thumbnail."
