@@ -143,3 +143,15 @@
 .map-band .ddr-map{margin-top:0}
 .map-band .ddr-map summary{display:inline-flex;border:1px solid var(--accent);padding:10px 18px;font-size:18px}
 .map-band .ddr-map[open] summary{background:var(--accent);color:var(--bg)}
+
+/* Constellation. */
+.map-box{position:relative;margin-top:14px}
+.map-box canvas{width:100%;display:block;border-radius:6px;touch-action:manipulation}
+.c-tip{position:absolute;transform:translate(-50%,-100%);background:#fff1cf;color:#241b16;font:15px EB,Georgia,serif;padding:4px 10px;border-radius:3px;pointer-events:none;white-space:nowrap;max-width:90%;overflow:hidden;text-overflow:ellipsis}
+.c-panel{background:#14110f;color:#f2e6d0;border-radius:6px;padding:14px 18px;margin-top:8px;min-height:64px}
+.c-panel p{margin:0 0 4px}
+.c-hint{font:italic 17px EB,Georgia,serif;opacity:.75}
+.c-name{font:22px EB,Georgia,serif}.c-meta{font:13px Arial,sans-serif;letter-spacing:.06em;color:#d6aa6e}.c-text{font:17px/1.4 EB,Georgia,serif;opacity:.9}
+.c-panel a.c-open{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;border:1px solid #d6aa6e;color:#ffe3a8;padding:8px 16px;text-decoration:none;font:16px Arial,sans-serif}
+.c-panel a.c-open:hover{background:#d6aa6e;color:#14110f}
+.map-note{max-width:none}
