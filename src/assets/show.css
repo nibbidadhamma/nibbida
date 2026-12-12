@@ -82,3 +82,6 @@
 .signpost{font:italic 19px/1.45 EB,Georgia,serif;color:var(--secondary);margin:0 0 22px}
 .signpost a{white-space:nowrap}
 @media(max-width:900px){.own-grid{grid-template-columns:1fr;gap:34px}}
+.own-card a.btn{display:inline-flex;align-items:center;min-height:44px;border:1px solid var(--accent);color:var(--accent);font:16px/1.2 Arial,sans-serif;padding:11px 16px;text-decoration:none}
+.own-card a.btn::after{content:"\00a0\2197"}
+.own-card a.btn:hover{background:var(--accent);color:var(--bg)}
