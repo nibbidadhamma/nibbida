@@ -7,6 +7,7 @@ plain: true
 {% set fo = folder | folderInfo(archive.folders) %}
 {% set me = (collections.books | byUrl(page.url)).data %}
 <div class="page book-page">
+{% from "share.njk" import share %}{{ share(env.siteUrl + (page.url | url), (title + " — " + site.name) if title else site.name, "share-top") }}
 <p class="eyebrow"><a href="{{ '/resources/archive/' | url }}">Dhamma-Dāna Archive</a></p>
 {% if sample %}<p class="sample">SAMPLE ENTRY — not a real book. Delete before publishing.</p>{% endif %}
 <h1>{{ title }}</h1>

@@ -5,7 +5,6 @@
 <span class="soon">{{ i.title }} <small>coming soon</small></span>
 {%- endif -%}
 {%- endmacro -%}
-{%- from "share.njk" import share -%}
 <!doctype html>
 <html lang="en" style="--field:2350px;--x:-125px;--y:-775px;--mx:-650px;--my:-900px;">
 <head>
@@ -93,7 +92,6 @@
 {{ entry(f, page) }}
 {%- endfor %}
 </div>
-{{ share(env.siteUrl + (page.url | url), (title + " — " + site.name) if title else site.name) }}
 <a href="#top">Back to the beginning ↑</a>
 </footer>
 </div>

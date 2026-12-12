@@ -83,6 +83,7 @@
     var first = document.querySelector("details.share");
     if (!first) return null;
     var d = first.cloneNode(true);
+    d.classList.remove("share-top");
     d.open = false;
     d.setAttribute("data-url", url);
     d.setAttribute("data-title", title);

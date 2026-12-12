@@ -317,7 +317,7 @@ Jayadhamma confirmed the hosting list on 11 December 2026. The 51 files in group
 
 ## Share button (12 December 2026)
 
-Every page has a small “Share” button in the footer, next to “Back to the beginning”. On phones and other devices with a share sheet it opens the device’s own sheet. Elsewhere it opens a menu: Copy link, Email, WhatsApp, Telegram, Facebook, X, Messenger (phones only; it opens the app), Line, Bluesky, Print.
+Every page has a “Share” button at the top right, beside the title (moved there from the footer on 12 December 2026, at Jayadhamma’s choice, as icon and word without a frame). On phones and other devices with a share sheet it opens the device’s own sheet. Elsewhere it opens a menu: Copy link, Email, WhatsApp, Telegram, Facebook, X, Messenger (phones only; it opens the app), Line, Bluesky, Print.
 
 - Files: `src/_includes/share.njk` (the menu as plain links), `src/assets/share.js` and `src/assets/share.css`. No outside scripts and no counting; nothing is sent anywhere until a visitor picks a link.
 - Without JavaScript the menu still opens and its links work; Copy link and Print need JavaScript and are left out.

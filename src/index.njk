@@ -5,6 +5,7 @@ permalink: /
 {% from "frame.njk" import frame %}
 {#- Start page. The letter and the pictures come from the old nibbida.com start page, with the text rewritten in a more formal publisher voice. -#}
 <section class="hero start-hero">
+{% from "share.njk" import share %}{{ share(env.siteUrl + (page.url | url), (title + " — " + site.name) if title else site.name, "share-top") }}
 <h1>There is a crack in everything,<br>that’s how the light gets in.</h1>
 <p class="intro">– Leonard Cohen</p>
 </section>
