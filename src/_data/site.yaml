@@ -20,13 +20,13 @@ resources:
   - title: Myanmar Meditation Visa guide
     url: /resources/visa/
     ready: true
+  - title: Digital Dhamma Resources
+    url: /links/
+    ready: true
 
 footer:
   - title: Audio
     url: /audio/
-    ready: true
-  - title: Links
-    url: /links/
     ready: true
   - title: Donate
     url: /donate/
