@@ -314,3 +314,22 @@ Jayadhamma confirmed the hosting list on 11 December 2026. The 51 files in group
 - The Book of the Discipline keeps its hosted EPUB; the MOBI entry was dropped (no copy).
 - The Practice Which Leads to Nibbāna (public domain) was missed in the hosting copy; its PDF still has to be added to src/archive/files.
 - Later the same day the user decided: Life of the Buddha and Dhamma Reflections fall under the host-all-BPS decision (BPS hosting_note), and Ānandajoti’s permission covers Pure Inspiration, which he compiled.
+
+## Share button (12 December 2026)
+
+Every page has a small “Share” button in the footer, next to “Back to the beginning”. On phones and other devices with a share sheet it opens the device’s own sheet. Elsewhere it opens a menu: Copy link, Email, WhatsApp, Telegram, Facebook, X, Messenger (phones only; it opens the app), Line, Bluesky, Print.
+
+- Files: `src/_includes/share.njk` (the menu as plain links), `src/assets/share.js` and `src/assets/share.css`. No outside scripts and no counting; nothing is sent anywhere until a visitor picks a link.
+- Without JavaScript the menu still opens and its links work; Copy link and Print need JavaScript and are left out.
+- In the archive, an open card has a Share button in place of “Copy link”. It shares the book’s own page (`/resources/archive/<book>/`), not the download and not the `#book` link on the archive page, because the book’s own page works without JavaScript and can have its own preview picture later. Print is left out there, because it would print the whole archive page.
+- The links in the page carry the full address. Test builds (`NOINDEX=1`) use `https://nibbidadhamma.github.io`, other builds `https://nibbida.com`; `SITE_URL` overrides both (`src/_data/env.js`). With JavaScript the button always uses the address in the browser.
+
+## Share previews (12 December 2026)
+
+When a page is shared, apps show a picture, a title and a short description (Open Graph tags, in `src/_includes/base.njk`). Jayadhamma chose the designs on 12 December 2026.
+
+- **Pages:** the name NIBBIDĀ, the small section line (“Resources”) and the page title on the light labyrinth card, with the labyrinth low on the right (version “4d”). A page title always stays on one line: it shrinks to fit, down to 40 px. The description under it is the page’s `description` line.
+- **Book pages:** the cover (or the drawn cover, or a collection’s spines) beside the title and author. Book titles may wrap. Title: “Title — Author” (a collection: its title only). Description: the first sentence of the book’s summary, at most about 200 characters; otherwise its `about`.
+- **Start page:** the emblem, NIBBIDĀ and the tagline.
+- The pictures are `src/assets/previews/<page>.jpg` (1200 × 630), made by `tools/make-previews.js` from the built site with the template `tools/preview-card.html`. They are not made automatically: after changing a page title, a book, or a cover, run `npx eleventy && node tools/make-previews.js && npx eleventy` (needs Playwright). `node tools/make-previews.js about` remakes only one. A page without its own picture uses `home.jpg`.
+- Full addresses come from `env.siteUrl`, as for the Share button: the test site uses nibbidadhamma.github.io/nibbida, other builds nibbida.com.
