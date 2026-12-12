@@ -33,7 +33,7 @@ A selection of the most useful online resources for learning Pali, the language 
 
 A short guide to applying for the Myanmar meditation visa, which allows a long stay for practice, with notes for applicants in Bangkok.
 
-## Digital Dhamma Resources (DDR)
+## Digital Dhamma Resources
 
 [Open the list]({{ '/resources/ddr/' | url }})
 
