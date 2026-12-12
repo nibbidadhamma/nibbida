@@ -333,3 +333,7 @@ When a page is shared, apps show a picture, a title and a short description (Ope
 - **Start page:** the emblem, NIBBIDĀ and the tagline.
 - The pictures are `src/assets/previews/<page>.jpg` (1200 × 630), made by `tools/make-previews.js` from the built site with the template `tools/preview-card.html`. They are not made automatically: after changing a page title, a book, or a cover, run `npx eleventy && node tools/make-previews.js && npx eleventy` (needs Playwright). `node tools/make-previews.js about` remakes only one. A page without its own picture uses `home.jpg`.
 - Full addresses come from `env.siteUrl`, as for the Share button: the test site uses nibbidadhamma.github.io/nibbida, other builds nibbida.com.
+
+## Fresh styles after an update (12 December 2026)
+
+Browsers keep a copy of the style and script files for a while (GitHub Pages allows 10 minutes), so right after a deploy a page could show new text with old styles. Jayadhamma saw this in Firefox: the Share button sat above the title and its menu opened upward, as in the earlier version. The site’s own CSS and JS links now end in `?v=` and a short code taken from the file (the `v` filter in `.eleventy.js`); the code changes whenever the file changes, so browsers load the new file at once. Use `{{ '/assets/x.css' | v | url }}` for any new style or script.
