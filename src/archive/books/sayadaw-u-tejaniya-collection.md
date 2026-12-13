@@ -74,7 +74,11 @@ items:
     The book begins with “Mindfulness is a Lifestyle Change.” The early chapters address greed, aversion and delusion, and later ones turn to specific topics of daily life, including cultivating wholesome minds, inquiry and non-doing. It includes “A Note from the Teacher” on Sayadaw’s own story, told by his interpreter Ma Thet, and ends with “Mindfulness in Brief” in an appendix. The editors suggest his other books for readers new to his teaching.
   summary_based_on: "title page, copyright page, acknowledgements, note to the reader"
   about: "Transcribed by Tony Reardon, edited by Laura Zan. 2019."
-  unavailable: "Not offered here: the book’s own notice reserves its rights, so the publisher’s or author’s permission is needed first."
+  formats:
+  - name: "All formats"
+    label: "All formats at ashintejaniya.org"
+    url: "https://www.ashintejaniya.org"
+    offers: ["PDF", "Print"]
   terms_check: true
   cover_image: /assets/covers/sayadaw-u-tejaniya-04.webp
   csv_row: 483

@@ -361,3 +361,14 @@ Browsers keep a copy of the style and script files for a while (GitHub Pages all
 - Nib did not like the tree layout and asked for the long list as before, with buttons to sort for those who want it. The page is again one shelf, by title, with the search box and one row of buttons: All, Recommended, The Canon and its Commentaries, Teachers, Study and Reference, Chanting and Monastic Life.
 - One shelf button shows that shelf's books by group (for example Teachers: Thai Forest Tradition, Burmese Traditions, Teachers in Sri Lanka, Other Teachers), with the group names as headings. The `shelf:` field and src/_data/archive.yaml are unchanged.
 - The contents list and Start here were removed. Recommended books carry a star. Book cards and pages show the shelf as plain text.
+
+## Links for books that were not offered here (13 December 2026)
+
+- Nib asked that no book show "Not offered here". Four entries now link an official page instead; none is hosted, because their notices reserve the rights.
+- The Clock of Vipassana Has Struck: Pariyatti's print page (https://pariyatti.org/products/4199), which also links the eBooks for sale. Pariyatti's free eBook is for old students only.
+- Nature and the Environment in Early Buddhism: Pariyatti's page for the BPS print edition (https://pariyatti.org/products/5151). The BPS site was not reachable.
+- Maha-Si Insight Meditation: Vipassana Fellowship's Dhammajīva page (https://vipassana.com/meditation/dhammajiva/), which offers the PDF.
+- Collecting Gold Dust: ashintejaniya.org, which links a free PDF (the same file as the archive's) and the print order page.
+- Against the Grain: the Muttodaya books page (Nib confirmed the book is there), which offers the PDF and a print copy.
+- The Jātaka collection was removed at Nib’s request (13 December): the six Cowell volumes and the six Jatak Tales books of the Vipassana Research Institute, with their 12 covers. Ānandajoti Bhikkhu’s revised Jātaka stays. The archive now has 161 books (77 single books and 84 inside 12 collections); the intro says “about 160”.
+- No card now says "Not offered here".
