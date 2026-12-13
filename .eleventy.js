@@ -57,10 +57,11 @@ module.exports = function (eleventyConfig) {
     const sh = shelves.find((x) => x.slug === s);
     const gr = sh && (sh.groups || []).find((x) => x.slug === g);
     if (!sh || !gr) return { title: key, tone: "#b7a685", anchor: "" };
-    return { shelf: sh.title, group: gr.title, title: `${sh.title} › ${gr.title}`, tone: sh.tone, anchor: `${sh.slug}-${gr.slug}` };
+    const order = shelves.flatMap((x) => (x.groups || []).map((y) => `${x.slug}/${y.slug}`)).indexOf(`${s}/${g}`);
+    return { shelf: sh.title, group: gr.title, title: `${sh.title} › ${gr.title}`, tone: sh.tone, anchor: `${sh.slug}-${gr.slug}`, order };
   };
   eleventyConfig.addFilter("shelfInfo", shelfInfo);
-  // The books of one group (key "shelf/group"), in the order of the books collection.
+  // The books of one group (key "shelf/group"), in the order of the books collection. Used to skip empty groups.
   eleventyConfig.addFilter("inShelf", (books, key) => (books || []).filter((b) => b.data.shelf === key));
 
   // Cover title size in em, smaller for longer titles.

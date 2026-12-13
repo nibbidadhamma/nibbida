@@ -1,4 +1,4 @@
-/* Dhamma-Dāna Archive: contents, shelves, generated covers, search, book page */
+/* Dhamma-Dāna Archive: shelf, generated covers, search, shelf buttons, book page */
 .archive-page,.book-page{max-width:1300px}
 .archive-page blockquote{margin:28px 0;padding:0 0 0 22px;border-left:2px solid var(--accent);max-width:680px}
 .archive-page blockquote p{font-size:22px}
@@ -8,7 +8,7 @@
 .ctl[hidden]{display:none}
 .srch span{display:block;font:13px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
 .srch input{width:100%;max-width:520px;font:20px EB,Georgia,serif;color:var(--ink);background:transparent;border:1px solid var(--accent);padding:12px 14px;min-height:48px}
-.srch input:focus-visible,.bk:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.srch input:focus-visible,.chip:focus-visible,.bk:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .count{font:15px Arial,sans-serif!important;color:var(--secondary);margin:14px 0 0!important}
 .none{font-size:20px}
 .shelf{display:grid;grid-template-columns:repeat(auto-fill,150px);gap:0 34px;padding-top:10px;max-width:1240px;margin:8px 0 40px;clip-path:inset(-20px 0 -20px -20px)}
@@ -144,26 +144,13 @@
 .items .summary{font-size:17px}
 @media(max-width:700px){.summary{font-size:17px}.items .summary{font-size:16px}}
 
-/* The shelf tree: contents at the top, Start here, then each shelf with its groups */
-.contents{margin:26px 0 8px;max-width:1100px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0 6px}
-.contents>ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:4px 24px}
-.contents li{padding:0;line-height:1.35}
-.contents>ul>li>a{font-size:19px}
-.contents ul ul li{padding:3px 0}
-.contents ul ul{list-style:none;padding:2px 0 10px 0;margin:0}
-.contents ul ul a{font-size:17px;color:var(--secondary)}
-.sec{margin:44px 0 0;scroll-margin-top:16px}
-.sec[hidden],.grp[hidden]{display:none}
-.page .sec>h2{margin:0 0 4px}
-.sec-line{color:var(--secondary);margin:0 0 6px!important;max-width:680px}
-.grp{scroll-margin-top:16px}
-.page .grp>h3{font:13px Arial,sans-serif;letter-spacing:.17em;text-transform:uppercase;color:var(--accent);margin:26px 0 0;border:0;padding:0}
-.shelves .shelf{margin-bottom:10px}
-/* a recommended book on the shelves carries a small star before its formats */
-.shelves .grp .bk.rec .fm::before{content:"★ ";color:var(--accent)}
-@media(max-width:700px){
-  .contents>ul{gap:10px}
-  .contents ul ul{display:flex;flex-wrap:wrap;gap:0 16px;padding-bottom:4px}
-  .contents ul ul li{padding:1px 0}
-  .contents ul ul a{font-size:16px}
-}
+/* Shelf buttons */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.chip{font:17px EB,Georgia,serif;color:var(--secondary);background:transparent;border:1px solid var(--line);padding:9px 14px;min-height:44px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+/* Group headings, shown when one shelf is chosen: a full row of the shelf */
+.page .shelf .sh-head{grid-column:1/-1;font:13px Arial,sans-serif;letter-spacing:.17em;text-transform:uppercase;color:var(--accent);margin:22px 0 4px;border:0;padding:0;max-width:none}
+.shelf .sh-head[hidden]{display:none}
+.shelf .sh-head:first-child{margin-top:4px}
+/* a recommended book carries a small star before its formats, except under "Recommended" */
+.shelf .bk.rec .fm::before{content:"★ ";color:var(--accent)}

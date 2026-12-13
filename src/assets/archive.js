@@ -1,23 +1,20 @@
-// Search for the archive shelf. Without this script the page shows every book and the search stays hidden.
-// The shelf is one tree: Start here, then the shelves and their groups. A search hides the books
-// that don't match, the groups and shelves left empty, and Start here (its books are also on the shelves).
+// Search box and shelf buttons for the archive. Without this script the page shows every book, by title,
+// and the controls stay hidden.
+// "All" shows every book by title. One shelf shows its books by group (for example Teachers: Thai Forest
+// Tradition, Burmese Traditions …), with the group names as headings.
 (function () {
   var ctl = document.querySelector(".ctl");
   var shelf = document.getElementById("shelf");
   if (!ctl || !shelf) return;
   ctl.hidden = false;
   var books = [].slice.call(shelf.querySelectorAll(".bk"));
-  var groups = [].slice.call(shelf.querySelectorAll(".grp"));
-  var secs = [].slice.call(shelf.querySelectorAll(".sec"));
-  var start = shelf.querySelector(".sec-start");
+  var heads = [].slice.call(shelf.querySelectorAll(".sh-head"));
+  var byTitle = books.slice();
   var input = ctl.querySelector("input");
+  var chips = [].slice.call(ctl.querySelectorAll(".chip"));
   var count = ctl.querySelector(".count");
   var none = document.querySelector(".none");
-  var unique = {};
-  books.forEach(function (b) {
-    unique[b.getAttribute("data-slug")] = 1;
-  });
-  var total = Object.keys(unique).length;
+  var pick = "all";
   // Same folding as the "plain" filter in .eleventy.js.
   function norm(s) {
     return s
@@ -28,32 +25,70 @@
       .replace(/\b(ajaan|ajarn|achaan|acharn)\b/g, "ajahn")
       .replace(/\bacharya\b/g, "acariya");
   }
+  // Puts the books (and, for one shelf, the group headings) in order.
+  function arrange() {
+    var list = byTitle.slice();
+    if (pick !== "all" && pick !== "rec") {
+      list.sort(function (x, y) {
+        return x.getAttribute("data-order") - y.getAttribute("data-order") || byTitle.indexOf(x) - byTitle.indexOf(y);
+      });
+    }
+    var last = null;
+    list.forEach(function (b) {
+      var o = b.getAttribute("data-order");
+      if (pick !== "all" && pick !== "rec" && o !== last) {
+        var h = heads.filter(function (x) {
+          return x.getAttribute("data-order") === o;
+        })[0];
+        if (h) shelf.appendChild(h);
+        last = o;
+      }
+      shelf.appendChild(b);
+    });
+  }
   function apply() {
     var words = norm(input.value).split(/\s+/).filter(Boolean);
-    var found = {};
+    var shown = 0;
     books.forEach(function (b) {
-      var inStart = start && start.contains(b);
-      var ok = words.length
-        ? !inStart && words.every(function (w) {
-            return b.getAttribute("data-search").indexOf(w) > -1;
-          })
-        : true;
+      // A search looks through all books, whatever button is chosen.
+      var inPick =
+        words.length > 0 ||
+        pick === "all" ||
+        (pick === "rec" ? b.getAttribute("data-rec") === "1" : b.getAttribute("data-shelf") === pick);
+      var ok =
+        inPick &&
+        words.every(function (w) {
+          return b.getAttribute("data-search").indexOf(w) > -1;
+        });
       b.hidden = !ok;
-      if (ok) found[b.getAttribute("data-slug")] = 1;
+      if (ok) shown++;
     });
-    groups.forEach(function (g) {
-      g.hidden = !g.querySelector(".bk:not([hidden])");
+    heads.forEach(function (h) {
+      var o = h.getAttribute("data-order");
+      h.hidden =
+        pick === "all" ||
+        pick === "rec" ||
+        !books.some(function (b) {
+          return !b.hidden && b.getAttribute("data-order") === o;
+        });
     });
-    secs.forEach(function (s) {
-      s.hidden = !s.querySelector(".bk:not([hidden])");
-    });
-    var n = Object.keys(found).length;
-    count.textContent = words.length ? n + " of " + total + " books" : total + " books";
-    none.hidden = n !== 0;
+    count.textContent = shown === books.length ? books.length + " books" : shown + " of " + books.length + " books";
+    none.hidden = shown !== 0;
   }
   input.addEventListener("input", function () {
     apply();
     closeCard();
+  });
+  chips.forEach(function (c) {
+    c.addEventListener("click", function () {
+      pick = c.getAttribute("data-shelf");
+      chips.forEach(function (x) {
+        x.setAttribute("aria-pressed", x === c ? "true" : "false");
+      });
+      closeCard();
+      arrange();
+      apply();
+    });
   });
   apply();
 
@@ -67,21 +102,15 @@
   function tpl(slug) {
     return document.querySelector('.book-cards template[data-slug="' + slug + '"]');
   }
-  // The books shown in the same group as the given book: Previous and Next move through these.
-  function shown(bk) {
-    var grid = bk ? bk.parentNode : shelf;
-    return [].slice.call(grid.querySelectorAll(".bk")).filter(function (b) {
+  // The books shown, in their order on the page: Previous and Next move through these.
+  function shown() {
+    return [].slice.call(shelf.querySelectorAll(".bk")).filter(function (b) {
       return !b.hidden;
     });
   }
-  // The book with this slug: the one that is open (or was clicked), else the first shown one on the shelves, not in Start here.
   var opened = null;
   function bookOf(slug) {
-    if (opened && opened.getAttribute("data-slug") === slug) return opened;
-    var list = [].slice.call(shelf.querySelectorAll('.bk[data-slug="' + slug + '"]'));
-    return list.filter(function (b) {
-      return !b.hidden && !(start && start.contains(b));
-    })[0] || list[0];
+    return shelf.querySelector('.bk[data-slug="' + slug + '"]');
   }
   function closeCard() {
     if (!current) return;
@@ -109,11 +138,11 @@
   function place(bk) {
     home.insertBefore(card, shelf);
     var top = bk.offsetTop;
-    var row = shown(bk).filter(function (b) {
+    var row = shown().filter(function (b) {
       return b.offsetTop === top;
     });
     var last = row[row.length - 1] || bk;
-    bk.parentNode.insertBefore(card, last.nextSibling);
+    shelf.insertBefore(card, last.nextSibling);
   }
   function reveal(bk) {
     var r = card.getBoundingClientRect();
@@ -129,7 +158,7 @@
     opened = bk;
     card.innerHTML = "";
     card.appendChild(t.content.cloneNode(true));
-    var list = shown(bk);
+    var list = shown();
     var i = list.indexOf(bk);
     var nav = document.createElement("div");
     nav.className = "card-nav";
@@ -205,7 +234,7 @@
     document.body.removeChild(t);
   }
   function go(step) {
-    var list = shown(opened);
+    var list = shown();
     var i = list.indexOf(opened);
     var next = list[(i + step + list.length) % list.length];
     if (next) openCard(next.getAttribute("data-slug"), true, next);
@@ -221,6 +250,11 @@
   // A link such as /resources/archive/#ajahn-lee-collection opens that card.
   var first = decodeURIComponent(location.hash.slice(1));
   if (first && tpl(first)) {
+    var bk0 = bookOf(first);
+    if (bk0 && bk0.hidden) {
+      var all = ctl.querySelector('.chip[data-shelf="all"]');
+      if (all) all.click();
+    }
     openCard(first, true);
   }
 })();

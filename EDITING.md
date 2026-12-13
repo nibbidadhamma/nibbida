@@ -64,7 +64,7 @@ terms: Free distribution, not for sale
 - The cover is drawn automatically from the title, author and shelf color.
 - A book hosted on this site also has `hosted: true` and a `permission:` line (the publisher's name, the date, and a short reference; no email addresses). Its `url` lines then start with `/archive/files/` and the file itself goes in `src/archive/files/`.
 - Cards with `sample: true` are fake examples. Delete them before publishing. The build prints a warning while any remain, and a warning for any card with missing fields or an unknown shelf.
-- The search box and the book card need JavaScript. Without it, the page shows every book on its shelf, and each book links to its own page.
+- The search box, the shelf buttons and the book card need JavaScript. Without it, the page shows every book by title, and each book links to its own page.
 - The page text above and below the shelf is in `src/resources/archive.md`.
 
 ### Changes made when the archive text was converted from the old page
@@ -153,9 +153,9 @@ The page text was copied unchanged, except for these points:
 
 ## Archive entries (recommended shelf)
 
-- Each book is one file in `src/archive/books/`. Fields: `title`, `author`, `shelf` (see above), `language` (the language of the edition offered here, for example “Pali and English”; shown only when it isn’t plain English, since the archive is an English bookshelf), `other_languages` (other language editions the publisher’s page offers: `list`, `at`, `url`; shown as “Other languages available”; also on a collection’s items, with `language` where an item differs), `recommended: true` (shown in Start here, and with a star on its shelf), `available` (the formats shown on the shelf), `formats` (the buttons: `name`, `label`, `url`), `about`, `source`, `source_url`, `terms`.
+- Each book is one file in `src/archive/books/`. Fields: `title`, `author`, `shelf` (see above), `language` (the language of the edition offered here, for example “Pali and English”; shown only when it isn’t plain English, since the archive is an English bookshelf), `other_languages` (other language editions the publisher’s page offers: `list`, `at`, `url`; shown as “Other languages available”; also on a collection’s items, with `language` where an item differs), `recommended: true` (shown under "Recommended", and with a star on the shelf), `available` (the formats shown on the shelf), `formats` (the buttons: `name`, `label`, `url`), `about`, `source`, `source_url`, `terms`.
 - A book whose file is not on this site yet has `pending: true` and no `formats`. The page says "The file will be added here soon." To host a file, put it in `src/archive/files/`, add a format with `url: /archive/files/NAME.pdf`, set `hosted: true` and a `permission:` note, and remove `pending`.
-- The page starts with Start here (the recommended books), then the shelves. A group with no book is not shown.
+- The page shows every book by title ("All"). The buttons show the recommended books or one shelf, sorted by its groups with the group names as headings. A search looks through all books.
 - The first 13 entries are the recommended titles (data in `import/dda-recommended.yaml`). Linked at the publisher: Numbered Discourses, Stillness Flowing, Breathing Like a Buddha, Wings to Awakening, the Jātaka, Sutta Nipāta, Buddhadhamma, Uncommon Wisdom. File to be added: The Life of the Buddha, The Anatomy of Awakening, The Concise Buddhist Monastic Code, Dhamma Everywhere, Dhamma Reflections. The covers are generated; real covers need the publishers' permission.
 - The eight sample books were deleted.
 
@@ -355,3 +355,9 @@ Browsers keep a copy of the style and script files for a while (GitHub Pages all
 - The page shows a contents list at the top, the search box, Start here (the 13 recommended books), then every shelf with its groups. Each group has its own address, for example `/resources/archive/#teachers-thai-forest`. The folder buttons, topic buttons and author menu were removed; search also finds shelf and group names.
 - A book card and a book page show "Shelf: Teachers › Thai Forest Tradition", linked to that part of the shelf. Previous and Next on a card move through the book's own group.
 - The intro now says "about 170 books" (77 single books and 96 inside 13 collections), and the Swedish and German folders are no longer mentioned. The walkthrough describes the four shelves.
+
+## Back to one list, with shelf buttons (13 December 2026)
+
+- Nib did not like the tree layout and asked for the long list as before, with buttons to sort for those who want it. The page is again one shelf, by title, with the search box and one row of buttons: All, Recommended, The Canon and its Commentaries, Teachers, Study and Reference, Chanting and Monastic Life.
+- One shelf button shows that shelf's books by group (for example Teachers: Thai Forest Tradition, Burmese Traditions, Teachers in Sri Lanka, Other Teachers), with the group names as headings. The `shelf:` field and src/_data/archive.yaml are unchanged.
+- The contents list and Start here were removed. Recommended books carry a star. Book cards and pages show the shelf as plain text.
