@@ -9,7 +9,7 @@ description: About 170 free Buddhist books.
 
 *There are many Buddhist books given away freely online, so called Dhamma-dāna. But where to find them, and which one to read? This is a selection of about 170 books, gathered from different online sources.*
 
-Below are the books chosen for this site, starting with the recommended ones. Choose a book to open its card with all its information and links. Cover pictures are small thumbnails and belong to their publishers. If you are a rights holder and would like one removed, please [write to me](mailto:nibbidadhamma@gmail.com).
+Below are the books chosen for this site, with the recommended ones marked with a star. Choose a book to open its card with all its information and links. Cover pictures are small thumbnails and belong to their publishers. If you are a rights holder and would like one removed, please [write to me](mailto:nibbidadhamma@gmail.com).
 
 <!--shelf-->
 
@@ -42,7 +42,7 @@ Special acknowledgements to the top contributors (please click to visit their we
 
 The books are sorted on four shelves. In The Canon and its Commentaries you find translations of old scriptures that all Buddhists consider sacred and important, plus some commentaries. In Teachers you find the books by modern teachers, and about their lives, grouped by tradition. In Study and Reference you find studies of early Buddhism, books from other traditions and other helpful books. In Chanting and Monastic Life you find different compilations of holy texts meant to be used for chanting aloud and to do ceremonial practice, and the monastic codes.
 
-Start here, at the top, shows the recommended books. Within each group the books are shown in alphabetical order by title. Use the search box to find a book by title, author or Pali word.
+The books are shown in alphabetical order by title. Use the buttons above the shelf to see the recommended books, or one shelf at a time, sorted by its groups. Use the search box to find a book by title, author or Pali word.
 
 ## New to e-books?
 

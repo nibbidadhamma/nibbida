@@ -7,57 +7,31 @@ plain: true
 {% set shelf %}
 {%- macro bk(b) -%}
 {%- set fo = b.data.shelf | shelfInfo %}
-<a class="bk{% if b.data.recommended %} rec{% endif %}" href="{{ b.url | url }}" data-slug="{{ b.fileSlug }}" data-title="{{ b.data.title }}" aria-label="{{ b.data.title }}, by {{ b.data.author }}{% if b.data.recommended %} (recommended){% endif %}" data-search="{{ (b.data.title ~ ' ' ~ b.data.author ~ ' ' ~ (b.data.about or '') ~ ' ' ~ fo.title ~ ' ' ~ (b.data.items | itemText)) | plain }}">
+<a class="bk{% if b.data.recommended %} rec{% endif %}" href="{{ b.url | url }}" data-slug="{{ b.fileSlug }}" data-title="{{ b.data.title }}" aria-label="{{ b.data.title }}, by {{ b.data.author }}{% if b.data.recommended %} (recommended){% endif %}" data-order="{{ fo.order }}" data-shelf="{{ b.data.shelf.split('/')[0] }}" data-rec="{% if b.data.recommended %}1{% else %}0{% endif %}" data-search="{{ (b.data.title ~ ' ' ~ b.data.author ~ ' ' ~ (b.data.about or '') ~ ' ' ~ fo.title ~ ' ' ~ (b.data.items | itemText)) | plain }}">
 {{ cover(b.data.title, b.data.author, fo.tone, "", "", b.data.cover_image | coverFile, b.data.collection, b.data.shelf_label) }}
 <span class="fm">{% if b.data.collection %}Collection · {{ b.data.items | length }} books{% elif b.data.available %}{{ b.data.available }}{% elif b.data.unavailable and not (b.data | formatNames) %}Not offered here{% else %}{{ b.data | formatNames | replace(" · ", " · ") }}{% endif %}</span>
 </a>
 {%- endmacro %}
-<nav class="contents" aria-label="Shelves of the archive">
-<ul>
-<li><a href="#start-here">Start here</a></li>
-{%- for sh in archive.shelves %}
-<li><a href="#{{ sh.slug }}">{{ sh.title }}</a>
-<ul>
-{%- for g in sh.groups %}{% if (collections.books | inShelf(sh.slug + "/" + g.slug)).length %}
-<li><a href="#{{ sh.slug }}-{{ g.slug }}">{{ g.title }}</a></li>
-{%- endif %}{% endfor %}
-</ul></li>
-{%- endfor %}
-</ul>
-</nav>
 <div class="ctl" hidden>
 <label class="srch"><span>Search the archive</span><input type="search" placeholder="Title, author or Pali word"></label>
+<div class="chips" role="group" aria-label="Shelves">
+<button type="button" class="chip" data-shelf="all" aria-pressed="true">All</button>
+<button type="button" class="chip" data-shelf="rec" aria-pressed="false">Recommended</button>
+{%- for sh in archive.shelves %}
+<button type="button" class="chip" data-shelf="{{ sh.slug }}" aria-pressed="false">{{ sh.title }}</button>
+{%- endfor %}
+</div>
 <p class="count" aria-live="polite"></p>
 </div>
 <article class="book-card" id="book-card" aria-live="polite" tabindex="-1" hidden></article>
-<div class="shelves" id="shelf">
-<section class="sec sec-start" id="start-here">
-<h2>Start here</h2>
-<p class="sec-line">Recommended books to begin with. Each one also has its place on the shelves below.</p>
-<div class="shelf">
-{%- for b in collections.books %}{% if b.data.recommended %}
+<div class="shelf" id="shelf">
+{#- Group headings: shown when one shelf is chosen, each before the first book of its group. -#}
+{%- for sh in archive.shelves %}{% for g in sh.groups %}{% if (collections.books | inShelf(sh.slug + "/" + g.slug)).length %}
+{%- set fo = (sh.slug + "/" + g.slug) | shelfInfo %}
+<h3 class="sh-head" data-order="{{ fo.order }}" data-shelf="{{ sh.slug }}" hidden>{{ g.title }}</h3>
+{%- endif %}{% endfor %}{% endfor %}
+{%- for b in collections.books %}
 {{ bk(b) }}
-{%- endif %}{% endfor %}
-</div>
-</section>
-{%- for sh in archive.shelves %}
-<section class="sec" id="{{ sh.slug }}">
-<h2>{{ sh.title }}</h2>
-{% if sh.line %}<p class="sec-line">{{ sh.line }}</p>{% endif %}
-{%- for g in sh.groups %}
-{%- set list = collections.books | inShelf(sh.slug + "/" + g.slug) %}
-{%- if list.length %}
-<div class="grp" id="{{ sh.slug }}-{{ g.slug }}">
-<h3>{{ g.title }}</h3>
-<div class="shelf">
-{%- for b in list %}
-{{ bk(b) }}
-{%- endfor %}
-</div>
-</div>
-{%- endif %}
-{%- endfor %}
-</section>
 {%- endfor %}
 </div>
 <p class="none" hidden>No books match.</p>
@@ -65,7 +39,7 @@ plain: true
 {%- for b in collections.books %}
 {%- set fo = b.data.shelf | shelfInfo %}
 <template data-slug="{{ b.fileSlug }}">
-<p class="tag"><a href="#{{ fo.anchor }}">{{ fo.title }}</a>{% if b.data.collection %} · Collection of {{ b.data.items | length }} books{% endif %}</p>
+<p class="tag">{{ fo.title }}{% if b.data.collection %} · Collection of {{ b.data.items | length }} books{% endif %}</p>
 <div class="bc-top">
 <div class="bc-cover">{{ cover(b.data.title, b.data.author, fo.tone, "", "", b.data.cover_image | coverFile, b.data.collection, b.data.shelf_label) }}</div>
 <div class="bc-head">
