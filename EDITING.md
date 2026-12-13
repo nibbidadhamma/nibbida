@@ -369,4 +369,6 @@ Browsers keep a copy of the style and script files for a while (GitHub Pages all
 - Nature and the Environment in Early Buddhism: Pariyatti's page for the BPS print edition (https://pariyatti.org/products/5151). The BPS site was not reachable.
 - Maha-Si Insight Meditation: Vipassana Fellowship's Dhammajīva page (https://vipassana.com/meditation/dhammajiva/), which offers the PDF.
 - Collecting Gold Dust: ashintejaniya.org, which links a free PDF (the same file as the archive's) and the print order page.
-- Still "Not offered here": Against the Grain (the Muttodaya book page loads its list by script, so the book could not be confirmed there) and the six Jatak Tales books (no official page found).
+- Against the Grain: the Muttodaya books page (Nib confirmed the book is there), which offers the PDF and a print copy.
+- The Jātaka collection was removed at Nib’s request (13 December): the six Cowell volumes and the six Jatak Tales books of the Vipassana Research Institute, with their 12 covers. Ānandajoti Bhikkhu’s revised Jātaka stays. The archive now has 161 books (77 single books and 84 inside 12 collections); the intro says “about 160”.
+- No card now says "Not offered here".

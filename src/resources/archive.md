@@ -4,10 +4,10 @@ title: Dhamma-Dāna Archive
 eyebrow: Resources
 subtitle: A collection of free Buddhist books
 permalink: /resources/archive/
-description: About 170 free Buddhist books.
+description: About 160 free Buddhist books.
 ---
 
-*There are many Buddhist books given away freely online, so called Dhamma-dāna. But where to find them, and which one to read? This is a selection of about 170 books, gathered from different online sources.*
+*There are many Buddhist books given away freely online, so called Dhamma-dāna. But where to find them, and which one to read? This is a selection of about 160 books, gathered from different online sources.*
 
 Below are the books chosen for this site, with the recommended ones marked with a star. Choose a book to open its card with all its information and links. Cover pictures are small thumbnails and belong to their publishers. If you are a rights holder and would like one removed, please [write to me](mailto:nibbidadhamma@gmail.com).
 
