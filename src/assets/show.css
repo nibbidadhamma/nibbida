@@ -166,3 +166,7 @@
 .c-ctl button{min-width:44px;min-height:44px;font:20px Arial,sans-serif;color:#ffe3a8;background:#14110f;border:1px solid #d6aa6e;border-radius:4px;cursor:pointer}
 .c-ctl .c-reset{font-size:14px;padding:0 12px}
 @media(max-width:500px){.c-ctl::before{display:none}.c-ctl{justify-content:center}}
+.c-legend{font:14px Arial,sans-serif;color:#d6aa6e;margin:0 0 10px}
+.lg-pick{color:#ffe3a8}.lg-new{color:#9fc3d6}.lg-own{color:#fff1cf}
+.c-sections{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));max-height:none}
+.c-sections button{font-size:17px}
