@@ -1,7 +1,7 @@
 ---
 title: "The Light of Asia"
 author: "Sir Edwin Arnold"
-folder: various
+shelf: study/lives
 language: English
 summary: |
   Sir Edwin Arnold’s narrative poem on the life and teaching of the Buddha, in eight books, told through the voice of an imagined Indian Buddhist devotee, as his own preface explains. This new edition by Ānandajoti Bhikkhu (August 2008) adds glosses on rare words and explanatory notes, to make the poem easier for readers who have English as a second language.
@@ -17,5 +17,4 @@ formats:
   offers: ["EPUB", "PDF"]
 terms_check: true
 csv_row: 490
-topics: [biographies]
 ---

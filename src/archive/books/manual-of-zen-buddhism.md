@@ -1,7 +1,7 @@
 ---
 title: "Manual of Zen Buddhism"
 author: "Daisetz Teitaro Suzuki"
-folder: various
+shelf: study/traditions
 language: English
 cover_image: /assets/covers/manual-of-zen-buddhism.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -19,5 +19,4 @@ summary_based_on: "title page, contents, editor’s foreword, author’s preface
 about: "First published 1935. BuddhaNet eBook edition (set in PDF in 2005)."
 source: "BuddhaNet eBook library"
 csv_row: 430
-topics: [suttas]
 ---

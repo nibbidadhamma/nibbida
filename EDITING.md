@@ -46,7 +46,7 @@ Each book is one small file in `src/archive/books/`. The file name becomes the b
 ---
 title: A Sample Book Title
 author: Sample Author
-folder: various
+shelf: teachers/thai-forest
 language: English
 formats:
   - name: PDF
@@ -59,12 +59,12 @@ terms: Free distribution, not for sale
 ---
 ```
 
-- `folder` is one of: `various`, `canon`, `chanting`, `dictionaries`, `swedish`, `german`. The folders and their cover colors are in `src/_data/archive.yaml`.
+- `shelf` is the book's one place on the archive page, written as shelf/group, for example `teachers/thai-forest` or `canon/verses`. The shelves, their groups and their colors are in `src/_data/archive.yaml`; the build warns about an unknown or missing shelf.
 - Keep the two lines of three dashes (`---`) and the spaces at the start of the `formats` lines exactly as they are.
-- The cover is drawn automatically from the title, author and folder.
+- The cover is drawn automatically from the title, author and shelf color.
 - A book hosted on this site also has `hosted: true` and a `permission:` line (the publisher's name, the date, and a short reference; no email addresses). Its `url` lines then start with `/archive/files/` and the file itself goes in `src/archive/files/`.
-- Cards with `sample: true` are fake examples. Delete them before publishing. The build prints a warning while any remain, and a warning for any card with missing fields or an unknown folder.
-- The search box and folder buttons need JavaScript. Without it, the page shows every book.
+- Cards with `sample: true` are fake examples. Delete them before publishing. The build prints a warning while any remain, and a warning for any card with missing fields or an unknown shelf.
+- The search box and the book card need JavaScript. Without it, the page shows every book on its shelf, and each book links to its own page.
 - The page text above and below the shelf is in `src/resources/archive.md`.
 
 ### Changes made when the archive text was converted from the old page
@@ -153,9 +153,9 @@ The page text was copied unchanged, except for these points:
 
 ## Archive entries (recommended shelf)
 
-- Each book is one file in `src/archive/books/`. Fields: `title`, `author`, `folder` (various, canon, chanting, dictionaries, swedish, german), `language` (the language of the edition offered here, for example “Pali and English”; shown only when it isn’t plain English, since the archive is an English bookshelf), `other_languages` (other language editions the publisher’s page offers: `list`, `at`, `url`; shown as “Other languages available”; also on a collection’s items, with `language` where an item differs), `recommended: true` (shown under the "Recommended" button), `available` (the formats shown on the shelf), `formats` (the buttons: `name`, `label`, `url`), `about`, `source`, `source_url`, `terms`.
+- Each book is one file in `src/archive/books/`. Fields: `title`, `author`, `shelf` (see above), `language` (the language of the edition offered here, for example “Pali and English”; shown only when it isn’t plain English, since the archive is an English bookshelf), `other_languages` (other language editions the publisher’s page offers: `list`, `at`, `url`; shown as “Other languages available”; also on a collection’s items, with `language` where an item differs), `recommended: true` (shown in Start here, and with a star on its shelf), `available` (the formats shown on the shelf), `formats` (the buttons: `name`, `label`, `url`), `about`, `source`, `source_url`, `terms`.
 - A book whose file is not on this site yet has `pending: true` and no `formats`. The page says "The file will be added here soon." To host a file, put it in `src/archive/files/`, add a format with `url: /archive/files/NAME.pdf`, set `hosted: true` and a `permission:` note, and remove `pending`.
-- The shelf starts on "Recommended"; a search always looks through all books. Folder buttons appear only for folders that have a book.
+- The page starts with Start here (the recommended books), then the shelves. A group with no book is not shown.
 - The first 13 entries are the recommended titles (data in `import/dda-recommended.yaml`). Linked at the publisher: Numbered Discourses, Stillness Flowing, Breathing Like a Buddha, Wings to Awakening, the Jātaka, Sutta Nipāta, Buddhadhamma, Uncommon Wisdom. File to be added: The Life of the Buddha, The Anatomy of Awakening, The Concise Buddhist Monastic Code, Dhamma Everywhere, Dhamma Reflections. The covers are generated; real covers need the publishers' permission.
 - The eight sample books were deleted.
 
@@ -347,3 +347,11 @@ Browsers keep a copy of the style and script files for a while (GitHub Pages all
 
 - The archive is an English bookshelf, so “Language: English” is no longer shown, on book cards or on a collection’s items. The Language row stays only where the edition is not plain English: “Pali and English”, Pali, the Patna Dhammapada, and Ānandajoti’s canon-texts collection.
 - “Other languages” is now “Other languages available”. It shows only on books whose publisher’s page names other language editions (the 16 entries from 12 December); other books show nothing.
+
+## One way to sort the archive: the shelf tree (13 December 2026)
+
+- Nib found that the archive sorted books two ways at once (folders and topics), a leftover from the Google Drive folders. There is now one tree. Each book has one `shelf:` value, which replaces `folder:` and `topics:`.
+- Shelves and groups: The Canon and its Commentaries (Discourses, Verses, Stories, Vinaya, Commentary); Teachers (Thai Forest Tradition, Burmese Traditions, Teachers in Sri Lanka, Other Teachers); Study and Reference (Studies of Early Buddhism, Lives and Literature, Other Traditions, Reference); Chanting and Monastic Life (Chanting, Monastic Codes).
+- The page shows a contents list at the top, the search box, Start here (the 13 recommended books), then every shelf with its groups. Each group has its own address, for example `/resources/archive/#teachers-thai-forest`. The folder buttons, topic buttons and author menu were removed; search also finds shelf and group names.
+- A book card and a book page show "Shelf: Teachers › Thai Forest Tradition", linked to that part of the shelf. Previous and Next on a card move through the book's own group.
+- The intro now says "about 170 books" (77 single books and 96 inside 13 collections), and the Swedish and German folders are no longer mentioned. The walkthrough describes the four shelves.

@@ -1,7 +1,7 @@
 ---
 title: "Mahāsi Sayādaw — Collection"
 author: "Mahāsi Sayādaw"
-folder: various
+shelf: teachers/burmese
 language: English
 collection: true
 shelf_label: "Mahāsi Sayādaw"
@@ -158,5 +158,4 @@ items:
   terms_check: true
   cover_image: /assets/covers/mahasi-sayadaw-10.webp
   csv_row: 449
-topics: [meditation]
 ---

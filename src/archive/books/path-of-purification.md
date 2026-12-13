@@ -1,7 +1,7 @@
 ---
 title: "The Path of Purification (Visuddhimagga)"
 author: "Bhadantācariya Buddhaghosa, translated by Bhikkhu Ñāṇamoli"
-folder: various
+shelf: canon/commentary
 language: English
 cover_image: /assets/covers/path-of-purification.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -18,6 +18,5 @@ about: "Buddhist Publication Society (BP 207 H)."
 source: "Buddhist Publication Society"
 source_url: "https://www.bps.lk/"
 csv_row: 422
-topics: [suttas]
 terms: "The book’s own notice: “BPS Online Edition © (2014) … For free distribution.”"
 ---

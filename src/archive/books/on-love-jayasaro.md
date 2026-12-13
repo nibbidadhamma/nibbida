@@ -1,7 +1,7 @@
 ---
 title: "On Love"
 author: "Ajahn Jayasaro"
-folder: various
+shelf: teachers/thai-forest
 language: English
 cover_image: /assets/covers/on-love-jayasaro.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -12,7 +12,6 @@ formats:
   offers: ["EPUB", "PDF"]
 terms_check: true
 csv_row: 369
-topics: [talks]
 summary: |
   A short Dhamma talk on love by Ajahn Jayasaro, first given in Thai and printed in Thailand as Lak Rak, then translated into English by Pimkaeo Sundaravej and edited by the author, who explains in the foreword that he also clarified some points of Dhamma from the original talk. It was produced by the Panyaprateep Foundation for free distribution.
 

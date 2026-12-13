@@ -1,7 +1,7 @@
 ---
 title: "Buddhist Parables"
 author: "Eugene Watson Burlingame"
-folder: canon
+shelf: canon/stories
 language: English
 cover_image: /assets/covers/buddhist-parables-burlingame.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -12,7 +12,6 @@ formats:
   offers: ["EPUB", "PDF"]
 terms_check: true
 csv_row: 15
-topics: [suttas]
 summary: |
   A collection of more than two hundred similes, allegories, parables, fables and anecdotes from the Pali texts, translated by Eugene Watson Burlingame. The preface explains that they were said to be used by the Buddha or his followers to convey religious and ethical lessons and the lessons of common sense, and that much of the material had not been translated into English before.
 

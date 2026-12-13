@@ -1,7 +1,7 @@
 ---
 title: "Treasures of the Buddha’s Teachings"
 author: "Ajahn Thiradhammo"
-folder: various
+shelf: teachers/thai-forest
 language: English
 cover_image: /assets/covers/treasures-of-the-buddhas-teaching.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -12,7 +12,6 @@ formats:
   offers: ["EPUB", "PDF"]
 terms_check: true
 csv_row: 397
-topics: [talks]
 summary: |
   A collection of passages from the Pali Canon with commentary by Ajahn Thiradhammo, published by Aruno Publications. The general introduction says it presents a basic outline of the Buddha, the Dhamma and the Sangha—the Triple Gem—to introduce readers to the treasures of the scriptures. The acknowledgements explain that it grew from a selection of translations he contributed to a British publication about twenty-five years earlier.
 

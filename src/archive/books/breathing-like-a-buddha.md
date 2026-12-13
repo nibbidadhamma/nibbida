@@ -1,7 +1,7 @@
 ---
 title: Breathing Like a Buddha
 author: Ajahn Sucitto
-folder: various
+shelf: teachers/thai-forest
 language: English
 recommended: true
 cover_image: /assets/covers/breathing-like-a-buddha.webp
@@ -25,5 +25,4 @@ summary_based_on: "contents, opening note (“Welcome to the Book”)"
 about: A guide to mindfulness of breathing (ānāpānasati), with an emphasis on following the breath-energy.
 source: Abhayagiri Buddhist Monastery, 2022
 source_url: https://www.abhayagiri.org/books/650-breathing-like-a-buddha
-topics: [meditation]
 ---

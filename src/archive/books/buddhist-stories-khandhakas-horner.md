@@ -1,7 +1,7 @@
 ---
 title: "Buddhist Stories from the Khandhakas: Selections from The Book of the Discipline"
 author: "I.B. Horner"
-folder: canon
+shelf: canon/vinaya
 language: English
 cover_image: /assets/covers/buddhist-stories-khandhakas-horner.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -10,7 +10,6 @@ files:
   file: "buddhist-stories-khandhakas-horner.epub"
 terms_check: true
 csv_row: 10
-topics: [suttas, vinaya]
 summary: |
   A selection of stories from the Khandhakas—the Mahāvagga and Cullavagga of the Vinaya—taken unchanged from I. B. Horner’s translation The Book of the Discipline as prepared for SuttaCentral by Bhikkhu Sujato, with a supplementary translation by Bhikkhu Brahmali. Headings added for this e-book are in square brackets.
 

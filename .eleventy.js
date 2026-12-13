@@ -48,12 +48,20 @@ module.exports = function (eleventyConfig) {
   });
 
   // --- Dhamma-Dāna Archive -------------------------------------------------
-  const folders = yaml.load(fs.readFileSync("src/_data/archive.yaml", "utf8")).folders;
+  const shelves = yaml.load(fs.readFileSync("src/_data/archive.yaml", "utf8")).shelves;
 
-  // Folder name and cover color from a card's "folder" word.
-  eleventyConfig.addFilter("folderInfo", (key, list) =>
-    (list || folders).find((f) => f.slug === key) || { title: key, tone: "#b7a685" }
-  );
+  // A book's place from its "shelf" value (shelf/group, e.g. "teachers/thai-forest"):
+  // the names, the cover color, and the anchor of that part of the archive page.
+  const shelfInfo = (key) => {
+    const [s, g] = String(key || "").split("/");
+    const sh = shelves.find((x) => x.slug === s);
+    const gr = sh && (sh.groups || []).find((x) => x.slug === g);
+    if (!sh || !gr) return { title: key, tone: "#b7a685", anchor: "" };
+    return { shelf: sh.title, group: gr.title, title: `${sh.title} › ${gr.title}`, tone: sh.tone, anchor: `${sh.slug}-${gr.slug}` };
+  };
+  eleventyConfig.addFilter("shelfInfo", shelfInfo);
+  // The books of one group (key "shelf/group"), in the order of the books collection.
+  eleventyConfig.addFilter("inShelf", (books, key) => (books || []).filter((b) => b.data.shelf === key));
 
   // Cover title size in em, smaller for longer titles.
   eleventyConfig.addFilter("coverSize", (t) => {
@@ -74,45 +82,21 @@ module.exports = function (eleventyConfig) {
       .replace(/\bacharya\b/g, "acariya");
   eleventyConfig.addFilter("plain", plain);
 
-  // Everyone named as author of a book or of a book inside a collection, for the author filter.
-  eleventyConfig.addFilter("authorList", (books) => {
-    const seen = new Map();
-    const add = (a) => {
-      if (!a) return;
-      const k = plain(a);
-      if (!seen.has(k)) seen.set(k, { name: a, key: k });
-    };
-    (books || []).forEach((b) => {
-      add(b.data.author);
-      (b.data.items || []).forEach((i) => add(i.author));
-    });
-    return [...seen.values()].sort((x, y) => x.key.localeCompare(y.key));
-  });
-  // The topics that at least one book has, in the order of src/_data/archive.yaml.
-  eleventyConfig.addFilter("usedTopics", (books, topics) => {
-    const has = new Set();
-    (books || []).forEach((b) => (b.data.topics || []).forEach((t) => has.add(t)));
-    return (topics || []).filter((t) => has.has(t.slug));
-  });
-  eleventyConfig.addFilter("authorKeys", (d) =>
-    "|" + [d.author].concat((d.items || []).map((i) => i.author)).filter(Boolean).map(plain).join("|") + "|"
-  );
-
   // The titles and authors of the books inside a collection, so the search box finds them.
   eleventyConfig.addFilter("itemText", (items) => (items || []).map((i) => [i.title, i.author, i.about].filter(Boolean).join(" ")).join(" "));
 
   // All book cards, sorted by title. Prints a warning for cards with missing or unknown fields.
   eleventyConfig.addCollection("books", (api) => {
     const books = api.getFilteredByTag("book");
-    const known = folders.map((f) => f.slug);
+    const known = shelves.flatMap((x) => (x.groups || []).map((g) => `${x.slug}/${g.slug}`));
     let samples = 0;
     books.forEach((b) => {
       const d = b.data;
       const hasFormats = (x) => (x.formats || []).length || (x.files || []).length;
-      const missing = (d.collection ? ["title", "author", "folder", "items"] : ["title", "author", "folder"]).filter((k) => !d[k] || (k === "items" && !d.items.length));
+      const missing = (d.collection ? ["title", "author", "shelf", "items"] : ["title", "author", "shelf"]).filter((k) => !d[k] || (k === "items" && !d.items.length));
       if (!d.collection && !hasFormats(d) && !d.pending && !d.unavailable) missing.push("formats or files");
       if (missing.length) console.warn(`[archive] WARNING ${b.inputPath}: missing ${missing.join(", ")}`);
-      if (d.folder && !known.includes(d.folder)) console.warn(`[archive] WARNING ${b.inputPath}: unknown folder "${d.folder}" (use one of: ${known.join(", ")})`);
+      if (d.shelf && !known.includes(d.shelf)) console.warn(`[archive] WARNING ${b.inputPath}: unknown shelf "${d.shelf}" (use one of: ${known.join(", ")})`);
       (d.formats || []).forEach((f) => {
         if (!f.name || !f.url) console.warn(`[archive] WARNING ${b.inputPath}: a format needs both name and url`);
         if (/drive\.google\.com/.test(f.url || "")) console.warn(`[archive] WARNING ${b.inputPath}: a Google Drive link (the archive no longer uses Drive)`);
@@ -211,9 +195,6 @@ module.exports = function (eleventyConfig) {
     if (t.length > 200) t = t.slice(0, 200).replace(/\s+\S*$/, "") + "…";
     return t;
   });
-
-  // Only the folders that hold at least one book (the archive shows no empty folder buttons).
-  eleventyConfig.addFilter("usedFolders", (list, books) => list.filter((f) => books.some((b) => b.data.folder === f.slug)));
 
   // Places of the Meditation Map: one file per place in src/map/places/. Highlights first, then by name.
   eleventyConfig.addCollection("places", (api) =>

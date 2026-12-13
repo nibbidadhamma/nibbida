@@ -1,7 +1,7 @@
 ---
 title: "Sayadaw U Tejaniya — Collection"
 author: "Sayadaw U Tejaniya (Ashin Tejaniya)"
-folder: various
+shelf: teachers/burmese
 language: English
 collection: true
 shelf_label: "Sayadaw U Tejaniya"
@@ -97,5 +97,4 @@ items:
   terms_check: true
   cover_image: /assets/covers/sayadaw-u-tejaniya-05.webp
   csv_row: 486
-topics: [meditation]
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Buddhist Legends"
 author: "Eugene Watson Burlingame"
-folder: canon
+shelf: canon/stories
 language: English
 cover_image: /assets/covers/buddhist-legends-burlingame.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -12,7 +12,6 @@ formats:
   offers: ["EPUB", "PDF"]
 terms_check: true
 csv_row: 9
-topics: [suttas]
 summary: |
   Eugene Watson Burlingame’s translation of the stories from the Dhammapada commentary that tell the occasion for each verse, first published in three volumes in the Harvard Oriental Series in 1921. This e-book edition (version 2.01b) contains the origin stories for all twenty-six chapters of the Dhammapada but not the front and back matter of the print edition.
 

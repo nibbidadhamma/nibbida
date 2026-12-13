@@ -1,7 +1,7 @@
 ---
 title: "Amaravati Chanting Book, Volumes One and Two"
 author: "Amaravati Publications"
-folder: chanting
+shelf: chanting/chanting
 language: Pali and English
 collection: true
 shelf_label: "Amaravati Chanting"
@@ -40,5 +40,4 @@ items:
   cover_image: /assets/covers/amaravati-chanting-book-02.webp
   csv_row: 124
   terms: "The book’s own notice: “This book is offered for free distribution, please do not sell this book.”"
-topics: [chanting]
 ---

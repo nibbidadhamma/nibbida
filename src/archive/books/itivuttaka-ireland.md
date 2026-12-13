@@ -1,7 +1,7 @@
 ---
 title: "Itivuttaka: The Buddha’s Sayings"
 author: "John D. Ireland"
-folder: canon
+shelf: canon/verses
 language: English
 summary: |
   The Itivuttaka, a book of the Khuddaka Nikāya, translated from the Pali by John D. Ireland. Its short discourses, each combining prose and verse, are arranged by number, beginning with the Section of the Ones and continuing through the Twos, the Threes and onward.
@@ -15,6 +15,5 @@ files:
   file: "itivuttaka-ireland.epub"
 terms_check: true
 csv_row: 36
-topics: [suttas]
 terms: "The book’s own notice: “For free distribution.”"
 ---

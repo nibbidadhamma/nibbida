@@ -1,7 +1,7 @@
 ---
 title: "Mae Chee Kaew: Her Journey to Spiritual Awakening & Enlightenment"
 author: "Bhikkhu Sīlaratano"
-folder: various
+shelf: teachers/thai-forest
 language: English
 other_languages:
   list: ["Chinese", "Portuguese", "Sinhala", "Spanish", "Vietnamese"]
@@ -24,5 +24,4 @@ about: "Listed on Metta Forest Monastery’s book list as available from forestd
 source: "Forest Dhamma Books"
 source_url: "https://forestdhamma.org/"
 csv_row: 443
-topics: [biographies]
 ---

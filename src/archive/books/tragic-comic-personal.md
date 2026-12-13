@@ -1,7 +1,7 @@
 ---
 title: "The Tragic, the Comic & the Personal"
 author: "Ñāṇavīra Thera"
-folder: various
+shelf: teachers/sri-lanka
 language: English
 cover_image: /assets/covers/tragic-comic-personal.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -12,7 +12,6 @@ formats:
   offers: ["EPUB"]
 terms_check: true
 csv_row: 460
-topics: [talks]
 summary: |
   A selection of thirty-one letters by Ñāṇavīra Thera, written between 1956 and 1965, edited with a foreword and notes by Sāmaṇera Bodhesako and published by the Buddhist Publication Society as Wheel No. 339/341 (1987). The foreword explains that Ñāṇavīra (Harold Musson) came to Sri Lanka in 1949 with Osbert Moore, later Ñāṇamoli, and lived alone in a remote area, writing to a few lay correspondents, among them his doctor, a judge, a businessman and a barrister. All but the first two letters are drawn from a larger collected edition.
 

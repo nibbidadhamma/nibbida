@@ -1,7 +1,7 @@
 ---
 title: "Selections from The Connected Discourses of the Buddha"
 author: "Bhikkhu Bodhi"
-folder: various
+shelf: canon/discourses
 language: English
 summary: |
   Selections from Bhikkhu Bodhi’s translation of the Saṃyutta Nikāya, The Connected Discourses of the Buddha, published by Wisdom Publications. The selection keeps his introductions to each of the five parts and translates chosen suttas from a number of saṃyuttas, keeping the original numbering. His introduction to the Sagāthāvagga explains that every sutta in that part contains verses, and how the suttas and verses are numbered.
@@ -15,6 +15,5 @@ files:
   file: "selections-connected-discourses.epub"
 terms_check: true
 csv_row: 416
-topics: [suttas]
 terms: "The book’s own notice: “This selection … is licensed under a Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported License.”"
 ---

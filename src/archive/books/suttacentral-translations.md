@@ -1,7 +1,7 @@
 ---
 title: "SuttaCentral — Translations of the Canon"
 author: "Bhikkhu Sujato and others"
-folder: canon
+shelf: canon/discourses
 language: English
 collection: true
 shelf_label: "SuttaCentral"
@@ -154,5 +154,4 @@ items:
     offers: ["EPUB", "HTML", "Print ZIP"]
   cover_image: /assets/covers/suttacentral-translations-09.webp
   csv_row: 75
-topics: [suttas, vinaya]
 ---

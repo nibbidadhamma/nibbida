@@ -1,7 +1,7 @@
 ---
 title: "A Swift Pair of Messengers"
 author: "Bhikkhu Sujato"
-folder: various
+shelf: study/early
 language: English
 cover_image: /assets/covers/a-swift-pair-of-messengers.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -10,7 +10,6 @@ files:
   file: "a-swift-pair-of-messengers.epub"
 terms_check: true
 csv_row: 426
-topics: [meditation]
 summary: |
   A study of samatha (tranquility) and vipassanā (insight) in Buddhist meditation, built around what the suttas themselves say. The introduction says it is not a beginner’s guide: it is meant for readers with some knowledge and experience of meditation who are confused by the conflicting views of meditation teachers. The sutta passages are at the center, with the author’s explanations alongside.
 

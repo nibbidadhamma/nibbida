@@ -1,7 +1,7 @@
 ---
 title: Sutta Nipāta
 author: Laurence Khantipalo Mills (translator)
-folder: canon
+shelf: canon/verses
 language: English
 recommended: true
 cover_image: /assets/covers/sutta-nipata.webp
@@ -19,5 +19,4 @@ about: A poetic translation of the beloved text from the Pali canon.
 source: SuttaCentral, 2015
 source_url: https://suttacentral.net/snp1.1/en/mills
 terms: 'Creative Commons Zero (CC0): the translator has waived all copyright.'
-topics: [suttas]
 ---

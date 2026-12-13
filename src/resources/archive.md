@@ -4,16 +4,16 @@ title: Dhamma-Dāna Archive
 eyebrow: Resources
 subtitle: A collection of free Buddhist books
 permalink: /resources/archive/
-description: More than 300 free Buddhist books.
+description: About 170 free Buddhist books.
 ---
 
-*There are many Buddhist books given away freely online, so called Dhamma-dāna. But where to find them, and which one to read? This is a selection of more than 300 books, gathered from different online sources.*
+*There are many Buddhist books given away freely online, so called Dhamma-dāna. But where to find them, and which one to read? This is a selection of about 170 books, gathered from different online sources.*
 
 Below are the books chosen for this site, starting with the recommended ones. Choose a book to open its card with all its information and links. Cover pictures are small thumbnails and belong to their publishers. If you are a rights holder and would like one removed, please [write to me](mailto:nibbidadhamma@gmail.com).
 
 <!--shelf-->
 
-The books are either from modern meditation teachers and scholars, or translations of the Buddhist canon and its commentaries. The main language in the archive is English, but there’s also a Swedish and German folder. Later on, more languages might also be added with the help of others.
+The books are either from modern meditation teachers and scholars, or translations of the Buddhist canon and its commentaries. The main language in the archive is English. Later on, more languages might also be added with the help of others.
 
 > *"Dhammadāna is the noblest among practices of gifts, as it lies in offering the knowledge of the dhamma to sentient beings. Gift (dāna) of the teaching on reality (dhamma)."*  
 > – Pali English Glossary
@@ -40,9 +40,9 @@ Special acknowledgements to the top contributors (please click to visit their we
 
 ## A quick walkthrough of the archive
 
-All the books by modern writers are put in the folder Various Authors. In Buddhist Canon & Tipitaka you find translations of old scriptures that all Buddhists consider sacred and important, plus some commentaries. In the folder Chanting Books you find different compilations of holy texts meant to be used for chanting aloud and to do ceremonial practice. In Dictionaries, Guides etc. you find helpful books about the Pali language or books that tries to explain a certain topic. In Swedish Dhamma Writings you find books and translations in the Swedish language. Same with German Dhamma Writings.
+The books are sorted on four shelves. In The Canon and its Commentaries you find translations of old scriptures that all Buddhists consider sacred and important, plus some commentaries. In Teachers you find the books by modern teachers, and about their lives, grouped by tradition. In Study and Reference you find studies of early Buddhism, books from other traditions and other helpful books. In Chanting and Monastic Life you find different compilations of holy texts meant to be used for chanting aloud and to do ceremonial practice, and the monastic codes.
 
-The books are shown in alphabetical order by title. Use the folder buttons above the shelf to see one folder at a time.
+Start here, at the top, shows the recommended books. Within each group the books are shown in alphabetical order by title. Use the search box to find a book by title, author or Pali word.
 
 ## New to e-books?
 
