@@ -5,7 +5,14 @@ shelf: teachers/burmese
 language: English
 cover_image: /assets/covers/clock-of-vipassana-has-struck.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-unavailable: "Not offered here: the book’s own notice reserves its rights, so the publisher’s or author’s permission is needed first."
+formats:
+- name: "All formats"
+  label: "Print edition at pariyatti.org"
+  url: "https://pariyatti.org/products/4199"
+  offers: ["Print"]
+source: "Pariyatti"
+source_url: "https://pariyatti.org/products/4199"
+terms: "Not hosted here: the book’s own notice reserves its rights. Pariyatti sells the print edition; its page also links the eBook editions for sale."
 terms_check: true
 csv_row: 488
 summary: |
