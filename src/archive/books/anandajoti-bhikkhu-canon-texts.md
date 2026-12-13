@@ -1,7 +1,7 @@
 ---
 title: Ānandajoti Bhikkhu — Texts from the Canon
 author: Ānandajoti Bhikkhu
-folder: canon
+shelf: canon/discourses
 language: "English, Pali and English, or Pali (see each book)"
 collection: true
 shelf_label: "Ānandajoti · Canon"
@@ -172,5 +172,4 @@ items:
   cover_image: /assets/covers/anandajoti-bhikkhu-canon-texts-08.webp
   csv_row: 7
   hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
-topics: [suttas, vinaya]
 ---

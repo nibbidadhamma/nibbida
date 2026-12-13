@@ -1,7 +1,7 @@
 ---
 title: "The Dhammapada"
 author: "Narada"
-folder: canon
+shelf: canon/verses
 language: English
 summary: |
   A translation of the Dhammapada by Venerable Nārada Mahā Thera, with a preface in which he explains the meaning of the title, how the verses were collected at the First Council, and that the 423 verses were spoken on about 300 occasions, as told in Buddhaghosa’s commentary. The preface also comments on the first two verses and on the ethical and philosophical teachings the collection illustrates.
@@ -15,6 +15,5 @@ files:
   file: "dhammapada-narada.epub"
 terms_check: true
 csv_row: 26
-topics: [suttas]
 terms: "The book’s own notice: “Strictly for free distribution only.”"
 ---

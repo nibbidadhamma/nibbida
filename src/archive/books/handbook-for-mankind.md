@@ -1,7 +1,7 @@
 ---
 title: "Handbook for Mankind"
 author: "Buddhadāsa Bhikkhu"
-folder: various
+shelf: teachers/other
 language: English
 cover_image: /assets/covers/handbook-for-mankind.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -19,5 +19,4 @@ summary_based_on: "title page, contents, foreword, about the translator"
 about: "Lectures given in 1956 to a group of prospective judges. BuddhaNet eBook edition."
 source: "BuddhaNet eBook library"
 csv_row: 429
-topics: [talks]
 ---

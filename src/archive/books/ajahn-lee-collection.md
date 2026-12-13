@@ -1,7 +1,7 @@
 ---
 title: "Ajaan Lee Dhammadharo — Collection"
 author: "Ajaan Lee Dhammadharo"
-folder: various
+shelf: teachers/thai-forest
 language: English
 collection: true
 shelf_label: "Ajaan Lee"
@@ -129,5 +129,4 @@ items:
     offers: ["Online", "EPUB", "PDF", "AZW3", "KEPUB"]
   cover_image: /assets/covers/ajahn-lee-06.webp
   csv_row: 376
-topics: [meditation]
 ---

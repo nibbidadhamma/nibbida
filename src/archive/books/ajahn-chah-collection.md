@@ -1,7 +1,7 @@
 ---
 title: "Ajahn Chah — Collection"
 author: "Ajahn Chah"
-folder: various
+shelf: teachers/thai-forest
 language: English
 collection: true
 shelf_label: "Ajahn Chah"
@@ -93,5 +93,4 @@ items:
     offers: ["Online", "EPUB", "PDF", "AZW3", "KEPUB"]
   cover_image: /assets/covers/ajahn-chah-05.webp
   csv_row: 360
-topics: [meditation]
 ---

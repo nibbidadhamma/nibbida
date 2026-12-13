@@ -1,7 +1,7 @@
 ---
 title: 'Dhamma Everywhere: Welcoming Each Moment with Awareness + Wisdom'
 author: Sayadaw U Tejaniya
-folder: various
+shelf: teachers/burmese
 language: English
 other_languages:
   list: ["Chinese", "Dutch", "German", "Russian"]
@@ -24,5 +24,4 @@ summary_based_on: "title page, contents, acknowledgements, note to the reader"
 about: Teachings on awareness and wisdom in everyday life.
 source: Ashin Tejaniya
 terms: A gift of Dhamma; it must not be sold. © Ashin Tejaniya 2011.
-topics: [meditation]
 ---

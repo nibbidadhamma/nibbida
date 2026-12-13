@@ -4,7 +4,7 @@ plain: true
 ---
 {% from "cover.njk" import cover %}
 {% from "bookinfo.njk" import info, items %}
-{% set fo = folder | folderInfo(archive.folders) %}
+{% set fo = shelf | shelfInfo %}
 {% set me = (collections.books | byUrl(page.url)).data %}
 <div class="page book-page">
 {% from "share.njk" import share %}{{ share(env.siteUrl + (page.url | url), (title + " — " + site.name) if title else site.name, "share-top") }}

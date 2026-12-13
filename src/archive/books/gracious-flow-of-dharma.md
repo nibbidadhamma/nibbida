@@ -1,7 +1,7 @@
 ---
 title: "The Gracious Flow of Dharma"
 author: "S. N. Goenka"
-folder: various
+shelf: teachers/burmese
 language: English
 cover_image: /assets/covers/gracious-flow-of-dharma.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."

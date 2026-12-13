@@ -1,7 +1,7 @@
 ---
 title: "A History of Mindfulness"
 author: "Bhikkhu Sujato"
-folder: various
+shelf: study/early
 language: English
 cover_image: /assets/covers/a-history-of-mindfulness.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -10,7 +10,6 @@ files:
   file: "a-history-of-mindfulness.epub"
 terms_check: true
 csv_row: 425
-topics: [meditation]
 summary: |
   A study of how the Satipaṭṭhāna Sutta and the practice of mindfulness took shape in early Buddhism, subtitled “How tranquillity worsted insight in the Satipaṭṭhāna Sutta.” The first part, “The GIST,” sets out a theory of the hidden structure of the early texts: three strata of early texts, the agreement between them, and the aṅgas, with chapters on the evolution of the four truths and on what happened at the Sattapaṇṇi Cave.
 

@@ -1,7 +1,7 @@
 ---
 title: "Ṭhānissaro Bhikkhu — Texts from the Canon"
 author: "Ṭhānissaro Bhikkhu"
-folder: canon
+shelf: canon/discourses
 language: English
 collection: true
 shelf_label: "Ṭhānissaro · Canon"
@@ -231,5 +231,4 @@ items:
     offers: ["Online", "EPUB", "PDF", "AZW3", "KEPUB"]
   cover_image: /assets/covers/thanissaro-bhikkhu-canon-texts-11.webp
   csv_row: 41
-topics: [suttas]
 ---

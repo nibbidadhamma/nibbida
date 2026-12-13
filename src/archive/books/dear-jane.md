@@ -1,7 +1,7 @@
 ---
 title: "Dear Jane: Wisdom from the Forest for an English Buddhist"
 author: "Bhikkhu Paññāvaddho and Jane Browne"
-folder: various
+shelf: teachers/thai-forest
 language: English
 cover_image: /assets/covers/dear-jane.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -18,5 +18,4 @@ summary: |
 summary_based_on: "title page, photographs, introduction"
 about: "Letters, Thailand 1961–1979 and England."
 csv_row: 391
-topics: [talks]
 ---

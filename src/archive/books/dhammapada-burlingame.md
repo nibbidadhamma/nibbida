@@ -1,7 +1,7 @@
 ---
 title: "Dhammapada"
 author: "Eugene Watson Burlingame"
-folder: canon
+shelf: canon/verses
 language: English
 summary: |
   The Dhammapada in Eugene Watson Burlingame’s translation, extracted from his translation of the Dhammapada commentary (Harvard Oriental Series, volumes 28–30, 1921). It gives the verses alone, without the stories, arranged in the twenty-six books from Pairs (Yamaka Vagga) to The Brahman (Brāhmaṇa Vagga), with verse numbers.
@@ -15,5 +15,4 @@ formats:
   offers: ["PDF"]
 terms_check: true
 csv_row: 25
-topics: [suttas]
 ---

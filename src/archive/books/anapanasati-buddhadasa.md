@@ -1,7 +1,7 @@
 ---
 title: "Ānāpānasati (Mindfulness of Breathing)"
 author: "Buddhadāsa Bhikkhu"
-folder: canon
+shelf: teachers/other
 language: English
 cover_image: /assets/covers/anapanasati-buddhadasa.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -20,5 +20,4 @@ about: "Translated from the Thai version by Bhikkhu Nāgasena. First edition 198
 source: "BuddhaNet eBook library"
 terms: "© 1976 Puran Singh. No further terms in the opening pages."
 csv_row: 2
-topics: [meditation]
 ---

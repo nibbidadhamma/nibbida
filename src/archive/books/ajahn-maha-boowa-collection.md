@@ -1,7 +1,7 @@
 ---
 title: "Ajahn Mahā Boowa — Collection"
 author: "Ajahn Mahā Boowa Ñāṇasampanno"
-folder: various
+shelf: teachers/thai-forest
 language: English
 collection: true
 shelf_label: "Ajahn Mahā Boowa"
@@ -158,5 +158,4 @@ items:
   terms_check: true
   cover_image: /assets/covers/ajahn-maha-boowa-08.webp
   csv_row: 372
-topics: [meditation, biographies]
 ---

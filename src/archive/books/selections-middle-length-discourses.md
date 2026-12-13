@@ -1,7 +1,7 @@
 ---
 title: "Selections from The Middle Length Discourses of the Buddha"
 author: "Bhikkhu Bodhi"
-folder: various
+shelf: canon/discourses
 language: English
 summary: |
   Selections from The Middle Length Discourses of the Buddha, the translation of the Majjhima Nikāya by Bhikkhu Ñāṇamoli and Bhikkhu Bodhi, published by Wisdom Publications. It contains Bhikkhu Bodhi’s introduction, summaries of all 152 suttas, and the full text of about forty-eight of them. The introduction explains that the Majjhima Nikāya is the second collection of the Sutta Piṭaka, named for the middle length of its suttas, and that its 152 suttas are arranged in three sets of fifty without any teaching sequence, so almost any sutta can be read on its own.
@@ -15,6 +15,5 @@ files:
   file: "selections-middle-length-discourses.epub"
 terms_check: true
 csv_row: 417
-topics: [suttas]
 terms: "The book’s own notice: “This selection … is licensed under a Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported License.”"
 ---

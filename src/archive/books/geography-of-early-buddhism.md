@@ -1,7 +1,7 @@
 ---
 title: "Geography of Early Buddhism"
 author: "Bimala Churn Law"
-folder: dictionaries
+shelf: study/reference
 language: English
 cover_image: /assets/covers/geography-of-early-buddhism.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."

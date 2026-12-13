@@ -1,7 +1,7 @@
 ---
 title: "Jātaka — The Birth Stories"
 author: "E. B. Cowell (editor); Vipassana Research Institute"
-folder: canon
+shelf: canon/stories
 language: English
 collection: true
 shelf_label: "Jātaka"
@@ -166,5 +166,4 @@ items:
   terms_check: true
   cover_image: /assets/covers/jataka-12.webp
   csv_row: 93
-topics: [suttas]
 ---

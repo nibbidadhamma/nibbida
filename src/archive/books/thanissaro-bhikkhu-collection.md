@@ -1,7 +1,7 @@
 ---
 title: "Ṭhānissaro Bhikkhu — Collection"
 author: "Ṭhānissaro Bhikkhu"
-folder: various
+shelf: teachers/thai-forest
 language: English
 collection: true
 shelf_label: "Ṭhānissaro Bhikkhu"
@@ -197,5 +197,4 @@ items:
     offers: ["Online", "EPUB", "PDF", "AZW3", "KEPUB"]
   cover_image: /assets/covers/thanissaro-bhikkhu-10.webp
   csv_row: 501
-topics: [biographies, suttas]
 ---

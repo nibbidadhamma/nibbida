@@ -1,7 +1,7 @@
 ---
 title: "Encouragements Towards Awakening on Retreat"
 author: "Bhante Bodhidhamma"
-folder: various
+shelf: teachers/burmese
 language: English
 cover_image: /assets/covers/encouragements-towards-awakening.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -12,7 +12,6 @@ formats:
   offers: ["EPUB", "PDF"]
 terms_check: true
 csv_row: 404
-topics: [meditation]
 summary: |
   A collection of short “encouragements” by Bhante Bodhidhamma for people on meditation retreat, especially long retreats, published by Satipanya Buddhist Retreat (second edition, 2019) and dedicated to his students. The pieces are grouped in five parts. “The Basics” covers aims and objectives, confidence and the refuges, sila (the training rules), bowing and samvega. “The Practice” covers posture, the breath, noting intention and daily activities, standing and walking meditation, and staying mindful between sessions.
 

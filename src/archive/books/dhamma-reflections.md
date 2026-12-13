@@ -1,7 +1,7 @@
 ---
 title: 'Dhamma Reflections: Collected Essays of Bhikkhu Bodhi'
 author: Bhikkhu Bodhi
-folder: various
+shelf: teachers/sri-lanka
 language: English
 recommended: true
 cover_image: /assets/covers/dhamma-reflections.webp
@@ -20,5 +20,4 @@ about: Fifty-three essays by Bhikkhu Bodhi, first published by the BPS in newsle
 source: Buddhist Publication Society
 source_url: https://bps.lk/book/dhamma-reflections
 terms: © Buddhist Publication Society.
-topics: [talks]
 ---

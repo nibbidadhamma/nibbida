@@ -1,7 +1,7 @@
 ---
 title: "Psalms of the Sisters"
 author: "Mrs. C.A.F. Rhys Davids"
-folder: canon
+shelf: canon/verses
 language: English
 cover_image: /assets/covers/therigatha-psalms-of-the-sisters.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -12,7 +12,6 @@ formats:
   offers: ["EPUB", "PDF"]
 terms_check: true
 csv_row: 74
-topics: [suttas]
 summary: |
   Mrs. C. A. F. Rhys Davids’ verse translation of the Therīgāthā, the verses attributed to early Buddhist nuns, published for the Pali Text Society as part I of Psalms of the Early Buddhists, together with the stories of each nun from Dhammapāla’s commentary, “The Elucidation of the Highest Meaning.” This e-book (2012) comes from the online edition of A Celebration of Women Writers, without the index.
 

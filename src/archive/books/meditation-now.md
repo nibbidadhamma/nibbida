@@ -1,7 +1,7 @@
 ---
 title: "Meditation Now: Inner Peace Through Inner Wisdom"
 author: "S. N. Goenka"
-folder: various
+shelf: teachers/burmese
 language: English
 cover_image: /assets/covers/meditation-now.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -20,5 +20,4 @@ about: "Vipassana Research Institute."
 source: "Vipassana Research Institute"
 source_url: "https://www.vridhamma.org"
 csv_row: 478
-topics: [meditation]
 ---

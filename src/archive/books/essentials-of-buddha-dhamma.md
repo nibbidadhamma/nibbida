@@ -1,7 +1,7 @@
 ---
 title: "The Essentials of Buddha-Dhamma in Meditative Practice"
 author: "Sayagyi U Ba Khin"
-folder: various
+shelf: teachers/burmese
 language: English
 other_languages:
   list: ["Chinese (Traditional)", "German", "Italian", "Portuguese", "Spanish", "Vietnamese"]
@@ -21,5 +21,4 @@ formats:
   offers: ["EPUB", "PDF", "MOBI"]
 terms_check: true
 csv_row: 489
-topics: [meditation]
 ---

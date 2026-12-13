@@ -1,7 +1,7 @@
 ---
 title: 'The Life of the Buddha: According to the Pali Canon'
 author: Bhikkhu Ñāṇamoli
-folder: various
+shelf: canon/stories
 language: English
 recommended: true
 cover_image: /assets/covers/life-of-the-buddha.webp
@@ -20,5 +20,4 @@ about: A life of the Buddha told in the words of the Pali Canon, translated, sel
 source: Buddhist Publication Society
 source_url: https://bps.lk/book/the-life-of-the-buddha
 terms: © Buddhist Publication Society. Not to be reproduced without the publisher’s permission.
-topics: [biographies, suttas]
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Buddha-Nature, Human Nature"
 author: "Ajahn Sucitto"
-folder: various
+shelf: teachers/thai-forest
 language: English
 cover_image: /assets/covers/buddha-nature-human-nature.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -12,7 +12,6 @@ formats:
   offers: ["EPUB", "PDF"]
 terms_check: true
 csv_row: 393
-topics: [talks]
 summary: |
   A book by Ajahn Sucitto about our environment and the effects Buddhism has had and can have on it. The preface explains that it grew from a 2013 Vipassana teachers’ conference at Spirit Rock, where the teachers were asked what they could do to raise awareness of climate change, and from his earlier booklet Buddha-Nature (1989).
 

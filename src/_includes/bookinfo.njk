@@ -21,7 +21,7 @@
 {%- if d.summary %}{% for para in d.summary | trim | split("\n\n") %}<p class="summary">{{ para | para | safe }}</p>{% endfor %}{% endif %}
 {% if d.about %}<p class="about">{{ d.about }}</p>{% endif %}
 <dl>
-<dt>Folder</dt><dd>{{ fo.title }}</dd>
+<dt>Shelf</dt><dd>{% if fo.anchor %}<a href="{{ '/resources/archive/' | url }}#{{ fo.anchor }}">{{ fo.title }}</a>{% else %}{{ fo.title }}{% endif %}</dd>
 {% if d.language and d.language != "English" %}<dt>Language</dt><dd>{{ d.language }}</dd>{% endif %}
 {% if d.other_languages %}<dt>Other languages available</dt><dd>{{ d.other_languages.list | join(", ") }}, at <a href="{{ d.other_languages.url }}">{{ d.other_languages.at }}</a></dd>{% endif %}
 {% if d.collection %}<dt>Books</dt><dd>{{ d.items | length }}</dd>{% else %}<dt>Formats</dt><dd>{% if d.available %}{{ d.available }}{% elif d | formatNames %}{{ d | formatNames | replace(" · ", ", ") }}{% else %}None offered here{% endif %}</dd>{% endif %}
