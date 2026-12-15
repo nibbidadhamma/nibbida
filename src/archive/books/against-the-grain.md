@@ -6,14 +6,16 @@ language: English
 cover_image: /assets/covers/against-the-grain.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
 formats:
+- name: "PDF"
+  label: "Download PDF (muttodaya.org)"
+  url: "https://muttodaya.org/books/against_the_grain.pdf"
 - name: "All formats"
   label: "PDF and print copy at muttodaya.org"
   url: "https://muttodaya.org/muttodaya/home.php?lang=DEU&page=a129ef19-3f5a-11ea-87e4-dc8b28136366"
   offers: ["PDF", "Print"]
 source: "Muttodaya Dhamma"
 source_url: "https://muttodaya.org/muttodaya/home.php?lang=DEU&page=a129ef19-3f5a-11ea-87e4-dc8b28136366"
-terms: "Not hosted here: the book’s own notice reserves its rights. The monastery’s books page offers the PDF and a print copy."
-terms_check: true
+terms: "A gift of Dhamma; sale or other commercial use is prohibited. Permission to reproduce it for free distribution can be obtained from the publisher. Not hosted here: the PDF is free at muttodaya.org."
 summary: |
   A long commentary on the Satipaṭṭhāna discourse by Mettiko Bhikkhu of Muttodaya Monastery, rewritten by the author in English from his German original of 2024 and edited by Michael Sansom. Each chapter is introduced by a section of the discourse itself, so the book follows the text from beginning to end. It also contains cartoons drawn by the author.
 
