@@ -1,6 +1,6 @@
 # Launch checklist (internal notes; leave this file out of the fresh public repository)
 
-Updated 12 December 2026, against `build-skeleton` after PR 13. The test site is https://nibbidadhamma.github.io/nibbida/ (built with `NOINDEX=1`). The build is clean: 102 files, no warnings.
+Updated 16 December 2026, against `build-skeleton` after PR 22. The test site is https://nibbidadhamma.github.io/nibbida/ (built with `NOINDEX=1`). The build is clean, with no warnings.
 
 Who does each step:
 - **Nib**: a decision, an answer or a setting that only Nib can give.
@@ -18,14 +18,9 @@ Merges and deploys always wait for Nib's go-ahead.
 - [ ] **Thread:** add the pins and links to PR 4, then ask to merge.
 
 ### 2. Archive checks
-- [ ] **Nib:** decide what to do with the 11 cards that say "Not offered here" (ask for permission, keep the card as it is, or remove it).
-  - No notice in the file: the six Jatak Tales books (VRI).
-  - Rights reserved: Against the Grain (Mettiko Bhikkhu); Nature and the Environment in Early Buddhism (S. Dhammika); The Clock of Vipassana Has Struck (U Ba Khin, Confalonieri); Maha-Si Insight Meditation (Mahāsi collection); Collecting Gold Dust (Tejaniya collection).
-- [ ] **Nib:** Jatak Tales. The six cards have descriptions, but no file is offered, and the files give no title page, translator or terms. Their English seems to follow Cowell, though the files don't say so. Keep, link elsewhere, or remove. A thread can look for an official tipitaka.org page to link.
 - [ ] **Thread, on Nib's computer:** check the translator's name "U Min Swe" on the title page of Brahmavihāra Dhamma (Mahāsi collection). The PDF's font was scrambled, so the name was read from decoded text.
 - [ ] **Nib:** Ānandajoti's Jātaka. The standalone card hosts version 2 (2022). The Ānandajoti collection has version 3 (2023) of the same work. Choose: replace version 2 with version 3, or keep both. A thread then makes the change.
 - [ ] **Nib:** Sutta Nipāta (Mills) cover, the black swan. Find the artist or confirm the license with SuttaCentral, or use the generated cover.
-- [ ] **Nib:** the archive page says "more than 300 books". The site now has 78 single books and 13 collections with 96 books inside them, about 174 in all. Choose the new wording.
 
 ### 3. Open points from the site reviews
 The Pali spelling and Donate questions from the first review were settled in PR 3 (5 December). These remain:
@@ -65,7 +60,7 @@ The last full check was on 20 November 2026. The cloud cannot reach outside site
 - The Dhammadana 3D bookshelf: paused on purpose and kept out of this site (PR 12 closed unmerged). Its notes are in the project files, not here.
 
 ## Done
-- Sample books deleted; the real archive is in (PRs 2–13): cards, collections, original covers, fuller descriptions, topics, real formats, and 55 hosted files with each book's notice. No Google Drive links remain, and no card says "added here soon".
+- Sample books deleted; the real archive is in (PRs 2–13): cards, collections, original covers, fuller descriptions, topics, real formats, and 55 hosted files with each book's notice. No Google Drive links remain, and no card says "added here soon" or "Not offered here" (PR 22 removed the Jātaka collection and linked the last four).
 - Hosting decisions: all BPS books hosted (Nib's decision); Ānandajoti's permission covers his books, including Pure Inspiration.
 - Buddhadhamma and Dhamma Everywhere link their official pages, so no permission is needed unless they should be hosted. The Buddhadhamma email is only needed for hosting.
 - Breathing Like a Buddha links Abhayagiri's page. Wings to Awakening links the current dhammatalks.org edition.
