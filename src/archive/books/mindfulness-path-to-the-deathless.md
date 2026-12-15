@@ -1,8 +1,12 @@
 ---
 title: "Mindfulness: The Path to the Deathless"
 author: "Ajahn Sumedho"
-folder: various
+shelf: teachers/thai-forest
 language: English
+other_languages:
+  list: ["Russian"]
+  at: "amaravati.org"
+  url: "https://media.amaravati.org/en/dhamma-books/mindfulness-the-path-to-the-deathless-ru"
 cover_image: /assets/covers/mindfulness-path-to-the-deathless.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
 formats:
@@ -12,7 +16,6 @@ formats:
   offers: ["EPUB", "PDF"]
 terms_check: true
 csv_row: 394
-topics: [meditation]
 summary: |
   Instructions and reflections on Buddhist meditation drawn from talks Ajahn Sumedho gave in the early 1980s, mostly to monastics, compiled and introduced by Ajahn Sucitto and published by Amaravati Publications. The introduction says his approach encourages personal enquiry and reflection rather than a technical system; this fourth edition (2012) appeared after Ajahn Sumedho retired as abbot of Amaravati, with some 1980s examples updated.
 

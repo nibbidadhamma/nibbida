@@ -1,7 +1,7 @@
 ---
 title: "For the Benefit of Many"
 author: "S. N. Goenka"
-folder: various
+shelf: teachers/burmese
 language: English
 cover_image: /assets/covers/for-the-benefit-of-many.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."

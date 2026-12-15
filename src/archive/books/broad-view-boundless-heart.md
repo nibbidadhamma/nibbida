@@ -1,7 +1,7 @@
 ---
 title: "Broad View, Boundless Heart"
 author: "Ajahn Amaro and Ajahn Pasanno"
-folder: various
+shelf: teachers/thai-forest
 language: English
 summary: |
   A short book by Ajahn Pasanno and Ajahn Amaro, published by Amaravati Publications, on the brahmavihāras. Ajahn Pasanno’s “Sublime Abiding Places for the Heart,” adapted from a 1999 workshop at Abhayagiri Buddhist Monastery with the Sati Center for Buddhist Studies, explains loving-kindness, compassion, sympathetic joy and equanimity through the Buddha’s discourses, beginning with the chant of the Divine Abidings. Ajahn Amaro’s “Illuminating the Dust: Brahmaviharas in Action” follows.
@@ -17,5 +17,4 @@ formats:
   offers: ["EPUB", "PDF"]
 terms_check: true
 csv_row: 339
-topics: [talks]
 ---

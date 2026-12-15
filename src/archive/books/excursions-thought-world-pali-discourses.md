@@ -1,7 +1,7 @@
 ---
 title: "Excursions into the Thought-World of the Pāli Discourses"
 author: "Bhikkhu Anālayo"
-folder: various
+shelf: study/early
 language: English
 cover_image: /assets/covers/excursions-thought-world-pali-discourses.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -19,5 +19,4 @@ source: "Pariyatti"
 source_url: "https://pariyatti.org/products/4364"
 terms: "Link to Pariyatti only."
 csv_row: 407
-topics: [suttas]
 ---

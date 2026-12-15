@@ -5,48 +5,39 @@ plain: true
 {% from "cover.njk" import cover %}
 {% from "bookinfo.njk" import info, items %}
 {% set shelf %}
+{%- macro bk(b) -%}
+{%- set fo = b.data.shelf | shelfInfo %}
+<a class="bk{% if b.data.recommended %} rec{% endif %}" href="{{ b.url | url }}" data-slug="{{ b.fileSlug }}" data-title="{{ b.data.title }}" aria-label="{{ b.data.title }}, by {{ b.data.author }}{% if b.data.recommended %} (recommended){% endif %}" data-order="{{ fo.order }}" data-shelf="{{ b.data.shelf.split('/')[0] }}" data-rec="{% if b.data.recommended %}1{% else %}0{% endif %}" data-search="{{ (b.data.title ~ ' ' ~ b.data.author ~ ' ' ~ (b.data.about or '') ~ ' ' ~ fo.title ~ ' ' ~ (b.data.items | itemText)) | plain }}">
+{{ cover(b.data.title, b.data.author, fo.tone, "", "", b.data.cover_image | coverFile, b.data.collection, b.data.shelf_label) }}
+<span class="fm">{% if b.data.collection %}Collection · {{ b.data.items | length }} books{% elif b.data.available %}{{ b.data.available }}{% elif b.data.unavailable and not (b.data | formatNames) %}Not offered here{% else %}{{ b.data | formatNames | replace(" · ", " · ") }}{% endif %}</span>
+</a>
+{%- endmacro %}
 <div class="ctl" hidden>
 <label class="srch"><span>Search the archive</span><input type="search" placeholder="Title, author or Pali word"></label>
-<div class="chips" role="group" aria-label="Folders">
-<button type="button" class="chip" data-folder="recommended" aria-pressed="true">Recommended</button>
-<button type="button" class="chip" data-folder="all" aria-pressed="false">All</button>
-<button type="button" class="chip" data-folder="collections" aria-pressed="false">Collections</button>
-{%- for f in archive.folders | usedFolders(collections.books) %}
-<button type="button" class="chip" data-folder="{{ f.slug }}" aria-pressed="false">{{ f.title }}</button>
+<div class="chips" role="group" aria-label="Shelves">
+<button type="button" class="chip" data-shelf="all" aria-pressed="true">All</button>
+<button type="button" class="chip" data-shelf="rec" aria-pressed="false">Recommended</button>
+{%- for sh in archive.shelves %}
+<button type="button" class="chip" data-shelf="{{ sh.slug }}" aria-pressed="false">{{ sh.title }}</button>
 {%- endfor %}
 </div>
-{%- set used = collections.books | usedTopics(archive.topics) %}
-{%- if used.length %}
-<div class="chips topics" role="group" aria-label="Topics">
-<span class="lab">Topic</span>
-<button type="button" class="chip tchip" data-topic="" aria-pressed="true">All topics</button>
-{%- for t in used %}
-<button type="button" class="chip tchip" data-topic="{{ t.slug }}" aria-pressed="false">{{ t.title }}</button>
-{%- endfor %}
-</div>
-{%- endif %}
-<label class="auth"><span>Author</span><select>
-<option value="">All authors</option>
-{%- for a in collections.books | authorList %}
-<option value="{{ a.key }}">{{ a.name }}</option>
-{%- endfor %}
-</select></label>
 <p class="count" aria-live="polite"></p>
 </div>
 <article class="book-card" id="book-card" aria-live="polite" tabindex="-1" hidden></article>
 <div class="shelf" id="shelf">
+{#- Group headings: shown when one shelf is chosen, each before the first book of its group. -#}
+{%- for sh in archive.shelves %}{% for g in sh.groups %}{% if (collections.books | inShelf(sh.slug + "/" + g.slug)).length %}
+{%- set fo = (sh.slug + "/" + g.slug) | shelfInfo %}
+<h3 class="sh-head" data-order="{{ fo.order }}" data-shelf="{{ sh.slug }}" hidden>{{ g.title }}</h3>
+{%- endif %}{% endfor %}{% endfor %}
 {%- for b in collections.books %}
-{%- set fo = b.data.folder | folderInfo(archive.folders) %}
-<a class="bk" href="{{ b.url | url }}" data-slug="{{ b.fileSlug }}" aria-label="{{ b.data.title }}, by {{ b.data.author }}" data-folder="{{ b.data.folder }}" data-rec="{% if b.data.recommended %}1{% else %}0{% endif %}" data-coll="{% if b.data.collection %}1{% else %}0{% endif %}" data-authors="{{ b.data | authorKeys }}" data-topics="|{{ (b.data.topics or []) | join("|") }}|" data-search="{{ (b.data.title ~ ' ' ~ b.data.author ~ ' ' ~ (b.data.about or '') ~ ' ' ~ (b.data.items | itemText)) | plain }}">
-{{ cover(b.data.title, b.data.author, fo.tone, "", "", b.data.cover_image | coverFile, b.data.collection, b.data.shelf_label) }}
-<span class="fm">{% if b.data.collection %}Collection · {{ b.data.items | length }} books{% elif b.data.available %}{{ b.data.available }}{% elif b.data.unavailable and not (b.data | formatNames) %}Not offered here{% else %}{{ b.data | formatNames | replace(" · ", " · ") }}{% endif %}</span>
-</a>
+{{ bk(b) }}
 {%- endfor %}
 </div>
 <p class="none" hidden>No books match.</p>
 <div class="book-cards" hidden>
 {%- for b in collections.books %}
-{%- set fo = b.data.folder | folderInfo(archive.folders) %}
+{%- set fo = b.data.shelf | shelfInfo %}
 <template data-slug="{{ b.fileSlug }}">
 <p class="tag">{{ fo.title }}{% if b.data.collection %} · Collection of {{ b.data.items | length }} books{% endif %}</p>
 <div class="bc-top">
@@ -64,6 +55,7 @@ plain: true
 </div>
 {% endset %}
 <div class="page archive-page">
+{% from "share.njk" import share %}{{ share(env.siteUrl + (page.url | url), (title + " — " + site.name) if title else site.name, "share-top") }}
 {% if eyebrow %}<p class="eyebrow">{{ eyebrow }}</p>{% endif %}
 <h1>{{ title }}</h1>
 {% if subtitle %}<p class="subtitle">{{ subtitle }}</p>{% endif %}
@@ -73,4 +65,4 @@ plain: true
 </div>
 {{ "O2" | ornament("orn-o2 orn-end") | safe }}
 </div>
-<script src="{{ '/assets/archive.js' | url }}" defer></script>
+<script src="{{ '/assets/archive.js' | v | url }}" defer></script>

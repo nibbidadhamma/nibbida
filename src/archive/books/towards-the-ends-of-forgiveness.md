@@ -1,7 +1,7 @@
 ---
 title: "Towards the End of Forgiveness"
 author: "Bhante Bodhidhamma"
-folder: various
+shelf: teachers/burmese
 language: English
 summary: |
   A reflection by Bhante Bodhidhamma on forgiveness, built around the story of Aṅgulimāla, the murderer converted by the Buddha, published by Satipanya Buddhist Retreat (second edition, 2019) and originally paired with an audio monologue read by Barry Letts. The preface explains that the author was interested less in the moment of conversion than in the purification of the heart that follows it, which he calls the process of forgiveness, and that both the monologue and the essay address what that process needs. He names the Theragāthā and the Aṅgulimāla Sutta (MN 86) as the primary sources.

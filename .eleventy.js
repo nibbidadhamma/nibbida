@@ -21,6 +21,15 @@ module.exports = function (eleventyConfig) {
   // Books hosted on this site are kept in src/archive/files and published at /archive/files/.
   eleventyConfig.addPassthroughCopy("src/archive/files");
 
+  // "/assets/site.css" -> "/assets/site.css?v=1a2b3c4d": the number changes when the file changes,
+  // so browsers fetch a style or script again after an update instead of using an old copy.
+  const crypto = require("crypto");
+  eleventyConfig.addFilter("v", (p) => {
+    const f = "src" + p;
+    if (!fs.existsSync(f)) return p;
+    return p + "?v=" + crypto.createHash("md5").update(fs.readFileSync(f)).digest("hex").slice(0, 8);
+  });
+
   // Inline Markdown (for example *italic*) inside data files.
   const inlineMd = new MarkdownIt({ html: false });
   eleventyConfig.addFilter("mdInline", (s) => inlineMd.renderInline(String(s)));
@@ -39,12 +48,21 @@ module.exports = function (eleventyConfig) {
   });
 
   // --- Dhamma-Dāna Archive -------------------------------------------------
-  const folders = yaml.load(fs.readFileSync("src/_data/archive.yaml", "utf8")).folders;
+  const shelves = yaml.load(fs.readFileSync("src/_data/archive.yaml", "utf8")).shelves;
 
-  // Folder name and cover color from a card's "folder" word.
-  eleventyConfig.addFilter("folderInfo", (key, list) =>
-    (list || folders).find((f) => f.slug === key) || { title: key, tone: "#b7a685" }
-  );
+  // A book's place from its "shelf" value (shelf/group, e.g. "teachers/thai-forest"):
+  // the names, the cover color, and the anchor of that part of the archive page.
+  const shelfInfo = (key) => {
+    const [s, g] = String(key || "").split("/");
+    const sh = shelves.find((x) => x.slug === s);
+    const gr = sh && (sh.groups || []).find((x) => x.slug === g);
+    if (!sh || !gr) return { title: key, tone: "#b7a685", anchor: "" };
+    const order = shelves.flatMap((x) => (x.groups || []).map((y) => `${x.slug}/${y.slug}`)).indexOf(`${s}/${g}`);
+    return { shelf: sh.title, group: gr.title, title: `${sh.title} › ${gr.title}`, tone: sh.tone, anchor: `${sh.slug}-${gr.slug}`, order };
+  };
+  eleventyConfig.addFilter("shelfInfo", shelfInfo);
+  // The books of one group (key "shelf/group"), in the order of the books collection. Used to skip empty groups.
+  eleventyConfig.addFilter("inShelf", (books, key) => (books || []).filter((b) => b.data.shelf === key));
 
   // Cover title size in em, smaller for longer titles.
   eleventyConfig.addFilter("coverSize", (t) => {
@@ -65,45 +83,21 @@ module.exports = function (eleventyConfig) {
       .replace(/\bacharya\b/g, "acariya");
   eleventyConfig.addFilter("plain", plain);
 
-  // Everyone named as author of a book or of a book inside a collection, for the author filter.
-  eleventyConfig.addFilter("authorList", (books) => {
-    const seen = new Map();
-    const add = (a) => {
-      if (!a) return;
-      const k = plain(a);
-      if (!seen.has(k)) seen.set(k, { name: a, key: k });
-    };
-    (books || []).forEach((b) => {
-      add(b.data.author);
-      (b.data.items || []).forEach((i) => add(i.author));
-    });
-    return [...seen.values()].sort((x, y) => x.key.localeCompare(y.key));
-  });
-  // The topics that at least one book has, in the order of src/_data/archive.yaml.
-  eleventyConfig.addFilter("usedTopics", (books, topics) => {
-    const has = new Set();
-    (books || []).forEach((b) => (b.data.topics || []).forEach((t) => has.add(t)));
-    return (topics || []).filter((t) => has.has(t.slug));
-  });
-  eleventyConfig.addFilter("authorKeys", (d) =>
-    "|" + [d.author].concat((d.items || []).map((i) => i.author)).filter(Boolean).map(plain).join("|") + "|"
-  );
-
   // The titles and authors of the books inside a collection, so the search box finds them.
   eleventyConfig.addFilter("itemText", (items) => (items || []).map((i) => [i.title, i.author, i.about].filter(Boolean).join(" ")).join(" "));
 
   // All book cards, sorted by title. Prints a warning for cards with missing or unknown fields.
   eleventyConfig.addCollection("books", (api) => {
     const books = api.getFilteredByTag("book");
-    const known = folders.map((f) => f.slug);
+    const known = shelves.flatMap((x) => (x.groups || []).map((g) => `${x.slug}/${g.slug}`));
     let samples = 0;
     books.forEach((b) => {
       const d = b.data;
       const hasFormats = (x) => (x.formats || []).length || (x.files || []).length;
-      const missing = (d.collection ? ["title", "author", "folder", "items"] : ["title", "author", "folder"]).filter((k) => !d[k] || (k === "items" && !d.items.length));
+      const missing = (d.collection ? ["title", "author", "shelf", "items"] : ["title", "author", "shelf"]).filter((k) => !d[k] || (k === "items" && !d.items.length));
       if (!d.collection && !hasFormats(d) && !d.pending && !d.unavailable) missing.push("formats or files");
       if (missing.length) console.warn(`[archive] WARNING ${b.inputPath}: missing ${missing.join(", ")}`);
-      if (d.folder && !known.includes(d.folder)) console.warn(`[archive] WARNING ${b.inputPath}: unknown folder "${d.folder}" (use one of: ${known.join(", ")})`);
+      if (d.shelf && !known.includes(d.shelf)) console.warn(`[archive] WARNING ${b.inputPath}: unknown shelf "${d.shelf}" (use one of: ${known.join(", ")})`);
       (d.formats || []).forEach((f) => {
         if (!f.name || !f.url) console.warn(`[archive] WARNING ${b.inputPath}: a format needs both name and url`);
         if (/drive\.google\.com/.test(f.url || "")) console.warn(`[archive] WARNING ${b.inputPath}: a Google Drive link (the archive no longer uses Drive)`);
@@ -183,8 +177,25 @@ module.exports = function (eleventyConfig) {
   // A cover picture is used only if its file exists; otherwise the generated cover is shown.
   eleventyConfig.addFilter("coverFile", (p) => (p && fs.existsSync("src" + p) ? p : ""));
 
-  // Only the folders that hold at least one book (the archive shows no empty folder buttons).
-  eleventyConfig.addFilter("usedFolders", (list, books) => list.filter((f) => books.some((b) => b.data.folder === f.slug)));
+  // --- Share previews (Open Graph) ------------------------------------------
+  // Each page's preview picture is src/assets/previews/<name>.jpg, made by tools/make-previews.js.
+  const previewName = (url) => (String(url).replace(/^\/|\/$/g, "").replace(/\//g, "-") || "home");
+  eleventyConfig.addFilter("previewImage", (url) => {
+    const p = `/assets/previews/${previewName(url)}.jpg`;
+    return fs.existsSync("src" + p) ? p : "/assets/previews/home.jpg";
+  });
+  // The preview text of a book: the first sentence of its summary (at most about 200 characters),
+  // otherwise its own words (about).
+  eleventyConfig.addFilter("previewText", (d) => {
+    const clean = (t) => String(t || "").replace(/\*([^*]+)\*/g, "$1").replace(/\s+/g, " ").trim();
+    let t = clean(d.summary);
+    if (t) {
+      const m = t.match(/^.{40,}?[.!?](?=\s|$)/);
+      t = m ? m[0] : t;
+    } else t = clean(d.about);
+    if (t.length > 200) t = t.slice(0, 200).replace(/\s+\S*$/, "") + "…";
+    return t;
+  });
 
   // Places of the Meditation Map: one file per place in src/map/places/. Highlights first, then by name.
   eleventyConfig.addCollection("places", (api) =>

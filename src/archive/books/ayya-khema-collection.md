@@ -1,7 +1,7 @@
 ---
 title: "Ayya Khema — Collection"
 author: "Ayya Khema"
-folder: various
+shelf: teachers/sri-lanka
 language: English
 collection: true
 shelf_label: "Ayya Khema"
@@ -82,5 +82,4 @@ items:
     file: "ayya-khema-meditating-on-no-self.pdf"
   cover_image: /assets/covers/ayya-khema-05.webp
   csv_row: 401
-topics: [meditation]
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Thinker's Notebook: Posthumous Papers of a Buddhist Monk"
 author: "Bhikkhu Ñāṇamoli"
-folder: various
+shelf: teachers/sri-lanka
 language: English
 cover_image: /assets/covers/thinkers-notebook.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -18,7 +18,6 @@ about: "Including Pathways of Buddhist Thought. Collected, edited and introduced
 source: "Buddhist Publication Society"
 source_url: "https://www.bps.lk/"
 csv_row: 423
-topics: [talks]
 terms: "The book’s own notice: “Copyright © 1972, 2008 Buddhist Publication Society”"
 hosting_note: "Hosted on this site because the Buddhist Publication Society’s free online library is no longer available. The book’s own notice is under Terms."
 ---

@@ -1,7 +1,7 @@
 ---
 title: 'The Jātaka: The Birth Stories'
 author: Revised and reconstructed by Ānandajoti Bhikkhu
-folder: canon
+shelf: canon/stories
 language: English
 recommended: true
 cover_image: /assets/covers/jataka-birth-stories.webp
@@ -29,6 +29,5 @@ about: The translation of the Jātaka commentary edited by E. B. Cowell, revised
 source: ancient-buddhist-texts.net
 source_url: https://ancient-buddhist-texts.net/English-Texts/Jataka/index.htm
 terms: Offered by Ānandajoti Bhikkhu. See the notice on his website.
-topics: [suttas]
 hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
 ---

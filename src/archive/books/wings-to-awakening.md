@@ -1,7 +1,7 @@
 ---
 title: 'The Wings to Awakening: An Anthology from the Pali Canon'
 author: Ṭhānissaro Bhikkhu
-folder: various
+shelf: canon/discourses
 language: English
 recommended: true
 cover_image: /assets/covers/wings-to-awakening.webp
@@ -26,5 +26,4 @@ about: The 37 Wings to Awakening were the Buddha’s own summary of his teaching
 source: Metta Forest Monastery
 source_url: https://www.dhammatalks.org/books/Wings/
 terms: Creative Commons Attribution-NonCommercial 4.0.
-topics: [suttas]
 ---

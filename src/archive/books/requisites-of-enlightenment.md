@@ -1,7 +1,7 @@
 ---
 title: "The Requisites of Enlightenment (Bodhipakkhiya Dīpanī)"
 author: "Ledi Sayādaw"
-folder: various
+shelf: teachers/burmese
 language: English
 cover_image: /assets/covers/requisites-of-enlightenment.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -20,5 +20,4 @@ about: "Buddhist Publication Society (BP 412)."
 source: "Buddhist Publication Society"
 source_url: "https://www.bps.lk/"
 csv_row: 440
-topics: [talks]
 ---

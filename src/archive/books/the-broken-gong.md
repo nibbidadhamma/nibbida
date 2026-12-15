@@ -1,7 +1,7 @@
 ---
 title: "The Broken Gong"
 author: "Harold Beaver"
-folder: various
+shelf: study/lives
 language: English
 cover_image: /assets/covers/the-broken-gong.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."

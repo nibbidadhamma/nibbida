@@ -1,11 +1,18 @@
 ---
 title: "Against the Grain: Disclosing Unscientific Postscript to Satipaṭṭhāna"
 author: "Mettiko Bhikkhu"
-folder: various
+shelf: teachers/thai-forest
 language: English
 cover_image: /assets/covers/against-the-grain.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
-unavailable: "Not offered here: the book’s own notice reserves its rights, so the publisher’s or author’s permission is needed first."
+formats:
+- name: "All formats"
+  label: "PDF and print copy at muttodaya.org"
+  url: "https://muttodaya.org/muttodaya/home.php?lang=DEU&page=a129ef19-3f5a-11ea-87e4-dc8b28136366"
+  offers: ["PDF", "Print"]
+source: "Muttodaya Dhamma"
+source_url: "https://muttodaya.org/muttodaya/home.php?lang=DEU&page=a129ef19-3f5a-11ea-87e4-dc8b28136366"
+terms: "Not hosted here: the book’s own notice reserves its rights. The monastery’s books page offers the PDF and a print copy."
 terms_check: true
 summary: |
   A long commentary on the Satipaṭṭhāna discourse by Mettiko Bhikkhu of Muttodaya Monastery, rewritten by the author in English from his German original of 2024 and edited by Michael Sansom. Each chapter is introduced by a section of the discourse itself, so the book follows the text from beginning to end. It also contains cartoons drawn by the author.
@@ -14,5 +21,4 @@ summary: |
 summary_based_on: "title page, copyright page, contents"
 about: "Muttodaya Dhamma and Verlag Beyerlein & Steinschulte, 2025. ISBN 978-3-9824580-9-0. Original German title: den strIch."
 csv_row: 454
-topics: [meditation]
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Ajahn Chah — Collection"
 author: "Ajahn Chah"
-folder: various
+shelf: teachers/thai-forest
 language: English
 collection: true
 shelf_label: "Ajahn Chah"
@@ -9,6 +9,10 @@ about: "Books of Ajahn Chah’s teachings, the larger works first."
 source: "Various publishers"
 items:
 - title: "The Collected Teachings of Ajahn Chah"
+  other_languages:
+    list: ["German", "Italian"]
+    at: "amaravati.org"
+    url: "https://media.amaravati.org/en/dhamma-books/the-collected-teachings-of-ajahn-chah"
   summary: |
     One volume gathering all of Ajahn Chah’s talks that were available in English for free distribution, published by Aruno Publications with a preface by Ajahn Munindo (April 2011). An introduction describes the Thai Forest Tradition in which Ajahn Chah lived and taught, a branch of the Theravāda, and a note explains the text.
 
@@ -89,5 +93,4 @@ items:
     offers: ["Online", "EPUB", "PDF", "AZW3", "KEPUB"]
   cover_image: /assets/covers/ajahn-chah-05.webp
   csv_row: 360
-topics: [meditation]
 ---

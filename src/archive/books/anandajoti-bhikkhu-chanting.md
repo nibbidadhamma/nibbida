@@ -1,8 +1,8 @@
 ---
 title: "Ānandajoti Bhikkhu — Chanting Books"
 author: "Ānandajoti Bhikkhu"
-folder: chanting
-language: English
+shelf: chanting/chanting
+language: Pali and English
 collection: true
 shelf_label: "Ānandajoti · Chanting"
 about: "Ānandajoti Bhikkhu’s chanting books on one page."
@@ -101,5 +101,4 @@ items:
   cover_image: /assets/covers/anandajoti-bhikkhu-chanting-05.webp
   csv_row: 134
   hosting_note: "Ānandajoti Bhikkhu has given permission for his books to be shared here."
-topics: [chanting]
 ---

@@ -1,37 +1,39 @@
-# Folders of the Dhamma-Dāna Archive. "tone" is the cover color of books in the folder.
-folders:
-  - slug: various
-    title: Various Authors
-    tone: "#b7a685"
+# The shelves of the Dhamma-Dāna Archive, in the order the page shows them.
+# A book names its place in its own file as shelf/group, for example "shelf: teachers/thai-forest".
+# "tone" is the color of the shelf's collection pictures and generated covers; "line" is shown under its heading.
+shelves:
   - slug: canon
-    title: Buddhist Canon & Tipitaka
+    title: The Canon and its Commentaries
+    line: Translations of the Pali Canon and of its commentaries.
     tone: "#a5ad92"
-  - slug: chanting
-    title: Chanting Books
-    tone: "#b79d8a"
-  - slug: dictionaries
-    title: Dictionaries, Guides etc.
+    groups:
+      - { slug: discourses, title: Discourses }
+      - { slug: verses, title: Verses }
+      - { slug: stories, title: Stories }
+      - { slug: vinaya, title: Vinaya }
+      - { slug: commentary, title: Commentary }
+  - slug: teachers
+    title: Teachers
+    line: Books by modern teachers and about their lives, by tradition.
+    tone: "#b7a685"
+    groups:
+      - { slug: thai-forest, title: Thai Forest Tradition }
+      - { slug: burmese, title: Burmese Traditions }
+      - { slug: sri-lanka, title: Teachers in Sri Lanka }
+      - { slug: other, title: Other Teachers }
+  - slug: study
+    title: Study and Reference
+    line: Studies of early Buddhism, lives and literature, other traditions, and reference books.
     tone: "#93a0a8"
-  - slug: swedish
-    title: Swedish Dhamma Writings
-    tone: "#c0a96f"
-  - slug: german
-    title: German Dhamma Writings
-    tone: "#aa9aa0"
-# Topics for the topic filter on the archive page. A book lists its topics in its own file
-# (topics: [meditation, suttas]); a topic chip shows only when some book has it.
-topics:
-  - slug: meditation
-    title: Meditation
-  - slug: biographies
-    title: Teacher biographies
-  - slug: suttas
-    title: Suttas and translations
-  - slug: talks
-    title: Dhamma talks and essays
-  - slug: vinaya
-    title: Vinaya
+    groups:
+      - { slug: early, title: Studies of Early Buddhism }
+      - { slug: lives, title: Lives and Literature }
+      - { slug: traditions, title: Other Traditions }
+      - { slug: reference, title: Reference }
   - slug: chanting
-    title: Chanting
-  - slug: pali
-    title: Pali study
+    title: Chanting and Monastic Life
+    line: Chanting books and the monastic codes.
+    tone: "#b79d8a"
+    groups:
+      - { slug: chanting, title: Chanting }
+      - { slug: codes, title: Monastic Codes }

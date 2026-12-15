@@ -1,7 +1,7 @@
 ---
 title: "The Book of the Discipline (Vinayapiṭaka)"
 author: "I.B. Horner"
-folder: canon
+shelf: canon/vinaya
 language: English
 cover_image: /assets/covers/book-of-the-discipline-horner.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -10,7 +10,6 @@ files:
   file: "book-of-the-discipline-horner.epub"
 terms_check: true
 csv_row: 80
-topics: [suttas, vinaya]
 summary: |
   The complete English translation of the Vinayapiṭaka, the Pali Canon’s collection of monastic discipline, made by I. B. Horner in six volumes (1938–1966) and prepared as a digital edition for SuttaCentral by Bhikkhu Sujato in 2014, with a supplementary translation by Bhikkhu Brahmali. It includes Horner’s introductions, an editorial note and a preface to the SuttaCentral edition.
 

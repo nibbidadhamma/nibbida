@@ -1,7 +1,7 @@
 ---
 title: "Mahāsi Sayādaw — Collection"
 author: "Mahāsi Sayādaw"
-folder: various
+shelf: teachers/burmese
 language: English
 collection: true
 shelf_label: "Mahāsi Sayādaw"
@@ -124,7 +124,11 @@ items:
   summary_based_on: "title page, first chapter, translator’s notes, index"
   about: "Translated from Burmese by Uda Eriyagama Dhammajīva Mahā Thero. Vipassanā Fellowship digital edition."
   terms: "Copyright: The Sangha, Mitirigala Nissarana Vanaya, Sri Lanka."
-  unavailable: "Not offered here: the book’s own notice reserves its rights, so the publisher’s or author’s permission is needed first."
+  formats:
+  - name: "All formats"
+    label: "All formats at vipassana.com"
+    url: "https://vipassana.com/meditation/dhammajiva/"
+    offers: ["PDF"]
   terms_check: true
   cover_image: /assets/covers/mahasi-sayadaw-08.webp
   csv_row: 447
@@ -158,5 +162,4 @@ items:
   terms_check: true
   cover_image: /assets/covers/mahasi-sayadaw-10.webp
   csv_row: 449
-topics: [meditation]
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Similes of the Buddha: An Introduction"
 author: "Hellmuth Hecker"
-folder: various
+shelf: study/lives
 language: English
 cover_image: /assets/covers/similes-of-the-buddha.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -18,7 +18,6 @@ about: "Buddhist Publication Society (BP 427 S)."
 source: "Buddhist Publication Society"
 source_url: "https://www.bps.lk/"
 csv_row: 434
-topics: [talks]
 terms: "The book’s own notice: “Copyright © Buddhist Publication Society.”"
 hosting_note: "Hosted on this site because the Buddhist Publication Society’s free online library is no longer available. The book’s own notice is under Terms."
 ---

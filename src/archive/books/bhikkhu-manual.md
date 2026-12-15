@@ -1,8 +1,8 @@
 ---
 title: "Bhikkhu Manual: All Chants with English Translations and Vinaya Notes"
 author: "Amaravati Publications"
-folder: dictionaries
-language: English
+shelf: chanting/chanting
+language: Pali and English
 cover_image: /assets/covers/bhikkhu-manual.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
 files:
@@ -20,5 +20,4 @@ source: "bhikkhu-manual.github.io"
 source_url: "https://bhikkhu-manual.github.io/"
 terms: "© Amaravati Buddhist Monastery 2020. Creative Commons Attribution-NonCommercial-NoDerivatives 4.0. For free distribution."
 csv_row: 139
-topics: [vinaya, chanting]
 ---

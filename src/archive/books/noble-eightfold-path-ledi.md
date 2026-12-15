@@ -1,7 +1,7 @@
 ---
 title: "The Noble Eightfold Path and its Factors Explained (Maggaṅga-dīpanī)"
 author: "Ledi Sayādaw"
-folder: various
+shelf: teachers/burmese
 language: English
 cover_image: /assets/covers/noble-eightfold-path-ledi.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -18,5 +18,4 @@ source: "Buddhist Publication Society"
 source_url: "https://www.bps.lk/"
 terms: "For free distribution. The book says it may be republished and redistributed in any medium on a free and unrestricted basis."
 csv_row: 439
-topics: [talks]
 ---

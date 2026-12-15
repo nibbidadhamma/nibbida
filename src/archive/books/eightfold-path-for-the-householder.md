@@ -1,7 +1,7 @@
 ---
 title: "The Eightfold Path for the Householder"
 author: "Jack Kornfield"
-folder: various
+shelf: teachers/other
 language: English
 cover_image: /assets/covers/eightfold-path-for-the-householder.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -20,5 +20,4 @@ about: "Ten Dharma talks, transcribed and edited from audio tape by Evelyn Sween
 source: "BuddhaNet eBook library"
 terms: "© 1995 Jack Kornfield. Offered for free distribution via DharmaNet by arrangement with the author."
 csv_row: 436
-topics: [talks]
 ---

@@ -51,7 +51,7 @@ The last full check was on 20 November 2026. The cloud cannot reach outside site
 ### 7. Launch
 - [ ] **Thread, then Nib:** the fresh repository. A thread prepares a clean copy with one first commit and no earlier history, leaving out the internal notes (`nibbida-handover.md`, `HANDOFF-archive.md`, `SURVEY.md`, `DECISIONS.md`, `EDITING.md`, `LAUNCH-CHECKLIST.md`, `previews/`, `import/`). Nib renames the old repository to `nibbida-old` and makes it private, creates a new empty `nibbida`, and turns on Pages. The old history holds the old Gmail address and the real name. Delete `nibbida-old` once the new one works. The same for `dhammadana` later.
 - [ ] **Thread, then Nib:** automatic publishing with GitHub Actions, so an edit from a phone goes live without help. Nib sets the Pages source to Actions.
-- [ ] **Thread:** canonical address and share previews (title, description and picture when a link is shared). The pages have none yet. Needs the address from step 6.
+- [ ] **Thread, then Nib:** share previews are built (EDITING.md, “Share previews”). Check that full addresses in share links say the real address (`src/_data/env.js`); after launch, test a shared link in WhatsApp or Facebook’s Sharing Debugger.
 - [ ] **Thread, with Nib's go-ahead:** remove "noindex" by building without `NOINDEX=1` (it is only a build switch, in `src/_data/env.js`), and with the new path prefix. Deploy.
 - [ ] **Nib:** point nibbida.com to the new site (DNS, and the custom domain in Pages).
 - [ ] After launch: a link check every month.

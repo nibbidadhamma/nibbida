@@ -1,7 +1,7 @@
 ---
 title: "Small Boat, Great Mountain"
 author: "Ajahn Amaro"
-folder: various
+shelf: teachers/thai-forest
 language: English
 summary: |
   Teachings by Ajahn Amaro (Amaro Bhikkhu) comparing the Thai forest tradition with the Dzogchen teaching of the natural great perfection, published by Amaravati Publications, with a foreword by Tsoknyi Rinpoche (2002) and a preface by Guy Armstrong. The acknowledgements explain that the book grew from talks and dialogues transcribed and edited by a team, at Guy Armstrong’s suggestion, and that Ajahn Amaro taught together with Tsoknyi Rinpoche.
@@ -24,5 +24,4 @@ formats:
 source: "Abhayagiri Buddhist Monastery"
 source_url: "https://www.abhayagiri.org/books/423-small-boat-great-mountain"
 csv_row: 342
-topics: [talks]
 ---

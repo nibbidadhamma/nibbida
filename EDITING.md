@@ -46,7 +46,7 @@ Each book is one small file in `src/archive/books/`. The file name becomes the b
 ---
 title: A Sample Book Title
 author: Sample Author
-folder: various
+shelf: teachers/thai-forest
 language: English
 formats:
   - name: PDF
@@ -59,12 +59,12 @@ terms: Free distribution, not for sale
 ---
 ```
 
-- `folder` is one of: `various`, `canon`, `chanting`, `dictionaries`, `swedish`, `german`. The folders and their cover colors are in `src/_data/archive.yaml`.
+- `shelf` is the book's one place on the archive page, written as shelf/group, for example `teachers/thai-forest` or `canon/verses`. The shelves, their groups and their colors are in `src/_data/archive.yaml`; the build warns about an unknown or missing shelf.
 - Keep the two lines of three dashes (`---`) and the spaces at the start of the `formats` lines exactly as they are.
-- The cover is drawn automatically from the title, author and folder.
+- The cover is drawn automatically from the title, author and shelf color.
 - A book hosted on this site also has `hosted: true` and a `permission:` line (the publisher's name, the date, and a short reference; no email addresses). Its `url` lines then start with `/archive/files/` and the file itself goes in `src/archive/files/`.
-- Cards with `sample: true` are fake examples. Delete them before publishing. The build prints a warning while any remain, and a warning for any card with missing fields or an unknown folder.
-- The search box and folder buttons need JavaScript. Without it, the page shows every book.
+- Cards with `sample: true` are fake examples. Delete them before publishing. The build prints a warning while any remain, and a warning for any card with missing fields or an unknown shelf.
+- The search box, the shelf buttons and the book card need JavaScript. Without it, the page shows every book by title, and each book links to its own page.
 - The page text above and below the shelf is in `src/resources/archive.md`.
 
 ### Changes made when the archive text was converted from the old page
@@ -153,9 +153,9 @@ The page text was copied unchanged, except for these points:
 
 ## Archive entries (recommended shelf)
 
-- Each book is one file in `src/archive/books/`. Fields: `title`, `author`, `folder` (various, canon, chanting, dictionaries, swedish, german), `language`, `recommended: true` (shown under the "Recommended" button), `available` (the formats shown on the shelf), `formats` (the buttons: `name`, `label`, `url`), `about`, `source`, `source_url`, `terms`.
+- Each book is one file in `src/archive/books/`. Fields: `title`, `author`, `shelf` (see above), `language` (the language of the edition offered here, for example “Pali and English”; shown only when it isn’t plain English, since the archive is an English bookshelf), `other_languages` (other language editions the publisher’s page offers: `list`, `at`, `url`; shown as “Other languages available”; also on a collection’s items, with `language` where an item differs), `recommended: true` (shown under "Recommended", and with a star on the shelf), `available` (the formats shown on the shelf), `formats` (the buttons: `name`, `label`, `url`), `about`, `source`, `source_url`, `terms`.
 - A book whose file is not on this site yet has `pending: true` and no `formats`. The page says "The file will be added here soon." To host a file, put it in `src/archive/files/`, add a format with `url: /archive/files/NAME.pdf`, set `hosted: true` and a `permission:` note, and remove `pending`.
-- The shelf starts on "Recommended"; a search always looks through all books. Folder buttons appear only for folders that have a book.
+- The page shows every book by title ("All"). The buttons show the recommended books or one shelf, sorted by its groups with the group names as headings. A search looks through all books.
 - The first 13 entries are the recommended titles (data in `import/dda-recommended.yaml`). Linked at the publisher: Numbered Discourses, Stillness Flowing, Breathing Like a Buddha, Wings to Awakening, the Jātaka, Sutta Nipāta, Buddhadhamma, Uncommon Wisdom. File to be added: The Life of the Buddha, The Anatomy of Awakening, The Concise Buddhist Monastic Code, Dhamma Everywhere, Dhamma Reflections. The covers are generated; real covers need the publishers' permission.
 - The eight sample books were deleted.
 
@@ -314,3 +314,61 @@ Jayadhamma confirmed the hosting list on 11 December 2026. The 51 files in group
 - The Book of the Discipline keeps its hosted EPUB; the MOBI entry was dropped (no copy).
 - The Practice Which Leads to Nibbāna (public domain) was missed in the hosting copy; its PDF still has to be added to src/archive/files.
 - Later the same day the user decided: Life of the Buddha and Dhamma Reflections fall under the host-all-BPS decision (BPS hosting_note), and Ānandajoti’s permission covers Pure Inspiration, which he compiled.
+
+## Share button (12 December 2026)
+
+Every page has a “Share” button at the top right, beside the title (moved there from the footer on 12 December 2026, at Jayadhamma’s choice, as icon and word without a frame). On phones and other devices with a share sheet it opens the device’s own sheet. Elsewhere it opens a menu: Copy link, Email, WhatsApp, Telegram, Facebook, X, Messenger (phones only; it opens the app), Line, Bluesky, Print.
+
+- Files: `src/_includes/share.njk` (the menu as plain links), `src/assets/share.js` and `src/assets/share.css`. No outside scripts and no counting; nothing is sent anywhere until a visitor picks a link.
+- Without JavaScript the menu still opens and its links work; Copy link and Print need JavaScript and are left out.
+- In the archive, an open card has a Share button in place of “Copy link”. It shares the book’s own page (`/resources/archive/<book>/`), not the download and not the `#book` link on the archive page, because the book’s own page works without JavaScript and can have its own preview picture later. Print is left out there, because it would print the whole archive page.
+- The links in the page carry the full address. Test builds (`NOINDEX=1`) use `https://nibbidadhamma.github.io`, other builds `https://nibbida.com`; `SITE_URL` overrides both (`src/_data/env.js`). With JavaScript the button always uses the address in the browser.
+
+## Share previews (12 December 2026)
+
+When a page is shared, apps show a picture, a title and a short description (Open Graph tags, in `src/_includes/base.njk`). Jayadhamma chose the designs on 12 December 2026.
+
+- **Pages:** the name NIBBIDĀ, the small section line (“Resources”) and the page title on the light labyrinth card, with the labyrinth low on the right (version “4d”). A page title always stays on one line: it shrinks to fit, down to 40 px. The description under it is the page’s `description` line.
+- **Book pages:** the cover (or the drawn cover, or a collection’s spines) beside the title and author. Book titles may wrap. Title: “Title — Author” (a collection: its title only). Description: the first sentence of the book’s summary, at most about 200 characters; otherwise its `about`.
+- **Start page:** the emblem, NIBBIDĀ and the tagline.
+- The pictures are `src/assets/previews/<page>.jpg` (1200 × 630), made by `tools/make-previews.js` from the built site with the template `tools/preview-card.html`. They are not made automatically: after changing a page title, a book, or a cover, run `npx eleventy && node tools/make-previews.js && npx eleventy` (needs Playwright). `node tools/make-previews.js about` remakes only one. A page without its own picture uses `home.jpg`.
+- Full addresses come from `env.siteUrl`, as for the Share button: the test site uses nibbidadhamma.github.io/nibbida, other builds nibbida.com.
+
+## Fresh styles after an update (12 December 2026)
+
+Browsers keep a copy of the style and script files for a while (GitHub Pages allows 10 minutes), so right after a deploy a page could show new text with old styles. Jayadhamma saw this in Firefox: the Share button sat above the title and its menu opened upward, as in the earlier version. The site’s own CSS and JS links now end in `?v=` and a short code taken from the file (the `v` filter in `.eleventy.js`); the code changes whenever the file changes, so browsers load the new file at once. Use `{{ '/assets/x.css' | v | url }}` for any new style or script.
+
+## Languages on the book cards (12 December 2026)
+
+- Every card’s language was checked against the hosted file (title page and text) or the publisher’s page. Language names the edition offered here. Bilingual editions say so: “Pali and English” for the Amaravati Chanting Book, the Bhikkhu Manual, the Dhammayut Chanting Guide, Ānandajoti’s chanting books and four of his canon texts; his Bhikkhu Pātimokkha is Pali only.
+- Where the publisher’s page offers the same book in other languages, the card lists them under “Other languages” with a link: Dhamma Everywhere and four other Tejaniya books, Essentials of Buddha-Dhamma (Pariyatti), Mindfulness: The Path to the Deathless and The Collected Teachings of Ajahn Chah (Amaravati), Mae Chee Kaew, Uncommon Wisdom and six Ajahn Mahā Boowa books (forestdhamma.org). Only languages the page itself names are listed; a site’s interface language menu (Abhayagiri, dhammatalks.org, Amaravati) is not counted as a translation.
+
+## Language row removed from English cards (13 December 2026)
+
+- The archive is an English bookshelf, so “Language: English” is no longer shown, on book cards or on a collection’s items. The Language row stays only where the edition is not plain English: “Pali and English”, Pali, the Patna Dhammapada, and Ānandajoti’s canon-texts collection.
+- “Other languages” is now “Other languages available”. It shows only on books whose publisher’s page names other language editions (the 16 entries from 12 December); other books show nothing.
+
+## One way to sort the archive: the shelf tree (13 December 2026)
+
+- Nib found that the archive sorted books two ways at once (folders and topics), a leftover from the Google Drive folders. There is now one tree. Each book has one `shelf:` value, which replaces `folder:` and `topics:`.
+- Shelves and groups: The Canon and its Commentaries (Discourses, Verses, Stories, Vinaya, Commentary); Teachers (Thai Forest Tradition, Burmese Traditions, Teachers in Sri Lanka, Other Teachers); Study and Reference (Studies of Early Buddhism, Lives and Literature, Other Traditions, Reference); Chanting and Monastic Life (Chanting, Monastic Codes).
+- The page shows a contents list at the top, the search box, Start here (the 13 recommended books), then every shelf with its groups. Each group has its own address, for example `/resources/archive/#teachers-thai-forest`. The folder buttons, topic buttons and author menu were removed; search also finds shelf and group names.
+- A book card and a book page show "Shelf: Teachers › Thai Forest Tradition", linked to that part of the shelf. Previous and Next on a card move through the book's own group.
+- The intro now says "about 170 books" (77 single books and 96 inside 13 collections), and the Swedish and German folders are no longer mentioned. The walkthrough describes the four shelves.
+
+## Back to one list, with shelf buttons (13 December 2026)
+
+- Nib did not like the tree layout and asked for the long list as before, with buttons to sort for those who want it. The page is again one shelf, by title, with the search box and one row of buttons: All, Recommended, The Canon and its Commentaries, Teachers, Study and Reference, Chanting and Monastic Life.
+- One shelf button shows that shelf's books by group (for example Teachers: Thai Forest Tradition, Burmese Traditions, Teachers in Sri Lanka, Other Teachers), with the group names as headings. The `shelf:` field and src/_data/archive.yaml are unchanged.
+- The contents list and Start here were removed. Recommended books carry a star. Book cards and pages show the shelf as plain text.
+
+## Links for books that were not offered here (13 December 2026)
+
+- Nib asked that no book show "Not offered here". Four entries now link an official page instead; none is hosted, because their notices reserve the rights.
+- The Clock of Vipassana Has Struck: Pariyatti's print page (https://pariyatti.org/products/4199), which also links the eBooks for sale. Pariyatti's free eBook is for old students only.
+- Nature and the Environment in Early Buddhism: Pariyatti's page for the BPS print edition (https://pariyatti.org/products/5151). The BPS site was not reachable.
+- Maha-Si Insight Meditation: Vipassana Fellowship's Dhammajīva page (https://vipassana.com/meditation/dhammajiva/), which offers the PDF.
+- Collecting Gold Dust: ashintejaniya.org, which links a free PDF (the same file as the archive's) and the print order page.
+- Against the Grain: the Muttodaya books page (Nib confirmed the book is there), which offers the PDF and a print copy.
+- The Jātaka collection was removed at Nib’s request (13 December): the six Cowell volumes and the six Jatak Tales books of the Vipassana Research Institute, with their 12 covers. Ānandajoti Bhikkhu’s revised Jātaka stays. The archive now has 161 books (77 single books and 84 inside 12 collections); the intro says “about 160”.
+- No card now says "Not offered here".

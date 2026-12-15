@@ -1,7 +1,7 @@
 ---
 title: "The Dhammapada: The Buddha’s Path of Wisdom"
 author: "Buddharakkhita"
-folder: canon
+shelf: canon/verses
 language: English
 cover_image: /assets/covers/dhammapada-buddharakkhita.webp
 cover_credit: "The book’s own cover. Shown as a small thumbnail."
@@ -10,7 +10,6 @@ files:
   file: "dhammapada-buddharakkhita.epub"
 terms_check: true
 csv_row: 24
-topics: [suttas]
 summary: |
   A translation of the Dhammapada by Acharya Buddharakkhita, with an introduction by Bhikkhu Bodhi. The preface describes the Dhammapada as the best known text of the Pali Tipitaka, a short anthology of verses from the Khuddaka Nikaya that the tradition says the Buddha spoke in response to particular episodes, recorded in Buddhaghosa’s commentary. It explains that the translation was first made in the late 1950s because existing English versions were often written from a non-Buddhist frame of reference.
 
