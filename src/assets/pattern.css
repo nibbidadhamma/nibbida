@@ -9,7 +9,7 @@
 
 :root {
   --pattern-image: url('washi-dark.jpg');
-  --pattern-opacity: .5;
+  --pattern-opacity: .3;
   --pattern-filter: none;
   --pattern-size: 640px;
 }
@@ -35,4 +35,18 @@ html .site.plain::before {
   filter: var(--pattern-filter);
 }
 
-@media print { html .site.plain::before { display: none; } }
+/* The start page has no .plain layer, so the paper goes on the body instead (body class wall-home, set in base.njk),
+   and the page wrapper is see-through so the paper shows behind the hero. The labyrinth drawing on the hero stays on top. */
+html body.wall-home::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: var(--pattern-image) 0 0 / var(--pattern-size) var(--pattern-size) repeat;
+  opacity: var(--pattern-opacity);
+  filter: var(--pattern-filter);
+}
+html body.wall-home .site { background-color: transparent; }
+
+@media print { html .site.plain::before, html body.wall-home::before { display: none; } }
