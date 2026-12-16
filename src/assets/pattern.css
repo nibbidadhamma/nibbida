@@ -9,7 +9,7 @@
 
 :root {
   --pattern-image: url('washi-dark.jpg');
-  --pattern-opacity: 1;
+  --pattern-opacity: .5;
   --pattern-filter: none;
   --pattern-size: 640px;
 }
