@@ -52,7 +52,7 @@
 <script src="{{ '/assets/passages.js' | v | url }}" defer></script>
 <script src="{{ '/assets/share.js' | v | url }}" defer></script>
 </head>
-<body>
+<body{% if not plain %} class="wall-home"{% endif %}>
 <a class="skip" href="#main">Skip to content</a>
 <div class="site A{% if plain %} plain{% endif %}" id="top">
 <header class="header">
