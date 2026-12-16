@@ -1,0 +1,38 @@
+/* Wallpaper of the inner pages: a seamless washi (handmade paper) texture, washi.jpg, tiled over the page color.
+   It replaces the labyrinth wallpaper (pages.css); the page boxes, header and footer stay solid on top of it.
+   To change the picture, save a new seamless image as washi.jpg in this folder.
+   Light uses washi.jpg; dark uses washi-dark.jpg, the same paper with its average color set to the dark page color (#1b1917) and its contrast reduced, so only the grain shows.
+   --pattern-image: which picture. --pattern-opacity: strength (0 = off, 1 = full picture).
+   --pattern-filter: extra tone, e.g. brightness(.9); "none" leaves it as is.
+   --pattern-size: width of one repeat of the picture; larger = coarser fibers.
+   The light values appear twice (device setting, and the Light / Dark button), as in theme.css. Change both together. */
+
+:root {
+  --pattern-image: url('washi-dark.jpg');
+  --pattern-opacity: .5;
+  --pattern-filter: none;
+  --pattern-size: 640px;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --pattern-image: url('washi.jpg');
+    --pattern-opacity: .22;
+    --pattern-filter: none;
+  }
+}
+
+:root[data-theme="light"] {
+  --pattern-image: url('washi.jpg');
+  --pattern-opacity: .22;
+  --pattern-filter: none;
+}
+
+/* Same fixed layer that pages.css sets up for the labyrinth; "html" makes this rule win over pages.css. */
+html .site.plain::before {
+  background: var(--pattern-image) 0 0 / var(--pattern-size) var(--pattern-size) repeat;
+  opacity: var(--pattern-opacity);
+  filter: var(--pattern-filter);
+}
+
+@media print { html .site.plain::before { display: none; } }
