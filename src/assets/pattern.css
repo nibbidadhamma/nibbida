@@ -1,0 +1,40 @@
+/* Background pattern: a faint sayagata (interlocking key-fret) lattice behind the whole page.
+   The shape is sayagata.svg, used only as a stencil (mask); its color and strength come from the variables below.
+   To make it stronger or fainter, change --pattern-opacity (0 = off, 1 = full color). Change both light blocks together.
+   --pattern-size is the width of one repeat of the tile; larger = coarser lines.
+   Text stays on solid panels (header, page boxes, footer); the pattern shows only around them and behind the home hero. */
+
+:root {
+  --pattern-color: #9a7cc4;
+  --pattern-opacity: .07;
+  --pattern-size: 56px;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --pattern-color: #7b5a8f;
+    --pattern-opacity: .045;
+  }
+}
+
+:root[data-theme="light"] {
+  --pattern-color: #7b5a8f;
+  --pattern-opacity: .045;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-color: var(--pattern-color);
+  opacity: var(--pattern-opacity);
+  -webkit-mask: url('sayagata.svg') 0 0 / var(--pattern-size) var(--pattern-size) repeat;
+  mask: url('sayagata.svg') 0 0 / var(--pattern-size) var(--pattern-size) repeat;
+}
+
+/* The page wrapper is see-through so the body pattern shows; its labyrinth drawing still sits on top. */
+.site { background-color: transparent; }
+
+@media print { body::before { display: none; } }

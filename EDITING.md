@@ -372,3 +372,8 @@ Browsers keep a copy of the style and script files for a while (GitHub Pages all
 - Against the Grain: the Muttodaya books page (Nib confirmed the book is there), which offers the PDF and a print copy.
 - The Jātaka collection was removed at Nib’s request (13 December): the six Cowell volumes and the six Jatak Tales books of the Vipassana Research Institute, with their 12 covers. Ānandajoti Bhikkhu’s revised Jātaka stays. The archive now has 161 books (77 single books and 84 inside 12 collections); the intro says “about 160”.
 - No card now says "Not offered here".
+
+## Background pattern (16 December 2026)
+
+- A faint sayagata (interlocking key-fret) lattice now lies behind every page, on trial. The shape is `src/assets/sayagata.svg`, used only as a stencil; color, strength and size are CSS variables in `src/assets/pattern.css`: `--pattern-color`, `--pattern-opacity` (dark .07, light .045; 0 turns it off) and `--pattern-size` (one repeat, 56px). The light values appear twice there, as in `theme.css`; change both together.
+- For the pattern to show, the page wrapper (`.site`) no longer paints its own solid color; the body color is the same. Header, page boxes and footer keep their solid color, so text never sits on the pattern, except the home page hero. The labyrinth wallpaper on inner pages sits on top of it. To remove the trial, delete the `pattern.css` link in `base.njk`.
