@@ -68,7 +68,7 @@
 
 /* Start page: solid boxes like the inner pages (see .page in pages.css), on the wallpaper, one per part with a gap between. The labyrinth is a banner
    across the top of the box, with the quotation on it. All sections inside the box share the same side padding. */
-.home-box{position:relative;background:var(--bg);border:1px solid var(--line);max-width:1120px;margin:40px auto}
+.home-box{position:relative;background:var(--bg);border:1px solid var(--line);max-width:1120px;margin:28px auto}
 .home-box:first-of-type{margin-top:56px}
 .home-box>section:first-child{border-top:0}
 .home-box .start-hero{background:var(--maze) no-repeat 72% 38%/1500px auto;border-bottom:1px solid var(--line);padding:84px 64px 66px}
