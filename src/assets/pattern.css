@@ -2,25 +2,25 @@
    It replaces the labyrinth wallpaper (pages.css); the page boxes, header and footer stay solid on top of it.
    To change the picture, save a new seamless image as washi.jpg in this folder.
    --pattern-opacity: strength (0 = off, 1 = full picture).
-   --pattern-filter: tone of the picture. Dark uses brightness(.2) to turn the cream paper into dark paper; "none" leaves it as is.
+   --pattern-filter: tone of the picture. Dark uses brightness(.16) to turn the cream paper into dark paper; "none" leaves it as is.
    --pattern-size: width of one repeat of the picture; larger = coarser fibers.
    The light values appear twice (device setting, and the Light / Dark button), as in theme.css. Change both together. */
 
 :root {
-  --pattern-opacity: .9;
-  --pattern-filter: brightness(.2) saturate(.7);
+  --pattern-opacity: .3;
+  --pattern-filter: brightness(.16) saturate(.5);
   --pattern-size: 640px;
 }
 
 @media (prefers-color-scheme: light) {
   :root:not([data-theme="dark"]) {
-    --pattern-opacity: .55;
+    --pattern-opacity: .22;
     --pattern-filter: none;
   }
 }
 
 :root[data-theme="light"] {
-  --pattern-opacity: .55;
+  --pattern-opacity: .22;
   --pattern-filter: none;
 }
 
