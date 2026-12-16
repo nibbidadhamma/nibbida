@@ -1,33 +1,34 @@
-/* Background pattern: a faint sayagata (interlocking key-fret) lattice behind the whole page.
-   The shape is sayagata.svg, used only as a stencil (mask); its color and strength come from the variables below.
-   To make it stronger or fainter, change --pattern-opacity (0 = off, 1 = full color). Change both light blocks together.
-   --pattern-size is the width of one repeat of the tile; larger = coarser lines.
-   It is the wallpaper of the inner pages, in place of the labyrinth wallpaper (pages.css); the page boxes stay solid. */
+/* Wallpaper of the inner pages: a seamless washi (handmade paper) texture, washi.jpg, tiled over the page color.
+   It replaces the labyrinth wallpaper (pages.css); the page boxes, header and footer stay solid on top of it.
+   To change the picture, save a new seamless image as washi.jpg in this folder.
+   --pattern-opacity: strength (0 = off, 1 = full picture).
+   --pattern-filter: tone of the picture. Dark uses brightness(.2) to turn the cream paper into dark paper; "none" leaves it as is.
+   --pattern-size: width of one repeat of the picture; larger = coarser fibers.
+   The light values appear twice (device setting, and the Light / Dark button), as in theme.css. Change both together. */
 
 :root {
-  --pattern-color: #9a7cc4;
-  --pattern-opacity: .07;
-  --pattern-size: 56px;
+  --pattern-opacity: .9;
+  --pattern-filter: brightness(.2) saturate(.7);
+  --pattern-size: 640px;
 }
 
 @media (prefers-color-scheme: light) {
   :root:not([data-theme="dark"]) {
-    --pattern-color: #7b5a8f;
-    --pattern-opacity: .045;
+    --pattern-opacity: .55;
+    --pattern-filter: none;
   }
 }
 
 :root[data-theme="light"] {
-  --pattern-color: #7b5a8f;
-  --pattern-opacity: .045;
+  --pattern-opacity: .55;
+  --pattern-filter: none;
 }
 
-/* Replaces the labyrinth picture on the same fixed layer that pages.css sets up. "html" makes this rule win over pages.css, which loads later. */
+/* Same fixed layer that pages.css sets up for the labyrinth; "html" makes this rule win over pages.css. */
 html .site.plain::before {
-  background: var(--pattern-color);
+  background: url('washi.jpg') 0 0 / var(--pattern-size) var(--pattern-size) repeat;
   opacity: var(--pattern-opacity);
-  -webkit-mask: url('sayagata.svg') 0 0 / var(--pattern-size) var(--pattern-size) repeat;
-  mask: url('sayagata.svg') 0 0 / var(--pattern-size) var(--pattern-size) repeat;
+  filter: var(--pattern-filter);
 }
 
 @media print { html .site.plain::before { display: none; } }

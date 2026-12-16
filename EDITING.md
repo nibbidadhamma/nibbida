@@ -373,7 +373,7 @@ Browsers keep a copy of the style and script files for a while (GitHub Pages all
 - The Jātaka collection was removed at Nib’s request (13 December): the six Cowell volumes and the six Jatak Tales books of the Vipassana Research Institute, with their 12 covers. Ānandajoti Bhikkhu’s revised Jātaka stays. The archive now has 161 books (77 single books and 84 inside 12 collections); the intro says “about 160”.
 - No card now says "Not offered here".
 
-## Background pattern (16 December 2026)
+## Background wallpaper (16 December 2026)
 
-- A faint sayagata (interlocking key-fret) lattice is on trial as the wallpaper of the inner pages, in place of the labyrinth wallpaper. The shape is `src/assets/sayagata.svg`, used only as a stencil; color, strength and size are CSS variables in `src/assets/pattern.css`: `--pattern-color`, `--pattern-opacity` (dark .07, light .045; 0 turns it off) and `--pattern-size` (one repeat, 56px). The light values appear twice there, as in `theme.css`; change both together.
-- It uses the same fixed layer as the labyrinth wallpaper (`.site.plain::before` in `pages.css`) and overrides its picture; page boxes, header and footer stay solid. The labyrinth files (`wallpaper-*.svg`) are kept, so removing the `pattern.css` link in `base.njk` brings the labyrinth back (Nib, 16 December).
+- On trial: a seamless washi (handmade paper) texture replaces the labyrinth wallpaper on inner pages. Picture: `src/assets/washi.jpg` (made by Nib; save a new seamless picture under the same name to change it). Strength, tone and size are CSS variables in `src/assets/pattern.css`: `--pattern-opacity` (dark .9, light .55; 0 = off), `--pattern-filter` (dark `brightness(.2) saturate(.7)`, light `none`) and `--pattern-size` (one repeat, 640px). The light values appear twice, as in `theme.css`; change both together.
+- It uses the same fixed layer as the labyrinth wallpaper (`.site.plain::before` in `pages.css`) and overrides its picture; page boxes, header and footer stay solid. The labyrinth files (`wallpaper-*.svg`) are kept, so removing the `pattern.css` link in `base.njk` brings the labyrinth back.
