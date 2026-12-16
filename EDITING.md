@@ -375,5 +375,5 @@ Browsers keep a copy of the style and script files for a while (GitHub Pages all
 
 ## Background pattern (16 December 2026)
 
-- A faint sayagata (interlocking key-fret) lattice is on trial inside the page boxes. The shape is `src/assets/sayagata.svg`, used only as a stencil; color, strength and size are CSS variables in `src/assets/pattern.css`: `--pattern-color`, `--pattern-opacity` (dark .07, light .045; 0 turns it off) and `--pattern-size` (one repeat, 56px). The light values appear twice there, as in `theme.css`; change both together.
-- The pattern fills the page boxes (`.page`) only, under their text; the labyrinth wallpaper around them and the home page are unchanged (Nib, 16 December). To remove the trial, delete the `pattern.css` link in `base.njk`.
+- A faint sayagata (interlocking key-fret) lattice is on trial as the wallpaper of the inner pages, in place of the labyrinth wallpaper. The shape is `src/assets/sayagata.svg`, used only as a stencil; color, strength and size are CSS variables in `src/assets/pattern.css`: `--pattern-color`, `--pattern-opacity` (dark .07, light .045; 0 turns it off) and `--pattern-size` (one repeat, 56px). The light values appear twice there, as in `theme.css`; change both together.
+- It uses the same fixed layer as the labyrinth wallpaper (`.site.plain::before` in `pages.css`) and overrides its picture; page boxes, header and footer stay solid. The labyrinth files (`wallpaper-*.svg`) are kept, so removing the `pattern.css` link in `base.njk` brings the labyrinth back (Nib, 16 December).

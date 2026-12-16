@@ -2,7 +2,7 @@
    The shape is sayagata.svg, used only as a stencil (mask); its color and strength come from the variables below.
    To make it stronger or fainter, change --pattern-opacity (0 = off, 1 = full color). Change both light blocks together.
    --pattern-size is the width of one repeat of the tile; larger = coarser lines.
-   It fills the page boxes (.page) only; the labyrinth wallpaper around them is left as it is. */
+   It is the wallpaper of the inner pages, in place of the labyrinth wallpaper (pages.css); the page boxes stay solid. */
 
 :root {
   --pattern-color: #9a7cc4;
@@ -22,17 +22,12 @@
   --pattern-opacity: .045;
 }
 
-.page { isolation: isolate; }
-.page::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background-color: var(--pattern-color);
+/* Replaces the labyrinth picture on the same fixed layer that pages.css sets up. "html" makes this rule win over pages.css, which loads later. */
+html .site.plain::before {
+  background: var(--pattern-color);
   opacity: var(--pattern-opacity);
   -webkit-mask: url('sayagata.svg') 0 0 / var(--pattern-size) var(--pattern-size) repeat;
   mask: url('sayagata.svg') 0 0 / var(--pattern-size) var(--pattern-size) repeat;
 }
 
-@media print { .page::before { display: none; } }
+@media print { html .site.plain::before { display: none; } }
