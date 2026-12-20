@@ -388,7 +388,8 @@ Browsers keep a copy of the style and script files for a while (GitHub Pages all
 ## Wat Marp Jan added (20 December 2026)
 
 - Added from Jayadhamma's request, chosen out of the 82 remaining candidates in `import/map-candidates.csv` (it was not actually one of them; added fresh). Researched: full name Wat Suphattha Banphot (locally known as Wat Marp Jan, after the village), near Rayong, Thailand — the 73rd branch of Wat Nong Pah Pong, founded by Ajahn Chah's disciple Ajahn Anan Akiñcano. Official site: watmarpjan.org.
-- No coordinates: the official site gives only a text address, no map; the one third-party listing with coordinates (lovethailand.org) is a secondary aggregator, not confirmed independently. Listed without a pin, per the "don't guess coordinates" rule, until a Google Maps link or address can be confirmed.
+- No coordinates at first: the official site gives only a text address, no map; the one third-party listing with coordinates (lovethailand.org) was a secondary aggregator, not confirmed independently.
+- Jayadhamma then sent a Plus Code and street address. Decoded the Plus Code (recovered against Mueang Rayong District) to 12.677813, 101.427938 — within about 100 meters of the earlier lovethailand.org figure, which is now treated as cross-confirmed. The street address geocoded about 7–8 km away, but that geocode was unreliable (a partial, ambiguous Thai address matched only loosely by Nominatim), so the Plus Code is the coordinate trusted here. Pin added.
 
 ## Overview sentences expanded (20 December 2026)
 
