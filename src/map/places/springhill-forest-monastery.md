@@ -4,6 +4,8 @@ continent: Asia
 line: Hantana, Kandy, Sri Lanka
 traditions:
 - Galduwa
+lat: 7.257487
+lng: 80.625828
 google: https://www.google.com/maps/search/?api=1&query=Springhill+Forest+Monastery
 website: https://www.springhillforestmonastery.com/
 ---

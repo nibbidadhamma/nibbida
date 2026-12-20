@@ -4,6 +4,8 @@ continent: Asia
 line: Bahan, Yangon, Myanmar
 traditions:
 - Sayagyi U Ba Khin
+lat: 16.821562
+lng: 96.148313
 google: https://www.google.com/maps/search/?api=1&query=International+Meditation+Centre+(IMC),+Yangon
 website: https://www.ubakhin-vipassana-meditation.org/
 ---

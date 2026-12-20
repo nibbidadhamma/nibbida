@@ -4,6 +4,8 @@ continent: Asia
 line: Maret, Koh Samui, Thailand
 traditions:
 - Buddhadāsa
+lat: 9.460438
+lng: 100.025688
 google: https://www.google.com/maps/search/?api=1&query=Dipabhāvan+Meditation+Center
 website: https://dipabhavan.org
 ---

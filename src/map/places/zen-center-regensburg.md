@@ -4,6 +4,8 @@ continent: Europe
 line: Regensburg, Bavaria, Germany
 traditions:
 - Zen (Korean)
+lat: 49.017312
+lng: 12.098562
 google: https://www.google.com/maps/search/?api=1&query=Zen+Center+Regensburg
 website: https://zen-center-regensburg.com/
 ---
