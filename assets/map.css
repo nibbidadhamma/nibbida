@@ -85,3 +85,5 @@
 .page ul.places.g-grid .g-line{color:var(--secondary)}
 .page ul.places.g-grid .g-over{color:var(--ink)}
 .page ul.places.g-grid b{font-weight:400}
+/* Previous/Next stay on one line on most phones (Jayadhamma) */
+@media(max-width:400px){.place-card .card-nav{gap:6px}.place-card .pc-btn{font-size:14px;padding:5px 8px;min-height:38px}.place-card .pc-count{font-size:13px}}

@@ -83,6 +83,9 @@
   .book-card .bc-cover .cv{font-size:8px}
   .book-card dl{grid-template-columns:84px 1fr}
   .book-card h3{font-size:26px}
+  .book-card .card-nav{gap:8px}
+  .book-card .pc-btn{font-size:15px;padding:6px 10px;min-height:40px}
+  .book-card .pc-count{font-size:14px}
 }
 /* The books inside a collection, with their own small cover when there is one */
 .items li.has-cv{display:flex;gap:18px;align-items:flex-start}
