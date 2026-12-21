@@ -399,3 +399,8 @@ Browsers keep a copy of the style and script files for a while (GitHub Pages all
 - **Sumatipāla Nāhimi Hermitage** — founder and opening date (January 1956) added. Source: a Mahāsi-tradition fan blog (senasunarana.blogspot.com) — a secondary source, not the center's own site, which was unreachable.
 - **Anenja Vihara** — its two leading nuns and Germany's first bhikkhunī ordination (2015) added. Source: bhikkhuni.net; the vihara's own site returned a 403 and couldn't be checked against it.
 - **Wat Buddha Dhamma** — its two founders (Phra Khantipalo and Ayya Khema) added. Source: a Buddhist Council of NSW summary, found by web search, not the monastery's own site.
+
+## Previous/Next buttons, smaller on phones (21 December 2026)
+
+- The Previous/Next pair (place card on the Meditation Map, book card on the archive) could wrap onto two lines on narrow phones, moving the row out of place. Added a phone-only rule — under 400px for the place card (the only one still wrapping at 320–375px), under 700px for the book card, matching its existing breakpoint — that shrinks the buttons and the gap between them. Checked at 320, 375, 390, 414, 768 and 1280px: both now keep Previous, the count and Next on one line at every width, and the layout above 400/700px is unchanged.
+- One bug found and fixed while checking this: an existing phone-width rule in `map.css` (line 28) came *before* the base `.pc-btn` rule later in the same file, so the base rule's later position in the stylesheet overrode it regardless of viewport width, even though its own media query matched. Moved the new, narrower override to the end of the file instead of extending that early rule.
